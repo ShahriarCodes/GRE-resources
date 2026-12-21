@@ -1,0 +1,1196 @@
+{
+ "title": "05 Circles and Solid Geometry",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+ "source_pdf_drive_id": "1aaniphlb3V_cpFpZxWA-IxHc311jV2Xv",
+ "source_pdf_url": "https://drive.google.com/file/d/1aaniphlb3V_cpFpZxWA-IxHc311jV2Xv/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "3",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 9,
+     "type": "quantitative_comparison",
+     "stem": "Quantity.A .Quanti!y.Jl x+Y ............ The radius of the circle 2",
+     "choices": [
+      ",Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The t\\vo quantities are equal.",
+      "The relationship cannot be determined from he information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n(\nQuantity.A .Quanti!y.Jl\nx+Y\n............\nThe radius of the circle\n2\nO ,Quantity A is greater.\nO Quantity Bis greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from he information given.\nSelect one answer choice",
+     "ocr_header": {
+      "group": "3",
+      "number": 2
+     },
+     "answer": "A",
+     "explanation": "X+Y is smaller than diameter so half is smaller than radius"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 47,
+     "type": "quantitative_comparison",
+     "stem": "The circumference of circle C is equal to the perimeter of square S. Qnantity_A Qnantity_J! The ratio of the area enclosed by C to the area 1 enclosed bv S .,",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The hvo quantities are equal.",
+      "The relationship cannot be detem1ined from the information. Select one answ,er choke."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe circumference of circle C is equal to the perimeter of square S.\nQnantity_A Qnantity_J!\nThe ratio of the area enclosed by C to the area 1\nenclosed bv S\n.,\nO Quantity A is greater.\nO Quantity Bis greater.\nO The hvo quantities are equal.\nO The relationship cannot be detem1ined from the information.\nSelect one answ,er choke.",
+     "ocr_header": {
+      "group": "3",
+      "number": 3
+     },
+     "answer": "A",
+     "explanation": "Concept: Circle maximizes area."
+    }
+   ]
+  },
+  {
+   "group": "5",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 10,
+     "type": "quantitative_comparison",
+     "stem": "1\\vo line segments of equal length bisect each other.",
+     "quantity_a": "The nu1nber of circles that pass through at least three of the four endpoints",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The t\\vo quantities are equal.",
+      "The relationship cannot be detennined from the .information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n1\\vo line segments of equal length bisect each other.\nQuantity.A .Quantity.Jl\nThe nu1nber of circles that pass through at least three 2\nof the four endpoints\nO Quantity A is greater.\nO Quantity Bis greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be detennined from the .information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B",
+     "explanation": "Rule: any three points make a unique circle."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 12,
+     "type": "multiple_choice",
+     "stem": "Quadrilateral ABCD· is inscribed in a circle . If the 1neas1.rre of angle C is 96 degrees greater than the ½ the 1neasure of angle A, in degrees what is the measure of angle A? ote:The measure of an angle inscribed in a circle is equal to half the measure of the central angle that subtends the satne arc.)",
+     "choices": [
+      "198°",
+      "144°",
+      "112°",
+      "96°",
+      "63°"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nQuadrilateral ABCD· is inscribed in a circle . If the 1neas1.rre of angle C is 96 degrees greater than the ½ the 1neasure of angle A, in\ndegrees what is the measure of angle A? ( ote:The measure of an angle inscribed in a circle is equal to half the measure of the central\nangle that subtends the satne arc.)\n0 198°\n,Q 144°\n0 112°\n0 96°\n0 63°\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 11
+     },
+     "answer": "E",
+     "explanation": "For quadriletarals inscribed in circle, opposite angles sum=180"
+    }
+   ]
+  },
+  {
+   "group": "42",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 11,
+     "type": "multiple_choice",
+     "stem": "Point 0 is the cen I er of the circle. Quan1ifY.A QuantitY. B x+y 90 ·O Quantity A is greater.",
+     "choices": [
+      "QuantityB is greater.",
+      "The tw·o quantities are equal.",
+      "The relationship cannot be determined from the information given. • Sel,ect one answer ,choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n•\nPoint 0 is the cen I er of the circle.\nQuan1ifY.A QuantitY. B\nx+y 90\n·O Quantity A is greater.\nO QuantityB is greater.\nO The tw·o quantities are equal.\nO The relationship cannot be determined from the information given.\n•\nSel,ect one answer ,choice.",
+     "ocr_header": {
+      "group": "42",
+      "number": 2
+     },
+     "answer": "C",
+     "explanation": "Half circle angle or D=90*. So, x+y=90*"
+    }
+   ]
+  },
+  {
+   "group": "31",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 13,
+     "type": "multiple_choice",
+     "stem": "whole and produce completed sentences that are alike in meaning. A circular \\Valln.vay \\Vith a unifonn ,vidth and an inner diameter of 60 feet is to be built. If the length of the outer edge of the walkway must be between I0Orc feet and 2001r feet, which of the following values could be the width in feet, of the walk\\.vay? Indicate .§.ll such values. Dl3o",
+     "choices": [
+      "60 Dl9o DI 1_.o Select one or mor,e, answer choices .."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the meaning of the sentence as a\nwhole and produce completed sentences that are alike in meaning.\nA circular \\Valln.vay \\Vith a unifonn ,vidth and an inner diameter of 60 feet is to be built. If the length of the outer edge of the walkway\nmust be between I0Orc feet and 2001r feet, which of the following values could be the width in feet, of the walk\\.vay?\nIndicate .§.ll such values.\nDl3o\n0 60\nDl9o\nDI 1_.o\nSelect one or mor,e, answer choices ..",
+     "ocr_header": {
+      "group": "31",
+      "number": 10
+     },
+     "answer": "A, B",
+     "explanation": "Total radius=50 to 100. Inner radius=30. Width=50–30<x<100–30=20<x<70."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 52,
+     "type": "multiple_choice",
+     "stem": "Quadrilatera ABCD is inscribed in the circle shown. What is the value ofx+y? (Note: The 111eas1 re of an angle inscribed in a circle is equal to half of the measure of the central angle that subtends tJ1e sa1ne arc.)",
+     "choices": [
+      "20",
+      "22.5",
+      "36",
+      "52.5",
+      "56"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nQuadrilatera ABCD is inscribed in the circle shown. What is the value ofx+y?\n(Note: The 111eas1 re of an angle inscribed in a circle is equal to half of the measure of the central angle that subtends tJ1e sa1ne arc.)\n0 20\n0 22.5\n0 36\n0 52.5\n0 56\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "311",
+      "number": 12
+     },
+     "answer": "E",
+     "explanation": "2y+9y=180→y=20 4x+x=180. x=36. x+y=36+20=56."
+    }
+   ]
+  },
+  {
+   "group": "33",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 14,
+     "type": "quantitative_comparison",
+     "stem": "A circle has an arc of length 16, which is 20 percent of the circun1ference of the circle.",
+     "quantity_a": "The area of the circle",
+     "quantity_b": "1600 1f",
+     "choices": [
+      "Quantity A is greater. 10 Quantity B is greater.",
+      "The two quantiti,es are equal.",
+      "The relationship cannot be detennined fron1 the information given."
+     ],
+     "raw_text": "A circle has an arc of length 16, which is 20 percent of the circun1ference of the circle.\nQuanti!yA Quanti:tyB\n1600\nThe area of the circle\n1f\nO Quantity A is greater.\n10 Quantity B is greater.\nO The two quantiti,es are equal.\nO The relationship cannot be detennined fron1 the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "33",
+      "number": 3
+     },
+     "answer": "C",
+     "explanation": "80=2?r. r=(40/?). Area=?r^2=(1600/?)"
+    }
+   ]
+  },
+  {
+   "group": "20",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 15,
+     "type": "quantitative_comparison",
+     "stem": "1: PQ is a diameter of the circle. Quanti!Y..A 2uanti!Y..J! The length of arc QRS The length of arc STP",
+     "choices": [
+      "Quantity A is greater. •O Quantity Bis greater.",
+      "The two quantities are equal",
+      "The relationship cannot be d etenni.ned from the information given. • Sef,ect one answer ch orce."
+     ],
+     "raw_text": "1: Compiled by Gremlin's GRE\nPQ is a diameter of the circle.\nQuanti!Y..A 2uanti!Y..J!\nThe length of arc QRS The length of arc STP\n,o Quantity A is greater.\n•O Quantity Bis greater.\nO The two quantities are equal\nO The relationship cannot be d etenni.ned from the information given.\n•\nSef,ect one answer ch orce.",
+     "ocr_header": {
+      "group": "20",
+      "number": 2
+     },
+     "answer": "C",
+     "explanation": "PSQ is a right angle. So, PS=QS. Any arc with PS and QS will be equal."
+    }
+   ]
+  },
+  {
+   "group": "21",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 16,
+     "type": "quantitative_comparison",
+     "stem": "I",
+     "choices": [
+      "is the center of both circles and ,QA==; QX Quantirr. .._1.\\ Quanti!Y-B The length of arc ABC The length of arc XYZ",
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantiti,es are equal.",
+      "The relationship cannot be detem1ined fron1 the information given. Se1ect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE I\nQ is the center of both circles and ,QA==; QX\nQuantirr. .._1.\\ Quanti!Y-B\nThe length of arc ABC The length of arc XYZ\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantiti,es are equal.\nO The relationship cannot be detem1ined fron1 the information given.\nSe1ect one answer choice.",
+     "ocr_header": {
+      "group": "21",
+      "number": 3
+     },
+     "answer": "C",
+     "explanation": "50*3/2 vs 75*1. Arc length=Circumference*angle/360"
+    }
+   ]
+  },
+  {
+   "group": "62",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 17,
+     "type": "multiple_choice",
+     "stem": "In the tigure point O is the center of the circle of radius r. If the length of arc PQR is ; and the area of the shaded region is 5; , what is the value of r? 5 0 I - 4 3 0 I - 2",
+     "choices": [
+      "3",
+      "10 Se1ect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the tigure point O is the center of the circle of radius r. If the length of arc PQR is ; and the area of the shaded region is 5; , what\nis the value of r?\n5\n0\nI -\n4\n3\n0\nI -\n2\n0 3\n0 10\nSe1ect one answer choice.",
+     "ocr_header": {
+      "group": "62",
+      "number": 14
+     },
+     "answer": "D",
+     "explanation": "Form eqn with fraction of area and fraction of circumference. Solve the eqns"
+    }
+   ]
+  },
+  {
+   "group": "58",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 18,
+     "type": "multiple_choice",
+     "stem": "The two circles in the figure above both have center 0 . Tb.e square is inscribed in the larger circle and circu1nscribed about the smaller circle. If x is the radius of the larger circle_, what is the radius of the s1naller circle, in tenns of x?",
+     "choices": [
+      "2x",
+      "2 . 2x Select one answ,er choice."
+     ],
+     "raw_text": "The two circles in the figure above both have center 0 . Tb.e square is inscribed in the larger circle and circu1nscribed about the smaller\ncircle. If x is the radius of the larger circle_, what is the radius of the s1naller circle, in tenns of x?\nO 2x\n0 2 . 2x\nSelect one answ,er choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C",
+     "explanation": "Inscribed diagonal=diameter"
+    }
+   ]
+  },
+  {
+   "group": "38",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 19,
+     "type": "multiple_select",
+     "stem": "Select one or ,more answer choices that, when used to complete the sentence, fit the ·meaning of the sentence as a whole and produce completed sentences that are alike in meaning. The area of a circle with radius c is less than the area of a square wi h sides of length kc. Which of the following could be the value of k? Indicate all such values. Select one or ,more answer choices.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or ,more answer choices that, when used to complete the sentence, fit the ·meaning of the sentence as a\nwhole and produce completed sentences that are alike in meaning.\nThe area of a circle with radius c is less than the area of a square wi h sides of length kc. Which of the following could be the value of\nk?\nIndicate all such values.\nSelect one or ,more answer choices.",
+     "ocr_header": {
+      "group": "38",
+      "number": 10
+     },
+     "answer": "C, D",
+     "explanation": "?c^2<(kc)^2. ?<k^2. Draw a half-circle and half-hexagon connecting the center, Triangles are"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 26,
+     "type": "multiple_choice",
+     "stem": "As shown in the figure, the centers of the two circles are respectively on the circurnference of each other, and the radius is 3 . Vlhat is the perimeter of this figure?",
+     "choices": [
+      "4n:",
+      "61t",
+      "IOx",
+      "l2x"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nAs shown in the figure, the centers of the two circles are respectively on the circurnference of each other, and the radius is 3 . Vlhat is\nthe perimeter of this figure?\no 4n:\n0 61t\nO IOx\nO l2x\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "38",
+      "number": 9
+     },
+     "answer": "C",
+     "explanation": "The arc angle is 120*. So, one-third of the circumference is gone,"
+    }
+   ]
+  },
+  {
+   "group": "24",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 20,
+     "type": "multiple_choice",
+     "stem": "A hexagon is inscribed in a circle with diameter d. Each of the six sides of the hexagon have the sa1ne length and each of the six angles of the hexagon have the same measure. What is the perimeter of the hexagon in t,e1n1s of d?",
+     "choices": [
+      "2y'2d 3d 3-;r 2"
+     ],
+     "raw_text": "A hexagon is inscribed in a circle with diameter d. Each of the six sides of the hexagon have the sa1ne length and each of the six angles\nof the hexagon have the same measure. What is the perimeter of the hexagon in t,e1n1s of d?\no 2y'2d\n3d\n3-;r\n2\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "24",
+      "number": 6
+     },
+     "answer": "B",
+     "explanation": "equilateral as all angles are 60 degrees. So each side is d/2. Total=d*6/2=3d."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 51,
+     "type": "multiple_choice",
+     "stem": "A certain store sells circular n1gs at a constant price per square foot. If a circular rug ,vith diameter 5 feet costs $250 what is the cost of a circular n1g with diameter 9 feet?",
+     "choices": [
+      "$450",
+      "$900",
+      "$1620",
+      "$1800 Select one a swer choice."
+     ],
+     "raw_text": "A certain store sells circular n1gs at a constant price per square foot. If a circular rug ,vith diameter 5 feet costs $250 what is the cost of\na circular n1g with diameter 9 feet?\n0 $450\nQ $900\nO $1620\n0 $1800\nSelect one a swer choice.",
+     "ocr_header": {
+      "group": "24",
+      "number": 8
+     },
+     "answer": "B",
+     "explanation": "(2.5)^2→250. (4.5)^2→250*(4.5*4.5)/(2.5*2.5)"
+    }
+   ]
+  },
+  {
+   "group": "9",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 4,
+     "page": 21,
+     "type": "quantitative_comparison",
+     "stem": "The two circles have centers at B and C respectively and are mutually tangent. Each circle has radius r . .Quantify_A Quan tityj! The perimeter of quadrilateral ABCD Sr",
+     "choices": [
+      "Quantity A is greater~",
+      "Quantity B is greater ..",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the inf onnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe two circles have centers at B and C respectively and are mutually tangent. Each circle has radius r .\n.Quantify_A Quan tityj!\nThe perimeter of quadrilateral ABCD Sr\nO Quantity A is greater~\nO Quantity B is greater ..\nO The two quantities are equal\nO The relationship cannot be determined from the inf onnation given.\nSelect one answer chofce.",
+     "ocr_header": {
+      "group": "9",
+      "number": 4
+     },
+     "answer": "B",
+     "explanation": "Remove 4r from both sides, AD vs 4r. AD is not diameter so less than 4r."
+    }
+   ]
+  },
+  {
+   "group": "56",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 22,
+     "type": "quantitative_comparison",
+     "stem": "In the figure shown, triangle ABC is equilateral, and arc AEC is a circular arc with center B. Quanti!):i\\ Quanti!J: B The length of line, seg1nentkC The length of line segn1ent BE",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "TI1e two quantities are equal.",
+      "The relationship cannot be determined from the inf onnation given. Sele,ct one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the figure shown, triangle ABC is equilateral, and arc AEC is a circular arc with center B.\nQuanti!):i\\ Quanti!J: B\nThe length of line, seg1nentkC The length of line segn1ent BE\nO Quantity A is greater.\nO Quantity Bis greater.\nO TI1e two quantities are equal.\nO The relationship cannot be determined from the inf onnation given.\nSele,ct one answer choice.",
+     "ocr_header": {
+      "group": "56",
+      "number": 1
+     },
+     "answer": "C",
+     "explanation": "Radius=equilateral side"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 60,
+     "type": "multiple_choice",
+     "stem": "A certain dosed curve consists of n sernicirdes having the same radius of ; together with a larger semicircle having a radius of r. The n semicircles a.re aligned along the diameter of the larger sen1icircle as indicated in the figure for n=7. The area of tb.e region enclosed by the curve in terms of n, and r is 'Which of the foUo\\ving? Seliect one answer chro · ce.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nA certain dosed curve consists of n sernicirdes having the same radius of ; together with a larger semicircle having a radius of r. The n\nsemicircles a.re aligned along the diameter of the larger sen1icircle as indicated in the figure for n=7. The area of tb.e region enclosed by\nthe curve in terms of n, and r is 'Which of the foUo\\ving?\nSeliect one answer chro · ce.",
+     "ocr_header": {
+      "group": "56",
+      "number": 12
+     },
+     "answer": "A",
+     "explanation": "Form individual equations"
+    }
+   ]
+  },
+  {
+   "group": "10",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 23,
+     "type": "quantitative_comparison",
+     "stem": "The dia1neter of the circle centered at O is d. Quantify~ Quan ti!Y...B. 5d The perin1eter of triangle AOB -3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater ..",
+      "The t\\vo quantities are equat",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe dia1neter of the circle centered at O is d.\nQuantify~ Quan ti!Y...B.\n5d\nThe perin1eter of triangle AOB -3\nO Quantity A is greater.\nO Quantity B is greater ..\nO The t\\vo quantities are equat\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 3
+     },
+     "answer": "D",
+     "explanation": "AB vs 2d/3. Inconclusive."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 48,
+     "type": "multiple_choice",
+     "stem": "What is the perimeter of the shaded region of the rectangle shown above if each of the unshaded. regions is a 90-degree sector of a circle with radius r?",
+     "choices": [
+      "(12+2n)r",
+      "(11+2n)r",
+      "(10+21t)r",
+      "(8+2n)r",
+      "(4+2n:)r Sel,ect ene a swer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhat is the perimeter of the shaded region of the rectangle shown above if each of the unshaded. regions is a 90-degree sector of a\ncircle with radius r?\n0 (12+2n)r\n0 (11+2n)r\n0 (10+21t)r\n0 (8+2n)r\n0 (4+2n:)r\nSel,ect ene a swer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 9
+     },
+     "answer": "C",
+     "explanation": "Add all the cicrumferences and all the perimeter then the circumf with the perimeter. 2πr+10r."
+    }
+   ]
+  },
+  {
+   "group": "12",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 24,
+     "type": "multiple_choice",
+     "stem": "Equilateral triangle ABC is inscribed in a circle \\Vith center ,Q and area 64n:. What is the height of triangle ABC?",
+     "choices": [
+      "8 010 012 01 4 016 Select one a nswet choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nEquilateral triangle ABC is inscribed in a circle \\Vith center ,Q and area 64n:. What is the height of triangle ABC?\n0 8\n010\n012\n01 4\n016\nSelect one a nswet choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 8
+     },
+     "answer": "C",
+     "explanation": "30:60:90 anlge ratio. Radius=r so height=8+4=12."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 34,
+     "type": "multiple_choice",
+     "stem": "Two 1netal cans are right circular cylinders of different sizes. The interior base of can A has an area of S1r square inches, and the height of the oil in can A is 6 inches. The interior base of can B has an area of I On square inches, and the height of the oil in can B is. 2 inches. Oil is to b,e moved fron1 can A to can B so that the height of the oil will be the same in both cans. Which of the foHowing is closest to what will be the new height of the oit in :inches?",
+     "choices": [
+      "3",
+      "11 5,"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nTwo 1netal cans are right circular cylinders of different sizes. The interior base of can A has an area of S1r square inches, and the height\nof the oil in can A is 6 inches. The interior base of can B has an area of I On square inches, and the height of the oil in can B is. 2 inches.\nOil is to b,e moved fron1 can A to can B so that the height of the oil will be the same in both cans. Which of the foHowing is closest to\nwhat will be the new height of the oit in :inches?\n0 3\n0 11\n5,\nSelect one answer choice.\n[page 35]\nCompiled by Gremlin's GRE\n•\n,\nThe solid shown above is composed of four identical solid cubes~ each 'With sides of length 2. What is the surface area of t11e solid?\nQ 64\n0 72\n0 76\n,Q 80\n0 84\nSelect one answer cha· ce.\n[page 36]\nCompiled by Gremlin's GRE\nA 111anufacturer is designing a closed box in the shape of a rectangular solid where the ratio of the width to the heigh to the length of\nthe lbox is 1 to 3 to 5. If the volume of the box is 405 cubic inches, what is the total surface area of the closed box, in square inches?\n0 225\n0 414\n0 575\n0736\n0 8-8\nSelect one ,answer choice,,\n[page 37]\nIf the sum of aH edges in a cube is 36 what :is the volu1ne of the cube?\nI I\nEnter your answer as an integer or a decimall 1n the answer box. Backspace tc iera-se.\n[page 38]\nTI1e volume of a rectangular solid is 60 and the area of one of its faces is 11 .\nQuantifY.A '.QuantifI B\nThe surface area of the solid 100\nO Quantity A. is greater.\nO Quantity Bis greater.\nO The t,vo quantities are equal.\nO The relationship cannot be detennined from the .information given.\nSelect one a nswe'r choice.\n[page 39]\nCompiled by Gremlin's GRE\nA solid right circular cylinder is inside a cubical box .. The base of the cylinder rests fl.at on the bottom of the box, and the cylinder\ntouches the sides and the top of the box. Which of the foUo,ving is closest to the ratio of the volume of the cylinder to the volume of the\nbox?\nO 1 to 2\n03 to 5\n02to3\n03 to4\n05to6\nSel·ect one answer choice.\n[page 40]\nThe thin rectangular sheet of metal shown in the· figure is 8 inches wide an:d x inches long. An open box is to be made b,y· cutting a\n2-ii1ch square fronri each comer oftl1e sheet of metal and then folding up tl1e sides. If the volume oftl1e box is to be 48 cubic\ninches, what is the value ofx?\n6\n' 8\n10\n12\n14\n·Select one answer choice.\n[page 41]\nA 1nonument :is constructed on level ground in the shape of a pyramid with a square base. If each edge of the monument is 10 meters\nlong., how many meters above the ground is the tip of the 1nonument?\n0 10J2\n0 5\n0 10\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 9
+     },
+     "answer": "B",
+     "explanation": "Total volume/Total area. 50?/15?= 10/3.",
+     "continuation_pages": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "group": "72",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 25,
+     "type": "multiple_choice",
+     "stem": "In the figure point A is the center of the circle and points B and D lies on the circle. The length of DC is one-half of the length of AD. Qua11tity A QuantityB The area of sector ABD The area of triangle ABC",
+     "choices": [
+      "Qua11tity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be detennined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the figure point A is the center of the circle and points B and D lies on the circle. The length of DC is one-half of the length of\nAD.\nQua11tity A QuantityB\nThe area of sector ABD The area of triangle ABC\nO Qua11tity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be detennined from the information given.\nSelect one answer choice-.",
+     "ocr_header": {
+      "group": "72",
+      "number": 4
+     },
+     "answer": "A",
+     "explanation": "DC=x. Radius=2x. ABD= ¼ * 4?x² = ?x². ABC= ½ * 2x* 3x= 3x²."
+    }
+   ]
+  },
+  {
+   "group": "64",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 27,
+     "type": "numeric_entry",
+     "stem": "II The figure shows three circles. A., B, and C that are tangent to each other. The area of circle A is, equal to 1/16 of the area of circle B. Tbe circumference of citeJle C is equal to the sum of the circumferences of circle A and circle B. If cirde C has. an area of 1001r. \\Vhat is the radius of circle A? Radius of circle A:, I I Enter your ,answer as an integer o,r a decimai in the answer box. Backspace to eras,e.",
+     "choices": [],
+     "raw_text": "II\nCompiled by Gremlin's GRE\nThe figure shows three circles. A., B, and C that are tangent to each other. The area of circle A is, equal to 1/16 of the area of circle\nB. Tbe circumference of citeJle C is equal to the sum of the circumferences of circle A and circle B. If cirde C has. an area of\n1001r. \\Vhat is the radius of circle A?\nRadius of circle A:,\nI I\nEnter your ,answer as an integer o,r a decimai in the answer box. Backspace to eras,e.",
+     "ocr_header": {
+      "group": "64",
+      "number": 11
+     },
+     "answer": "2",
+     "explanation": "Area ration=radius ratio^2. Form two equations with C; area and circumference."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 63,
+     "type": "multiple_choice",
+     "stem": "Quadrilateral ABCD is a parallelograrn, r=2~ and LDAB- 45 what is the area of the shaded region? Sel',ect one answer choice.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nQuadrilateral ABCD is a parallelograrn, r=2~ and LDAB- 45 what is the area of the shaded region?\nSel',ect one answer choice.",
+     "ocr_header": {
+      "group": "64",
+      "number": 13
+     },
+     "answer": "C",
+     "explanation": "Option elimination. (The arc area is easier to calc)"
+    }
+   ]
+  },
+  {
+   "group": "16",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 28,
+     "type": "multiple_choice",
+     "stem": "Each of the four semicircles shown in the figure has a side of the square as its dian1eter and has exactly one point in co1nmon with the larger circle. If each side of the square has length 4 what is the sum of the areas of the shaded reg.ions?",
+     "choices": [
+      "141r-l6",
+      "16rr-16",
+      "18rr-16"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nEach of the four semicircles shown in the figure has a side of the square as its dian1eter and has exactly one point in co1nmon with the\nlarger circle. If each side of the square has length 4 what is the sum of the areas of the shaded reg.ions?\n0 141r-l6\nO 16rr-16\nO 18rr-16\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 14
+     },
+     "answer": "A",
+     "explanation": "?*4^2 - 2*?*2^2 - 4^2 = 8? - 16."
+    }
+   ]
+  },
+  {
+   "group": "48",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 29,
+     "type": "multiple_choice",
+     "stem": "1 The· figure shows a 1nuseum display illustrating the moven1ent of a satellite around the Eartl1. Tl1·e tvto cir cles sl1own are concentric, 1 wl1ere the inner circle of radius 1 meter represents the Eartl1's equator and th.e outer circle of radius 2 meters repr esents the orbit of the 1 satellite, The part of the equator in the range of the satellite is represented b:y the shorter arc AB. Tl1e satellite n1akes 6 revolutions around tl1e equator p er day, During one day, what i\" tl1e total amount of ti1ne, in hours, tl1at each point on the equator is in tl1e range of 1 the satellite? 2 3 4 6 8 ,Select one answer chojce.",
+     "choices": [],
+     "raw_text": "1\nThe· figure shows a 1nuseum display illustrating the moven1ent of a satellite around the Eartl1. Tl1·e tvto cir cles sl1own are concentric,\n1\nwl1ere the inner circle of radius 1 meter represents the Eartl1's equator and th.e outer circle of radius 2 meters repr esents the orbit of the\n1\nsatellite, The part of the equator in the range of the satellite is represented b:y the shorter arc AB. Tl1e satellite n1akes 6 revolutions\naround tl1e equator p er day, During one day, what i\" tl1e total amount of ti1ne, in hours, tl1at each point on the equator is in tl1e range of\n1\nthe satellite?\n2\n3\n4\n6\n8\n,Select one answer chojce.",
+     "ocr_header": {
+      "group": "48",
+      "number": 14
+     },
+     "answer": "E",
+     "explanation": "The arc angle is 120*. So, the range is ? of a day = 8 hours."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 59,
+     "type": "multiple_choice",
+     "stem": "In the figure shown, tl1e small circle is tru1ge11t to the large circle and passes tlrrough tl1e center 0 of the large circle. If the area of the 1 :shaded region is 1, wh.at is th·e diameter of tl1e small circle? 1 - 1 1r 2 J37r ,Select one answer choice.",
+     "choices": [],
+     "raw_text": "In the figure shown, tl1e small circle is tru1ge11t to the large circle and passes tlrrough tl1e center 0 of the large circle. If the area of the\n1\n:shaded region is 1, wh.at is th·e diameter of tl1e small circle?\n1\n-\n1\n1r\n2\nJ37r\n,Select one answer choice.",
+     "ocr_header": {
+      "group": "48",
+      "number": 9
+     },
+     "answer": "D",
+     "explanation": "The area ratio is 4:1, diameter ratio is 2:1. Put variables to form an equation."
+    }
+   ]
+  },
+  {
+   "group": "30",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 30,
+     "type": "multiple_choice",
+     "stem": "A right circular cylindrical tank sitting on its base has a height of 6 feet and a volun1e of 54n: cubic feet .. What .is the circU11uerence, in feet, of the tank•s base?",
+     "choices": [
+      "3rc",
+      "18n"
+     ],
+     "raw_text": "A right circular cylindrical tank sitting on its base has a height of 6 feet and a volun1e of 54n: cubic feet .. What .is the circU11uerence, in\nfeet, of the tank•s base?\n0 3rc\nO 18n\nSelect one answer choice .",
+     "ocr_header": {
+      "group": "30",
+      "number": 9
+     },
+     "answer": "D",
+     "explanation": "Area=Volume/Height?54?/6=9?. radius=3. Circumference=2*3*?=6?"
+    }
+   ]
+  },
+  {
+   "group": "14",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 31,
+     "type": "multiple_choice",
+     "stem": "Cylindrical can A contains five servings of soup ,vhen full. How many servings of the soup are contained in a fuH cylindrical can with 2 times the diameter and 3 times the height of can A?",
+     "choices": [
+      "30",
+      "60",
+      "90",
+      "120",
+      "210 Select one a nswet choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nCylindrical can A contains five servings of soup ,vhen full. How many servings of the soup are contained in a fuH cylindrical can with 2\ntimes the diameter and 3 times the height of can A?\n0 30\n0 60\n0 90\n0 120\n0 210\nSelect one a nswet choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 10
+     },
+     "answer": "B",
+     "explanation": "(2^2 * 3) *5 = 60"
+    }
+   ]
+  },
+  {
+   "group": "40",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 32,
+     "type": "multiple_choice",
+     "stem": "Section 40 Hard II The figure shows a wooden toy wheel 1nade by removing a smaller right circular cylinder from a larger right circular cylinder so that the cylinders are centered around tl1e sa1ne axis. Line segments BC and AD are dia1n,et ers of the smaller and larger cylinders, 1 respectively, and line seg111.ent EF represents the· width of both cyl · nd,ers. Tl1e lengths, in centimeters . of BC, AD an,d EF are 3, 7, and 2 respectively~ Ap,proximately what is the volmne, in cubic c,entimeters , of the wood contained in the finisl1ed wl1eel? 20 31 63 77 Se[ect one. answer choice.",
+     "choices": [],
+     "raw_text": "Section 40 Hard II\nThe figure shows a wooden toy wheel 1nade by removing a smaller right circular cylinder from a larger right circular cylinder so\nthat the cylinders are centered around tl1e sa1ne axis. Line segments BC and AD are dia1n,et ers of the smaller and larger cylinders,\n1\nrespectively, and line seg111.ent EF represents the· width of both cyl · nd,ers. Tl1e lengths, in centimeters . of BC, AD an,d EF are 3, 7,\nand 2 respectively~ Ap,proximately what is the volmne, in cubic c,entimeters , of the wood contained in the finisl1ed wl1eel?\n20\n31\n63\n77\nSe[ect one. answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": 8
+     },
+     "answer": "D",
+     "explanation": "?*(3.5^2 – 1.5^2)*2=20?"
+    }
+   ]
+  },
+  {
+   "group": "6",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 33,
+     "type": "multiple_choice",
+     "stem": "The larger of two right circular cyhndrical containers has an inside radius of 3 inches, and the sn1aHer has an inside radius of 1.5 inches.· each of the containers bas an inside height of 10 .inches. If tl1e s1naUer contailter were filled with. ,,.yater until the depth of the water was 9 inches and then its water were poured into the empty larger container, what would be the depth of the water in inches in the larger container?",
+     "choices": [
+      "2.00",
+      "2 . ....:5",
+      "2.50",
+      "2.75",
+      "4.50 Select one .answer choice,,"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe larger of two right circular cyhndrical containers has an inside radius of 3 inches, and the sn1aHer has an inside radius of 1.5 inches.·\neach of the containers bas an inside height of 10 .inches. If tl1e s1naUer contailter were filled with. ,,.yater until the depth of the water was\n9 inches and then its water were poured into the empty larger container, what would be the depth of the water in inches in the larger\ncontainer?\n0 2.00\n0 2 . ....:5\n0 2.50\n0 2.75\n0 4.50\nSelect one .answer choice,,",
+     "ocr_header": {
+      "group": "6",
+      "number": 7
+     },
+     "answer": "B",
+     "explanation": "No calculation or equation needed. 9* (¼) as radius is half area will be ¼."
+    }
+   ]
+  },
+  {
+   "group": "2",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 46,
+     "type": "multiple_choice",
+     "stem": "The figure above represents a se1nicircular garden that is enclosed by 20 feet off encing and a straight garden wall. What is the area in square feet, of the garden?",
+     "choices": [
+      "20hr",
+      "50hr",
+      "l 0Oht",
+      "200/n",
+      "400/n"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n,\n,\nThe figure above represents a se1nicircular garden that is enclosed by 20 feet off encing and a straight garden wall. What is the area\nin square feet, of the garden?\n0 20hr\n0 50hr\n0 l 0Oht\n0 200/n\n0 400/n\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 11
+     },
+     "answer": "D",
+     "explanation": "Find the r from the circumference."
+    }
+   ]
+  },
+  {
+   "group": "15",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 49,
+     "type": "quantitative_comparison",
+     "stem": "6.ABC is inscribed in a circle with center 0 and radius r. Quamti!YA Quantif.y.Jl Tbe perimeter of ~ .ABC 6r",
+     "choices": [
+      "Quantity A is greater~",
+      "Quantity B is greater ..",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the infonnation given. Select one answ-er choice-."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n6.ABC is inscribed in a circle with center 0 and radius r.\nQuamti!YA Quantif.y.Jl\nTbe perimeter of ~ .ABC 6r\nO Quantity A is greater~\nO Quantity B is greater ..\nO The two quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answ-er choice-.",
+     "ocr_header": {
+      "group": "15",
+      "number": 2
+     },
+     "answer": "B",
+     "explanation": "All the sides are individually smaller than diameter, so their sum is < 3* 2r."
+    }
+   ]
+  },
+  {
+   "group": "22",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 50,
+     "type": "quantitative_comparison",
+     "stem": ".6.MN0 is inscribed in semicircle ~0 ,vith radius r. .Quaati!Y...A .Quan tify.J! x2+y2 4r2",
+     "choices": [
+      "1 Quantity A is greater.",
+      "Quantity B is greater.",
+      "The quantities are equal t\\\\lO",
+      "The relationship cannot be detennine.d from the inf on.nation given. Select ,one answer choke."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n.6.MN0 is inscribed in semicircle ~0 ,vith radius r.\n.Quaati!Y...A .Quan tify.J!\nx2+y2 4r2\nQ 1 Quantity A is greater.\nO Quantity B is greater.\no The quantities are equal\nt\\\\lO\nO The relationship cannot be detennine.d from the inf on.nation given.\nSelect ,one answer choke.",
+     "ocr_header": {
+      "group": "22",
+      "number": 2
+     },
+     "answer": "C",
+     "explanation": "Diameter^2 vs (2r)^2"
+    }
+   ]
+  },
+  {
+   "group": "32",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 53,
+     "type": "numeric_entry",
+     "stem": "A stone was dropped into a stiU pond and produced concentric circular ripples on the surface of the water. The radius of the outermost ripple increased at a constant rate of x feet per second .. If the area of the circular region enclosed by the outermost ripple was 400x square feet 10 seconds after the stone hit the water what is the value of x? Enter your answer as an integer or _a decimal in the answer box .. Backspace to e.rase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nA stone was dropped into a stiU pond and produced concentric circular ripples on the surface of the water. The radius of the\noutermost ripple increased at a constant rate of x feet per second .. If the area of the circular region enclosed by the outermost\nripple was 400x square feet 10 seconds after the stone hit the water what is the value of x?\nEnter your answer as an integer or _a decimal in the answer box .. Backspace to e.rase.",
+     "ocr_header": {
+      "group": "32",
+      "number": 8
+     },
+     "answer": "2",
+     "explanation": "10 sec=10x. (10x)^2=400. x^2=4. x=2. Tangent angles are always right angles. ABO=ADO=90 degrees."
+    }
+   ]
+  },
+  {
+   "group": "34",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 55,
+     "type": "multiple_choice",
+     "stem": "The figure represents a 5-foot-wide circular ,valkway that is bounded by hvo concentric circles. The outer boundary of the walk\\.vay is approximately how many feet longer than the inner boundary of the Vlalkway? 01 0 ·01 5",
+     "choices": [
+      "20",
+      "30",
+      "40"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe figure represents a 5-foot-wide circular ,valkway that is bounded by hvo concentric circles. The outer boundary of the walk\\.vay\nis approximately how many feet longer than the inner boundary of the Vlalkway?\n01 0\n·01 5\n0 20\n0 30\n0 40\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "34",
+      "number": 10
+     },
+     "answer": "D",
+     "explanation": "2π(r+5) – 2πr. 2πr+10π–2πr=10π. 10*3.14=Approx 30."
+    }
+   ]
+  },
+  {
+   "group": "43",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 11,
+     "page": 56,
+     "type": "multiple_choice",
+     "stem": "c.,",
+     "choices": [
+      "In the figure. ARD is an arc of a circle centered at point 0, ABCD is a rectangle, and CD=~ . What is the area oft.be shaded region? •"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nc.,\n0 ./)\nIn the figure. ARD is an arc of a circle centered at point 0, ABCD is a rectangle, and CD=~ . What is the area oft.be shaded region?\n•\nSelect one answer cho[ce.",
+     "ocr_header": {
+      "group": "431",
+      "number": 11
+     },
+     "answer": "E",
+     "explanation": "Form equations with a and solve."
+    }
+   ]
+  },
+  {
+   "group": "45",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 57,
+     "type": "multiple_choice",
+     "stem": "A circle is inscribed in a square. If a point is to be chosen at randon1 from the square region vvhat is the probability that the point chosen ,vill lie .inside the circular region? 1",
+     "choices": [
+      "1r 2"
+     ],
+     "raw_text": "A circle is inscribed in a square. If a point is to be chosen at randon1 from the square region vvhat is the probability that the point\nchosen ,vill lie .inside the circular region?\n1\no - 1r\n2\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "45",
+      "number": 12
+     },
+     "answer": "E",
+     "explanation": "Ratio of area. S^2:S^2*π/4→1:π/4."
+    }
+   ]
+  },
+  {
+   "group": "46",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 58,
+     "type": "quantitative_comparison",
+     "stem": "The area of a circular region with radius r is Sn",
+     "quantity_a": "The area of a circular region with radius 3r",
+     "quantity_b": "451t",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B· is greater.",
+      "The t\\vo quantities are equal.",
+      "The relationship cannot be determined fi~om the infon11ation given. SeJect one answer choicer"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe area of a circular region with radius r is Sn\nQuantity A Quantity B\nThe area of a circular region with radius 3r 451t\nO Quantity A is greater.\nO Quantity B· is greater.\nO The t\\vo quantities are equal.\n,Q The relationship cannot be determined fi~om the infon11ation given.\nSeJect one answer choicer",
+     "ocr_header": {
+      "group": "46",
+      "number": 3
+     },
+     "answer": "C",
+     "explanation": "5π*(3)^2=45π"
+    }
+   ]
+  },
+  {
+   "group": "60",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 61,
+     "type": "multiple_choice",
+     "stem": "In the figure above_ a square is inscribed in a circle, if the area of shaded region is 5x~ what is the area of the square?",
+     "choices": [
+      "10.r 1r- l"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the figure above_ a square is inscribed in a circle, if the area of shaded region is 5x~ what is the area of the square?\n0 10.r\n1r- l\nSelect one answer chofce.",
+     "ocr_header": {
+      "group": "60",
+      "number": 9
+     },
+     "answer": "E",
+     "explanation": "Diagonal=Diameter."
+    }
+   ]
+  },
+  {
+   "group": "61",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 62,
+     "type": "quantitative_comparison",
+     "stem": "The area of the shaded sernicircular regio:n is 64n. !luamti!Y. A Quantity B The length of radius OR 10",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The two quantities. are equal",
+      "The relationship cannot be detennined frotn the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe area of the shaded sernicircular regio:n is 64n.\n!luamti!Y. A Quantity B\nThe length of radius OR 10\nO Quantity A is greater.\nO Quantity Bis greater.\n,Q The two quantities. are equal\n,Q The relationship cannot be detennined frotn the information given.\nSelect one answer choice.,",
+     "ocr_header": {
+      "group": "61",
+      "number": 2
+     },
+     "answer": "A",
+     "explanation": "128 is larger than 100."
+    }
+   ]
+  },
+  {
+   "group": "66",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 15,
+     "page": 64,
+     "type": "multiple_choice",
+     "stem": "The figure above shows five congn1ent circles each with radius 2 such that each of the five circles is tangent to two other congn1ent circles and to a sn1aller inner circle. Tbe perime er of the figure is co1nposed of 5 line seg1nents of length x and 5 circular arcs of length y. What is the perimeter of the figure?",
+     "choices": [
+      "sn+15",
+      "4n:+20",
+      "Sn:+20",
+      "4n:+25",
+      "5n+25 Select one a.nswer choice."
+     ],
+     "raw_text": "The figure above shows five congn1ent circles each with radius 2 such that each of the five circles is tangent to two other congn1ent\ncircles and to a sn1aller inner circle. Tbe perime er of the figure is co1nposed of 5 line seg1nents of length x and 5 circular arcs of length\ny. What is the perimeter of the figure?\no sn+15\nQ 4n:+20\n0 Sn:+20\n0 4n:+25\nQ 5n+25\nSelect one a.nswer choice.",
+     "ocr_header": {
+      "group": "66",
+      "number": 15
+     },
+     "answer": "B",
+     "explanation": "x=diameter. So 5x=20. 5y=2πr or 4π"
+    }
+   ]
+  },
+  {
+   "group": "71",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 5,
+     "page": 65,
+     "type": "multiple_choice",
+     "stem": "If the ratio of the area of circular region C1 to the area of the circular region ,C2 is 4 to 9, '1vhat is the ratio of the diameter of C1 to the diameter of C2?",
+     "choices": [
+      "1 to 3",
+      "2 to 3",
+      "3to4",
+      "4to9",
+      "5 to 9"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf the ratio of the area of circular region C1 to the area of the circular region ,C2 is 4 to 9, '1vhat is the ratio of the diameter of C1 to the\ndiameter of C2?\n0 1 to 3\n0 2 to 3\n0 3to4\n0 4to9\n0 5 to 9\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "711",
+      "number": 5
+     },
+     "answer": "B",
+     "explanation": "2 dimension vs 1 dimension. Area vs length. Always square ratio."
+    }
+   ]
+  },
+  {
+   "group": "59",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 66,
+     "type": "multiple_choice",
+     "stem": "If a rectangular roo1n has length 20 meters width l 0 meters and hejght 4 1neters, then the volume of the roo1n is how many cubic centitneters?",
+     "choices": [
+      "80000",
+      "800,000",
+      "8 000 000",
+      "80,000~000",
+      "800,000,000"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf a rectangular roo1n has length 20 meters width l 0 meters and hejght 4 1neters, then the volume of the roo1n is how many cubic\ncentitneters?\n0 80000\nO 800,000\n0 8 000 000\nO 80,000~000\nO 800,000,000\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "59",
+      "number": 5
+     },
+     "answer": "E",
+     "explanation": "20*10*4* (100)^3 = 800 * 10^6 = 800,000,000."
+    }
+   ]
+  },
+  {
+   "group": "65",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 67,
+     "type": "multiple_choice",
+     "stem": "A certain type of 1nate1ial has a n1ass of 2. 5 grams per cubic centimeter. A bar of this 1naterial in the shape of a rectangular solid has a rnass of 800 grams. If the, bar is 3 centi1neters ,vide and is 3 times as. long as it is high, approxitnately ho,v many cenfmeters high is the bar? 06 o9 018 027 Q35 Select one answ1er choice.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nA certain type of 1nate1ial has a n1ass of 2. 5 grams per cubic centimeter. A bar of this 1naterial in the shape of a rectangular solid has a\nrnass of 800 grams. If the, bar is 3 centi1neters ,vide and is 3 times as. long as it is high, approxitnately ho,v many cenfmeters high is the\nbar?\n06\no9\n018\n027\nQ35\nSelect one answ1er choice.",
+     "ocr_header": {
+      "group": "65",
+      "number": 5
+     },
+     "answer": "A",
+     "explanation": "800/2.5=320. 320/3=3x^2. x^2=36 approx. x=6. 3x=18"
+    }
+   ]
+  },
+  {
+   "group": "68",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 68,
+     "type": "multiple_choice",
+     "stem": "A certain device is a rectangular box with dimensions 20 inches by 5 inches by 6 inches. If the device bas mass 1 7 kilograms, then the device's density is approximately how many kilograms per cubic foot? (Density is the ratio of mass to vohnne, and 1 foot=I2 inches.)",
+     "choices": [
+      "20",
+      "30",
+      "40",
+      "so",
+      "60"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nA certain device is a rectangular box with dimensions 20 inches by 5 inches by 6 inches. If the device bas mass 1 7 kilograms, then the\ndevice's density is approximately how many kilograms per cubic foot? (Density is the ratio of mass to vohnne, and 1 foot=I2 inches.)\n0 20\n0 30\n0 40\no so\n0 60\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "68",
+      "number": 10
+     },
+     "answer": "D",
+     "explanation": "Find the volume by dividing by 12 then divide the mass by volume."
+    }
+   ]
+  }
+ ],
+ "formulas_and_techniques": "CIRCLES &\nSOLID GEOMETRY\n   BY GREMLIN’S GRE\n\nFORMULAS AND TECHNIQUES\n                         Circles\n                                  G l  R n's\n                                         i\n                                             E\n                                    m\n                         RE\n                           Area        =    r2\n                       Circumference   =   2 r\n  These two can be\n                        Arc Length     =         x 2 r\n                                           360\n found using unitary\n   method, so no        Sector Area    =         x   r2\n                                           360\n   worries if you\n forget the formula\n\nNecessary Theorems\n                                  r\n                            120\n                                  r\n                                      2\n                                             R n's\n  When two circles pass through each other’s centers, the angle\n                                               i\n   formed at either center by joining it to the two points of\n                                          G l\n                                                      E\n                   intersection is always 120°.\n                                            m\n                           RE\n In a quadrilateral inscribed in a        The angle at the center of a\n circle, each pair of opposite            circle is always twice the angle\n angles always adds up to 180°            at the circumference standing\n                                          on the same arc.\n\nSince the angle at the\ncenter is twice the angle at\nthe circumference, and a\ndiameter makes 180° at the\ncenter, any angle\nsubtended by a diameter is\nalways 90°\n                                              R n's\n(Very important for the GRE)\n                                     G l        i\n                                                         E\n                                       m\n                               RE\n                   Square : Circle           =      4:π\n                   Circle : Square           =      π:2\n                    ( The second shape is inscribed within\n                               the first shape)\n\nBasic Formulas\n Cylinder\n                         Volume      =     r 2h\n                                   R n's\n                      Surface Area   =    2 r(r + h)\n                                     i\n Cube\n                           G l\n                                         E\n                             m\n                         Volume      =     l\n                                               3\n                      RE\n                      Surface Area   =    6l\n                                                   2\n                        Diagonal     =   √3 · l\n  Rectangular Solid\n                         Volume      =    l·b·h\n                      Surface Area   =   2(lb + bh + lh)\n                                          2                2\n                                     = √( l + b + h )\n                                                       2\n                        Diagonal\n\nBasic Formulas\n Pyramid\n                                         1\n                      Volume     =           x Base x Height\n                                         3\n                                 R n's\n                 Surface Area    =       Area of Base +\n                                         4(Area of Each\n                                            Triangle)\n                                   i\n Cone\n                         G l\n                                              E\n                           m\n                   RE\n                                             1\n                      Volume         =               r2 h\n                                             3\n Sphere\n                                                 4\n                        Volume           =             r3\n                                                 3\n                    Surface Area         =       4 r2\n\nLines and Circles through Points\n No of Points       How many Straight Lines?   How many Circles?\n        1               Infinitely Many          Infinitely Many\n        2                 Exactly One            Infinitely Many\n                                           R n's\n    3(NC*)                   None                  Exactly One\n                                               At most One (if the\n                                             i\n    4(NC*)                   None\n                                    G l\n                                               points are concyclic)\n                                                   E\n*NC = Non - Collinear\n                                      m\n                             RE\n When comparing two shapes,\n think in ratios — whether it’s\n angles, areas, volumes, or\n any other measure.\n                                For inside–outside problems,\n                                always take the outer\n                                measure minus the inner\n                                measure to get what’s left in\n                                between.\n\nProblems",
+ "answer_key_entries_without_question_page": [
+  {
+   "group": "34",
+   "number": 8,
+   "answer": "E",
+   "explanation": "CBO=70 degrees. CDO=50 degrees. X+Y=360–(50+70)=240."
+  }
+ ]
+}

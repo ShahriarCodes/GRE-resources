@@ -1,0 +1,1310 @@
+{
+ "title": "10 Algebra Fundamentals",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+ "source_pdf_drive_id": "1C7bykPk-0u8VKrlngnhMshyVd1ufnM3g",
+ "source_pdf_url": "https://drive.google.com/file/d/1C7bykPk-0u8VKrlngnhMshyVd1ufnM3g/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "44",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 3,
+     "type": "multiple_choice",
+     "stem": "Which of the following values of x satisfies the equation ; == n! for some positive integer n?",
+     "choices": [
+      "160",
+      "360",
+      "580 ,0 720",
+      "1440 S·elect one answe·r chotce."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhich of the following values of x satisfies the equation ; == n! for some positive integer n?\n,o 160\n,Q 360\n0 580\n,0 720\nO 1440\nS·elect one answe·r chotce.",
+     "ocr_header": {
+      "group": "44",
+      "number": 9
+     },
+     "answer": "E",
+     "explanation": "Check for factorial values: 1,2,6,24,120,720."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 5,
+     "type": "multiple_choice",
+     "stem": "",
+     "choices": [
+      "3 .. ·9318· •· ·. '. *10-49 ,,",
+      "-1.7804*10-51",
+      "-J.14*10-lOO",
+      "1.7804*10-51",
+      "3.9318*10-49"
+     ],
+     "raw_text": ",Q - · - 3 .. ·9318· •· ·. '. *10-49 ,,\n,o -1.7804*10-51\n0 -J.14*10-lOO\n0 1.7804*10-51\n0 3.9318*10-49\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "44",
+      "number": 10
+     },
+     "answer": "A",
+     "explanation": "10^–49*(0.0282–3.96)."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 6,
+     "type": "multiple_choice",
+     "stem": "1",
+     "choices": [
+      "(t 1012)? If 1 r s t 2 then of the following, which is closest tor+ (s x 106 x",
+      "(r'+ S +t) X 106",
+      "3s X 109",
+      "t X 1012",
+      "(r+s+t) X 1012",
+      "(r·+ s +t) x 1018 Sele.ct one a swer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE 1\n< < < < + (t 1012)?\nIf 1 r s t 2 then of the following, which is closest tor+ (s x 106 ) x\n0 (r'+ S +t) X 106\n0 3s X 109\n0 t X 1012\nO (r+s+t) X 1012\n,Q (r·+ s +t) x 1018\nSele.ct one a swer choice.",
+     "ocr_header": {
+      "group": "44",
+      "number": 12
+     },
+     "answer": "C",
+     "explanation": "Consider r=s=t for ease of comparison and only look for the closest exponent."
+    }
+   ]
+  },
+  {
+   "group": "14",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 4,
+     "type": "multiple_choice",
+     "stem": "What is the least integer that can be expressed as a product of four different integers each of\\vhich has a value bernreen -5 and 4 inclusive?",
+     "choices": [
+      "60",
+      "L~O",
+      "180",
+      "240",
+      "500"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhat is the least integer that can be expressed as a product of four different integers each of\\vhich has a value bernreen -5 and 4\ninclusive?\n0 - 60\n0 - L~O\n0 - 180\n0 - 240\n0 - 500\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 7
+     },
+     "answer": "D",
+     "explanation": "-4*-3*4*-5= -240. Think in pairs."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 64,
+     "type": "quantitative_comparison",
+     "stem": "0< .xY<l y is an integer",
+     "quantity_a": "y",
+     "quantity_b": "0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The nvo quantities are equal.",
+      "The relationship cannot be deten11ined from the .infonnation given .. Select one answ 1er choiteao"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n0< .xY<l\ny is an integer\n.Quantity_A !J uantity_ll\ny 0\nO Quantity A is greater.\nO Quantity B is greater.\nO The nvo quantities are equal.\nO The relationship cannot be deten11ined from the .infonnation given ..\nSelect one answ 1er choiteao",
+     "ocr_header": {
+      "group": "14",
+      "number": 3
+     },
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "group": "10",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 7,
+     "type": "numeric_entry",
+     "stem": "What is the nearest integer to the value of ,v27 64? Enter your answer as an integer or a decimal in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\n+\nWhat is the nearest integer to the value of ,v27 64?\nEnter your answer as an integer or a decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "10",
+      "number": 11
+     },
+     "answer": "4",
+     "explanation": "4.5^3=9*9*9/8=729/8=91.125 > 91 so root is less than 4.5"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 54,
+     "type": "quantitative_comparison",
+     "stem": "The dia1neter of the circle centered at O is d. Quantify~ Quan ti!Y...B. 5d The perin1eter of triangle AOB -3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater ..",
+      "The t\\vo quantities are equat",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe dia1neter of the circle centered at O is d.\nQuantify~ Quan ti!Y...B.\n5d\nThe perin1eter of triangle AOB -3\nO Quantity A is greater.\nO Quantity B is greater ..\nO The t\\vo quantities are equat\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 3
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 55,
+     "type": "quantitative_comparison",
+     "stem": "M, a, and b are positive numbers. Qnanti!:y_A Quautity_J! M(a2+ b2) M(a+b)2 12 12",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater..",
+      "The t\\vo quantities are equal.",
+      "The relationship cannot be deten11ined from the in.formation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nM, a, and b are positive numbers.\nQnanti!:y_A Quautity_J!\nM(a2+ b2) M(a+b)2\n12 12\nO Quantity A is greater.\n,o Quantity B is greater..\nO The t\\vo quantities are equal.\nO The relationship cannot be deten11ined from the in.formation given.\nSelect one answer choice,.",
+     "ocr_header": {
+      "group": "10",
+      "number": 5
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 56,
+     "type": "multiple_choice",
+     "stem": "h2 + h If t == 2 and is an integer from -5 to 2, inclusive, then the greatest possible value oft is how 1nuch more than the least possible value oft?",
+     "choices": [
+      "16",
+      "18",
+      "21",
+      "25",
+      "27 Select one answ·er choi.ce."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nh2 + h\nIf t == 2 and is an integer from -5 to 2, inclusive, then the greatest possible value oft is how 1nuch more than the least possible\nvalue oft?\n0 16\n0 18\n0 21\n0 25\n0 27\nSelect one answ·er choi.ce.",
+     "ocr_header": {
+      "group": "10",
+      "number": 6
+     },
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "group": "20",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 8,
+     "type": "multiple_choice",
+     "stem": "/¾i For which of the following values of x does the expression represent an irrational number?",
+     "choices": [
+      "12.5 36 . 5",
+      "53",
+      "71",
+      "95 Sele,ct one answer choice .."
+     ],
+     "raw_text": "/¾i\nFor which of the following values of x does the expression represent an irrational number?\nO 12.5\n36 . 5\n0 53\n0 71\n0 95\nSele,ct one answer choice ..",
+     "ocr_header": {
+      "group": "20",
+      "number": 9
+     },
+     "answer": "D",
+     "explanation": "Irrational = Non-regular roots (Results in recurring decimal) k and n have to be multiples of 5 and 7 respectively with a ratio of 5:7"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 25,
+     "type": "multiple_choice",
+     "stem": "1 m Which of the following double inequalities involving is true?",
+     "choices": [
+      "v'D.8 <",
+      "O 0.2 10 0.2 < v'([s < 0.4",
+      "0.4 < .J'o.s < 0.6",
+      "0.6 < v'i[s < 0.8",
+      "0.8 < v'i[s < 1.0"
+     ],
+     "raw_text": "1\nm\nWhich of the following double inequalities involving is true?\n< v'D.8 <\n,Q O 0.2\n10 0.2 < v'([s < 0.4\n0 0.4 < .J'o.s < 0.6\n0 0.6 < v'i[s < 0.8\n0 0.8 < v'i[s < 1.0",
+     "ocr_header": {
+      "group": "20",
+      "number": 13
+     },
+     "answer": "E",
+     "explanation": "Must be greater than 0.8."
+    }
+   ]
+  },
+  {
+   "group": "34",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 9,
+     "type": "multiple_choice",
+     "stem": "If k and n are each positive integers. between 12 and 30 then ;:.: will be equal to ~ for how many pairs of k n)?",
+     "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "Seventeen",
+      "ineteen"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf k and n are each positive integers. between 12 and 30 then ;:.: will be equal to ~ for how many pairs of k n)?\nO Two\nO Three\nO Four\nO Seventeen\n0 ineteen\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "34",
+      "number": 12
+     },
+     "answer": "A",
+     "explanation": "Cases: k→15,20, n→21,28."
+    }
+   ]
+  },
+  {
+   "group": "19",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 10,
+     "type": "quantitative_comparison",
+     "stem": "a and b are positive integers and a < b. Quanti!y_A Quanti!y_B 1 I",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater. The two quantities are equal.",
+      "The relationship cannot be detem1ined fron.1 the inforn1ation given."
+     ],
+     "raw_text": "a and b are positive integers and a < b.\nQuanti!y_A Quanti!y_B\n1 I\nO Quantity A is greater.\nO Quantity B is greater.\nThe two quantities are equal.\nO The relationship cannot be detem1ined fron.1 the inforn1ation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 3
+     },
+     "answer": "B",
+     "explanation": "Cross-multiply and remove the same terms from both sides."
+    }
+   ]
+  },
+  {
+   "group": "18",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 11,
+     "type": "quantitative_comparison",
+     "stem": "l < x < 2",
+     "quantity_a": "1 2 3 - +- - - X X X",
+     "quantity_b": "",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship ca1u1ot be determined from the inf onnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nl < x < 2\nQuanti:ty.,A :Quantity_Jl\n1 2 3\n- +- - -\nX X X\n0 Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship ca1u1ot be determined from the inf onnation given.\nSelect ·one answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D",
+     "explanation": "Remove all the x on one side and constants on other side to compare."
+    }
+   ]
+  },
+  {
+   "group": "25",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 12,
+     "type": "multiple_choice",
+     "stem": "y<x y=rs z=rxy If r s x y and z are positive even integers that are related by the system shovvn, ,vhat is the median of the integers r s x y and z?",
+     "choices": [
+      "r",
+      "s",
+      "x",
+      "y",
+      "z Sel,ect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\ny<x\ny=rs\nz=rxy\nIf r s x y and z are positive even integers that are related by the system shovvn, ,vhat is the median of the integers r s x y and z?\nO r\nO s\no x\nO y\no z\nSel,ect one answer choice.",
+     "ocr_header": {
+      "group": "25",
+      "number": 11
+     },
+     "answer": "D",
+     "explanation": "R and S < Y < X < Z. Y is the median."
+    }
+   ]
+  },
+  {
+   "group": "37",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 13,
+     "type": "multiple_choice",
+     "stem": "If 1 < r < s < t, which of the following is. closest in value to the product r st?",
+     "choices": [
+      "r(s -l}t",
+      "(r-l)st",
+      "rs(t-1)",
+      "r(s +l)t",
+      "(r+l)st"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf 1 < r < s < t, which of the following is. closest in value to the product r st?\nO r(s -l}t\nO (r-l)st\nO rs(t-1)\no r(s +l)t\no (r+l)st\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "37",
+      "number": 11
+     },
+     "answer": "C",
+     "explanation": "Subtract the smallest value to find the closest value."
+    }
+   ]
+  },
+  {
+   "group": "5",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 14,
+     "type": "multiple_choice",
+     "stem": "Jrx , ffe v\"x If x < -1, which of the following shows from least to largest?",
+     "choices": [
+      "1 5fx __ 33 ___ /;; X -__ - v<h v~ ~"
+     ],
+     "raw_text": "Jrx , ffe v\"x\nIf x < -1, which of the following shows from least to largest?\n0 1 5fx __ 33 ___ /;; X\n-__ - v<h v~\n~\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 12
+     },
+     "answer": "C",
+     "explanation": "Compare without the sign at first then consider the sign. Odd exponent=negative values have negative roots. Sm"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 47,
+     "type": "quantitative_comparison",
+     "stem": "II Quantity.A ~uantilfy.J! V625 5,/5",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B i.s greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be detennined from the infonnation given."
+     ],
+     "raw_text": "II\nQuantity.A ~uantilfy.J!\nV625 5,/5\nO Quantity A is greater.\nO Quantity B i.s greater.\nO The two quantities are equal.\nO The relationship cannot be detennined from the infonnation given.\nSelect one answer choj ce.",
+     "ocr_header": {
+      "group": "5",
+      "number": 1
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 48,
+     "type": "quantitative_comparison",
+     "stem": "X 2 y=3 z=5 Qaantify...A Quantity_!! - 1 . - 2 x; )- 2 X yz",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The h-vo quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n..\nX 2\ny=3\nz=5\nQaantify...A Quantity_!!\n- 1 . - 2 ( x; )- 2\nX yz\nO Quantity A is greater.\nO Quantity B is greater.\nO The h-vo quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer ,czhoice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 2
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "group": "72",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 15,
+     "type": "quantitative_comparison",
+     "stem": "<x, y>=(-l)x+y £or all integers x and y.",
+     "quantity_a": "<2a 41-b>",
+     "quantity_b": "<4a 2b-Ll> '",
+     "choices": [
+      ",Quantity A is greater.",
+      "QuantityB is greater..",
+      "The two quantities are equal.",
+      "The relationship cannot be detennined fronri the information given. Sel,e·ct one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n<x, y>=(-l)x+y £or all integers x and y.\nQuanfity..A, Quantity:J!\n<2a 41-b> <4a 2b-Ll>\n'\nO ,Quantity A is greater.\nO QuantityB is greater..\nO The two quantities are equal.\nO The relationship cannot be detennined fronri the information given.\nSel,e·ct one answer choice.",
+     "ocr_header": {
+      "group": "72",
+      "number": 2
+     },
+     "answer": "A",
+     "explanation": "(–1)^(2a+4b)=1 as 2a+4b=even. (–1)^(4a+2b+1)= –1. as 4a+2b+1=odd."
+    }
+   ]
+  },
+  {
+   "group": "46",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 16,
+     "type": "multiple_select",
+     "stem": "6 For ,vhich of the foHowing values of xis the inequality (x- 4f\\x! 5) < 0 satisfied? {x- 2) Indicate all such values. !Dl-9 1□1 -s -2 ,- □1 0 :□1 1 D16 Select one or mo,r,e answer ehoi,ces.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\n6\nFor ,vhich of the foHowing values of xis the inequality (x- 4f\\x! 5) < 0 satisfied?\n{x- 2)\nIndicate all such values.\n!Dl-9\n1□1 -s\n-2\n,-\n□1 0\n:□1 1\nD16\nSelect one or mo,r,e answer ehoi,ces.",
+     "ocr_header": {
+      "group": "4",
+      "number": 7
+     },
+     "answer": "B, F",
+     "explanation": "Can’t be negative as exponents are even. Only equal to 0."
+    }
+   ]
+  },
+  {
+   "group": "40",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 17,
+     "type": "quantitative_comparison",
+     "stem": "(x - l)(x - 2)(x + 1)2 > O Quanti!}:A :Q oanti!y. B X 0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the · nf onnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n(x - l)(x - 2)(x + 1)2 > O\nQuanti!}:A :Q oanti!y. B\nX 0\nO Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the · nf onnation given.\nSelect one answer choice~",
+     "ocr_header": {
+      "group": "40",
+      "number": 2
+     },
+     "answer": "D",
+     "explanation": "(x+1)^2>0 so x can be any value. Thus inconclusive."
+    }
+   ]
+  },
+  {
+   "group": "9",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 18,
+     "type": "quantitative_comparison",
+     "stem": "y > 1, 001",
+     "quantity_a": "vY",
+     "quantity_b": "y 100",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The t\\vo quantities are equal.",
+      "The relationship cannot be detennined from he information given. Select one a nswet choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\ny > 1, 001\nQuantity.A Quantity.J!\ny\nvY\n100\nO Quantity A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be detennined from he information given.\nSelect one a nswet choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 2
+     },
+     "answer": "B",
+     "explanation": "Cube both sides to remove the cube root, then cross multiplication, input the range of value, and then compare."
+    }
+   ]
+  },
+  {
+   "group": "38",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 19,
+     "type": "quantitative_comparison",
+     "stem": "x is an integer and ~ < 3:£\" < 90.",
+     "quantity_a": "The number of possible values of x",
+     "quantity_b": "6",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The t\\vo quantities are equal.",
+      "The relationship cannot be determined from the information given. Select one ,answ,er choke."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nx is an integer and ~ < 3:£\" < 90.\nQuantity A Quantity B\nThe number of possible values of x 6\nO Quantity A is greater.\nO Quantity Bis greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one ,answ,er choke.",
+     "ocr_header": {
+      "group": "38",
+      "number": 4
+     },
+     "answer": "C",
+     "explanation": "Min value= –1. Max Value=4. Total possible integers = 6."
+    }
+   ]
+  },
+  {
+   "group": "4",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 20,
+     "type": "multiple_choice",
+     "stem": "If n is an integer what is the least possible value of + 3) (3-n) 3n",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4 SeJe,ct one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf n is an integer what is the least possible value of + ( 3) (3-n)\n3n\n0 1\n0 2\n0 3\n0 4\nSeJe,ct one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 9
+     },
+     "answer": "E",
+     "explanation": "Make cases for different integer exponents and see the direction of values."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 44,
+     "type": "quantitative_comparison",
+     "stem": "x js a positive integers.",
+     "quantity_a": "l)x",
+     "quantity_b": "1)-x",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The two quantities are equal.",
+      "Tl e relationship cannot be determined fron1 the inf onnation given. Sel,ect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nx js a positive integers.\nQuanti.!Y..A Quantity.J!\n(- l)x (- 1)-x\n0 Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO Tl e relationship cannot be determined fron1 the inf onnation given.\nSel,ect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 2
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 45,
+     "type": "quantitative_comparison",
+     "stem": ".Qnantity_A :Qnantity_J! (2m + 1)2: (2(m + 1))2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The nvo quantities are equal.",
+      "The relationship cannot be detem1ined from the infonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n.Qnantity_A :Qnantity_J!\n(2m + 1)2:\n(2(m + 1))2\nO Quantity A is greater.\nO Quantity B is greater.\nO The nvo quantities are equal.\nO The relationship cannot be detem1ined from the infonnation given.\nSelect one answer chofce.",
+     "ocr_header": {
+      "group": "4",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 46,
+     "type": "multiple_choice",
+     "stem": "If ½ is one solution of the equation 8x2 + - 0, where k is a constant what is the other solution of the equation. 2x k == 3",
+     "choices": [
+      "-4 1",
+      "-2",
+      "-1 4 1",
+      "4"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf ½ is one solution of the equation 8x2 + - 0, where k is a constant what is the other solution of the equation.\n2x k ==\n3\n0 -4\n1\n0 -2\n0 -1\n4\n1\n0 4\nSelect one answer choice~",
+     "ocr_header": {
+      "group": "4",
+      "number": 14
+     },
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "group": "12",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 21,
+     "type": "multiple_choice",
+     "stem": "On the number line above, the points with coordinates a, b and c are in the order indicated. Which of the following 1nust be true?",
+     "choices": [
+      "a+b = c",
+      "a+c = b",
+      "b-a < c",
+      "ac > bc",
+      "ab > ac Select one answ,er chofce."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nOn the number line above, the points with coordinates a, b and c are in the order indicated. Which of the following 1nust be true?\nO a+b = c\nO a+c = b\nO b-a < c\nO ac > bc\nQ ab > ac\nSelect one answ,er chofce.",
+     "ocr_header": {
+      "group": "12",
+      "number": 6
+     },
+     "answer": "E",
+     "explanation": "Remove “a” from both side and change the sign. b<C."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 58,
+     "type": "quantitative_comparison",
+     "stem": "a+b )( c+d)=0 ct-d Quantity.A ~uanti!}:J! -a b",
+     "choices": [
+      "Quantity A is greater.",
+      "·Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the .infonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n( a+b )( c+d)=0 ct-d\nQuantity.A ~uanti!}:J!\n-a b\n0 Quantity A is greater.\nO ·Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the .infonnation given.\nSelect one answer choice\"",
+     "ocr_header": {
+      "group": "12",
+      "number": 1
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 59,
+     "type": "quantitative_comparison",
+     "stem": "x 1s a nega 1ve 1n eger Qnantij:y..A Q uantify.J! (2x )2 (x2)X",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The t\\vo quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n. . .\nx 1s a nega 1ve 1n eger\nQnantij:y..A Q uantify.J!\n(2x )2 (x2)X\n0 Quantity A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 2
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 60,
+     "type": "quantitative_comparison",
+     "stem": "H == B Qnanti:ty_A Q nantitx . .!! 32y 3- 21!",
+     "choices": [
+      "Quantity A is greater.",
+      "·Quantity B is greater.",
+      "The tvvo quantities are equal.",
+      "The relationship cannot be determined from the infonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nH == B\nQnanti:ty_A Q nantitx . .!!\n32y 3- 21!\nO Quantity A is greater.\nO ·Quantity B is greater.\nO The tvvo quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer choice.,",
+     "ocr_header": {
+      "group": "12",
+      "number": 5
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 61,
+     "type": "multiple_choice",
+     "stem": "One-half of 8150 is equal to which of the following?",
+     "choices": [
+      "2149 ,0 2150",
+      "2199 ,o 2300",
+      "244g. Select one answ,er choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nOne-half of 8150 is equal to which of the following?\n0 2149\n,0 2150\n0 2199\n,o\n2300\n0 244g.\nSelect one answ,er choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 11
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 62,
+     "type": "numeric_entry",
+     "stem": "If .x > 0 and 2x2 - 3,x - 5, == 0 what is the value of x? x·= -- Enter your answer as an integer or a decimal in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nIf .x > 0 and 2x2 - 3,x - 5, == 0 what is the value of x? x·=\n--\nEnter your answer as an integer or a decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "11",
+      "number": 12
+     },
+     "answer": "2.5"
+    }
+   ]
+  },
+  {
+   "group": "50",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 22,
+     "type": "multiple_choice",
+     "stem": "If -1 < x < 0 and 1 < y < 2, which of the following statements 1nust be tn1le?",
+     "choices": [
+      "y < - 2x",
+      "xy < xy 2 >",
+      "y X ::r y 2",
+      "[xyl < (xy) . . 2 . 2",
+      "(x + y) < (x - y)"
+     ],
+     "raw_text": "If -1 < x < 0 and 1 < y < 2, which of the following statements 1nust be tn1le?\nO y < - 2x\no xy < xy 2\n>\n0 y X\n::r y\n2\n0 [xyl < (xy)\n. . 2 . 2\n0 (x + y) < (x - y)\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "50",
+      "number": 7
+     },
+     "answer": "E",
+     "explanation": "x–y > x+y. Because subtracting a negative number = adding and vice versa."
+    }
+   ]
+  },
+  {
+   "group": "52",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 23,
+     "type": "multiple_choice",
+     "stem": "U -1 < y < 0~ what is the relationsl1ip between y y 2 y3 and y 4?",
+     "choices": [
+      "y < y2 < yl < y4",
+      "yl < y < y2 < y4",
+      "y3 < y < y4 < y'l:",
+      "y < y\"' < y4 < y2",
+      "y <y3 < y2 < y4 Sele t one answer 'Choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nU -1 < y < 0~ what is the relationsl1ip between y y 2 y3 and y 4?\nO y < y2 < yl < y4\n,Q yl < y < y2 < y4\nQ y3 < y < y4 < y'l:\n,o y < y\"' < y4 < y2\n,o y <y3 < y2 < y4\nSele t one answer 'Choice.",
+     "ocr_header": {
+      "group": "52",
+      "number": 7
+     },
+     "answer": "D",
+     "explanation": "Squares values are positive so x^2 and x^4 are bigger. As the value is smaller than 1, so x^2>x^4. As x^3 was sma"
+    }
+   ]
+  },
+  {
+   "group": "56",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 24,
+     "type": "quantitative_comparison",
+     "stem": "l<x+y",
+     "quantity_a": "y2 x2",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "()uantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the infom1ation given. Sel,ect one answer choice .."
+     ],
+     "raw_text": "l<x+y\nQuantity-A .Qu.anti:ty...B\n+ y2\nx2 1\nO Quantity A is greater.\nO ()uantity B is greater.\nO The two quantities are equal.\n· The relationship cannot be determined from the infom1ation given.\nSel,ect one answer choice ..",
+     "ocr_header": {
+      "group": "6",
+      "number": 3
+     },
+     "answer": "D",
+     "explanation": "Values between 0 and 1."
+    }
+   ]
+  },
+  {
+   "group": "69",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 26,
+     "type": "quantitative_comparison",
+     "stem": "l < x < 2",
+     "quantity_a": "x+x- 1",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The hvo quantities are equal.",
+      "The relationship cannot be determined from the infonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nl < x < 2\nQuanti!YA Quantity B\nx+x- 1 2\n,o Quantity A is greater.\nO Quantity B is greater.\nO The hvo quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "69",
+      "number": 1
+     },
+     "answer": "A",
+     "explanation": "Take Lower limit or make the quantities comparable."
+    }
+   ]
+  },
+  {
+   "group": "2",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 27,
+     "type": "quantitative_comparison",
+     "stem": "Qnanti:ty..A Q uantify..J! # .,--.3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The t\\Vo quantities are equal.",
+      "The relationship cannot be determined from the .information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nQnanti:ty..A Q uantify..J!\n# .,--.3\nO Quantity A is greater.\nO Quantity Bis greater.\nO The t\\Vo quantities are equal.\nO The relationship cannot be determined from the .information given.\nSelect one answer choice.\n[page 28]\nCompiled by Gremlin's GRE\nSelect one or more answer choices thatr when used to complete the se·ntence, fit the meaning of the sentence as a\n·whole and produce completed se,ntences that are alik,e in m~eaning.\nIf lx-11 < 5 and !yr < 3,, which of the following inequalities 1nust be true for all possible values of the product xy?\nD -24 -12\n< xy <\nD -18 < xy < 18\n□ 0 < xy < 24\nD 6 < xy< 30\nD 12 < xy < 36\nS,elect one or more answer choices,.\n[page 29]\nCompiled by Gremlin's GRE\nc<0andd>0\nQuantity~ .Quantity..]!\n( :)2\nI .: I\nO Quantity A is greater.\nO Quantity B is greateL\nO The t\\:;vo quantities are equal.\nO The relationship cannot be detennined from the :information given.\nSelect one answ.er choice.\n[page 30]\nCompiled by Gremlin's GRE\nk>m\nQnanti!Y.A .Quantity B.\n]ml- I-kl lkl-1-ml\nO Quantity A is greater ..\nO Quantity B, is greater.\nO The two quantities are equal.\nO The relationship cfillllot be detennined from the information given.\nSelect one answer chotce,.\n[page 31]\nCompiled by Gremlin's GRE\nOn the number line which of the following represents the solution set of the inequality x 2 5x + ,6 < 0?\n-\nJ\n-·\n,. .\nI\n- I\nQ A\nO B\no c\nO D\nO E\nSelect one answer choice~\n[page 32]\nCompiled by Gremlin's GRE\n2 < lx-81 < tx - 9[\nQnantil!Y.A !1uanU!f. B\nX 6\nO Quantity A is greater.\nO Quantity B, is greater.\nO The nvo quantities aie equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer ,choice.\n[page 33]\nCompiled by Gremlin's GRE\nThe function f is defined J(n) ,3n2 + 2n + 5 for an integers n.\nby ==\nQ nantity...A_ ,Quantify_]!\nThe least value of f(n) for aH integers n 5\n0 Quantity A is greater.\nO Quantity B is greater.\nO The tvto quantities are equal.\nO The relationship cannot be determined from the inf on11ation given.\nSel,ect one answer choice.\n[page 34]\nIf r == p·n wher,e p is a prin1e number, and n is a positive integer, then define r 6. == ( r) ( n). For exainple., 25 == 52 then 25 .6. ===\n(25)(2)===50. Therefore, what is the value of 32~?\nEnter your answer as an integer or ,a decjmal in the answer ba . Backspace to erase,.\n[page 35]\nCompiled by Gremlin's GRE\nThe function f is defined by f(x) =x2-18x+56 for all 111m1bers x~ If rand t ar,e two different nmnbers such that :fir)= f(t) = 0. ,vhat\nr1t\nis the value of ?\nEnter your answer as an integer or a decimal in the answer box. Backspace to erase~",
+     "ocr_header": {
+      "group": "2",
+      "number": 5
+     },
+     "answer": "D",
+     "explanation": "Negative or positive.",
+     "continuation_pages": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 41,
+     "type": "quantitative_comparison",
+     "stem": "~uantity_l! 1 216",
+     "choices": [
+      "Quantity A is greater.",
+      "·Quantity B is greater.",
+      "The t\\Vo quantities are equal.",
+      "The relationship cannot be determined from the .infonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n~uantity_l!\n1\n216\nO Quantity A is greater.\nO ·Quantity B is greater.\nO The t\\Vo quantities are equal.\nO The relationship cannot be determined from the .infonnation given.\nSelect one answer choice.,",
+     "ocr_header": {
+      "group": "2",
+      "number": 1
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 42,
+     "type": "quantitative_comparison",
+     "stem": "Quanti:ty..A :Quantity..». x - 10 x - 20",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the infonnation given. Select one answ,er choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nQuanti:ty..A :Quantity..».\nx - 10 x - 20\n0 Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answ,er choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 2
+     },
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "group": "1",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 40,
+     "type": "multiple_choice",
+     "stem": "¾ If 2x - 3 == Sy 2, then x - y=",
+     "choices": [
+      "-0.5",
+      "0.5",
+      "1_0",
+      "2.5",
+      "5.0 Select one answ,er choice·."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n+ ¾\nIf 2x - 3 == Sy 2, then x - y=\n0 -0.5\n0 0.5\n0 1_0\n0 2.5\n0 5.0\nSelect one answ,er choice·.",
+     "ocr_header": {
+      "group": "1",
+      "number": 5
+     },
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "group": "3",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 43,
+     "type": "quantitative_comparison",
+     "stem": "n is an integer Quanti!Y..A ;)n",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the infonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nn is an integer\nQuanti!Y..A\n( ;)n\n0 Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 4
+     },
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "group": "6",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 49,
+     "type": "quantitative_comparison",
+     "stem": "a > l",
+     "quantity_a": "a a- 1",
+     "quantity_b": "a+J. - a",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities ~ue equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\na > l\nQuanti:ty..A ;Quantity.Ji\na a+J.\n-\na- 1 a\n0 Quantity A is greater.\nO Quantity B is greater.\nO The two quantities ~ue equal.\nO The relationship cannot be determined from the information given.\nSelect ·one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 4
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 50,
+     "type": "multiple_choice",
+     "stem": "",
+     "choices": [
+      "21",
+      "2- 1",
+      "2- 9",
+      "2- 10",
+      "2- 19"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n0 21\n0 2- 1\n0 2- 9\n0 2- 10\n0 2- 19\nSelect one answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "group": "8",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 51,
+     "type": "quantitative_comparison",
+     "stem": "For each positive integer n the function f(n) is defined by the equation f(n) == 2n(- 1t. Q11antity...A Quantity..Jl f(n + 1) - f(n) 0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The twu quan ities are equal.",
+      "The relationship cannot be determined from the infonnation given. Sel,ect one ,answer ,choice,."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nFor each positive integer n the function f(n) is defined by the equation f(n) == 2n(- 1t.\nQ11antity...A Quantity..Jl\nf(n + 1) - f(n) 0\nO Quantity A is greater.\nO Quantity Bis greater.\nO The twu quan ities are equal.\nO The relationship cannot be determined from the infonnation given.\nSel,ect one ,answer ,choice,.",
+     "ocr_header": {
+      "group": "8",
+      "number": 2
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 52,
+     "type": "quantitative_comparison",
+     "stem": "x 2z - xyz ·< 0 x<0andz>O .Quanti:ty_A Quantity_.!! X y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The nvo quantities are equal.",
+      "The relationship cannot be determined from the infonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nx 2z - xyz ·< 0\nx<0andz>O\n.Quanti:ty_A Quantity_.!!\nX y\nO Quantity A is greater.\nO Quantity B is greater.\nO The nvo quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 3
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 53,
+     "type": "multiple_choice",
+     "stem": "J If an integer x is to be randomly selected from among the integers between -3 and 3 inclusive , what is the probability that [x-21 > 0 ?",
+     "choices": [
+      "1"
+     ],
+     "raw_text": "J Compiled by Gremlin's GRE\nIf an integer x is to be randomly selected from among the integers between -3 and 3 inclusive , what is the probability that [x-21 > 0 ?\n0 1\nSelect one answer choi:ce.",
+     "ocr_header": {
+      "group": "8",
+      "number": 10
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "group": "11",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 57,
+     "type": "quantitative_comparison",
+     "stem": "y equals x percent of x _ where 0 < x < 100. Quantity-A. Quanti!Y.J! x percent of x y percent of y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater..",
+      "The two quantities are equal",
+      "The relationship cannot be detennined from the information given. Ser,ect 0ne answer choice~"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\ny equals x percent of x _ where 0 < x < 100.\nQuantity-A. Quanti!Y.J!\nx percent of x y percent of y\nO Quantity A is greater.\nO Quantity Bis greater..\nO The two quantities are equal\nO The relationship cannot be detennined from the information given.\nSer,ect 0ne answer choice~",
+     "ocr_header": {
+      "group": "11",
+      "number": 3
+     },
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "group": "13",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 63,
+     "type": "quantitative_comparison",
+     "stem": "l x>O y < O Qnantity_A :Quantity_!! (x - y)2 x2 +y'l",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given. Sel,ect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE l\nx>O\ny < O\nQnantity_A :Quantity_!!\n(x - y)2 x2 +y'l\nO Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSel,ect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 2
+     },
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "group": "15",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 65,
+     "type": "multiple_choice",
+     "stem": "1 27 Qnanti:ty..A :Q uantify_J! 3m n2 Quantity A is greater.",
+     "choices": [
+      "Quantity B is greater.",
+      "The tvlo quantities are equal.",
+      "The relationship cannot be determined from the informa ion given. Sel,ect ,one answer choke."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n....... 1\n27\nQnanti:ty..A :Q uantify_J!\n3m n2\nQuantity A is greater.\nO Quantity B is greater.\nO The tvlo quantities are equal.\nO The relationship cannot be determined from the informa ion given.\nSel,ect ,one answer choke.\n[page 66]\nCompiled by Gremlin's GRE\nThe function f is defined by £(x)=lx-al-lb-x[ for aH numbers x, where a and bare positive costants. What is the value off(-4)?\nO -a-b+8\n0 -a-b\nO a-b-8\nO a-b\no a+b\nSelect one answe'r choice.\n[page 67]\nCompiled by Gremlin's GRE\nsolutions of 2 + +\nOne of the the equation x bx c == 0 is -3.\nQnantij:y_A Quantity.J!\n3b c+9\n0 Quantity A is greater.\n10 Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the informa ion given.\nSelect one answer choice.\n[page 68]\nCompiled by Gremlin's GRE\nThe reciprocal of n equals 8 ti1nes the square of n.\nQoantity..A .QuantityJ!\n1\nn\n0 ·Quantity A is greater.\nO Quantity B, is greater.\nO The t\\llO quantities are equal.\nO The i-elationship cannot be determined from the infonnation given.\nSelect one answer choice.\n[page 69]\nCompiled by Gremlin's GRE\nX > -1\nQuantity.A Quantity...!!\nXl\n( : )3\ng\nO Quantity A is greater.\nO ·Quantity b is greater.\nO The two quantities are equal.\nO The relationship cannot be deternained from the infonnation given;\nSel,ect one ,answer ,choice.\n[page 70]\n.I\n•0 21\n,0 2-1\n,0 2-9\nSel,ect one a swer char1ce_.\n[page 71]\nIf -8 < h < 10 and h+m==-4 what is the least possible value of 111h?\no o\n0 -32\n-56\n-112\n0 -140\nSelect one a swer choice.\n[page 72]\nCompiled by Gremlin's GRE\nx+yi=O\nQnantij:y..A Q uantify.J!\n2(x + y) 2 (2x + 2y)2\n0 Quantity A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the informa ion given.\nSelect one answ.er choice.\n[page 73]\nCompiled by Gremlin's GRE\na and bare integers and a2 • b2=100.\nQuanti:ty_A ;Quantity...J!\na+b 10\nO Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the infonnation.\nSelect one answer choice.\n[page 74]\nCompiled by Gremlin's GRE\nIf x < y which of the f oHowing must be true?\n0 2x <y\nQ 2x >y\no x2 < y2\n0 2x~y < y\n0 2x-y < 2xy\nSel,ect one answer choice.\n[page 75]\nCompiled by Gremlin's GRE\nFor all integers x and y, the operation /1 is defined as xAy ==x if xy is ev,en, and xL!y ~ if xy is odd. What is the value of\n(-571172) Ii (-81) ?\nEnter your answer as an integer or a decjmal in the answer box. Backspace to erase ..\n[page 76]\n40 < r < s < t < 60\nr s and t are ev,en integers. What is the range of all tb:e possible values of 1+ s+t?\nEnter your answer as an integ,er or a decjmal in the answer box. Backspace to erase ..\n[page 77]\nCompiled by Gremlin's GRE\nWhich of the following inequalities is consistent with the staten1ent that the tin1e it took train K to travel r miles at a constant rate of s\nmiles per hour is less than the time it took train M to travel y miles at a constant rate of z nules per hour?\nO yz-rs > 0\n,Q rs-yz > O\nO rz-sy > O\nO sy-rz > O\nO cy-sz > O\nSelect one answer choice.\n[page 78]\nn is an integer.\nQuantity.A Quantity~\n(l )5,n {l)5+n\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nThe relationsl1ip cannot be determined fron1- the information given.\nSele\"ct one answer choice.\n[page 79]\nCompiled by Gremlin's GRE\nX y-3\ny=-x\n.Qnantity...A, .Quantity...!!\ny 2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The re la.ti on ship cannot be detennined from the information given.\nSelect one answer choice\n[page 80]\nx=,t=O\nQuanti!y_A .Quantity_B\nx,-3+y-3 + -3\n(x, y)\n, Quantity A is greater.\nO Quantity B is greater ..\nO The hvo quantities are equal..\nThe relationship cannot be detennined fro1n the inf onnation given.,\nSelect one ans er choice.\n[page 81]\n+ + + 1)\nWhich of the following is ,equal to (3x2 5,x - 4) - 2(x2 2x for all values of x?\n0 (x - 2) 2\n0 (x - l)(x + 5)\n(x - · 2)(x + 3)\n0 (x - · 3)(x + 2)\nO (x - 5)(,x+l)\nSelect one answer choice.\n[page 82]\nCompiled by Gremlin's GRE\nb, b)3 ~ a3 + + 3ab2' +\nFor all values of a and (a+ 3a2b b3.\nQuantity.A Quantijy_ll\n(c - 3 + 3(c - + 3(,c - + c3\nd) d) 2d d)d2 d3\nO Quantity A is greater ..\nO Quantity B is greater.\nO Tl1e two quantiti,es are equal.\nO The relationship cannot be deternnned fron1- the infom1ation given.\nSelect one answer chok:e.\n[page 83]\nn is an integer.\nQuanti!y...A Quanti!y_B\ni(_a)n(l)-n\n1\n3 · 2\nO Quantity A is greater.\nO Quantity B is greater.\nO The twu quantities are equal.\nO The relationship crumot be determined from the infom1ation given.\nSelect one answer choice.\n[page 84]\n11 Compiled by Gremlin's GRE\n7\n0 --\n- 18\noil\n7\n18\n0 -\n- 7\nSelect one answer choice.\n[page 85]\nCompiled by Gremlin's GRE\n2 - y\n,_. -\n:z: - 2\nQuanti!y_A Quanti:ty_ll\nX y\n- Quantity A is greater.\nQuantity Bis greater.\nO The t\\vo quantities are equal.\n0 The relationship cannot be detemuned fron1 the information given.\n1\nSelect one answer choice.\n[page 86]\nCompiled by Gremlin's GRE\nWhich of the following equa]s (8)(72)- 5?\no s-4\no s-5\n·O (72)-4 / 9\n0 (72)- 5 / 8\n'(72)-6/9\nI\nSelect one answer chok:e.\n[page 87]\nCompiled by Gremlin's GRE\nThe average (arithmetic mean) of 14 different positive integers in a set is 14. \"What is the great,est possible integer :in any such set?\nEnter your answer as an integ:er or a decimal in the a,nswer box. Backspace to en~se ..\n[page 88]\nCompiled by Gremlin's GRE\n3.8*625) - (0.24*62'6) ==\n0 2.36*625\n2.36*626\n0 3.56*'625\n3.56*626,\n0 3.76*625\nSelect one answer choice.\n[page 89]\nCompiled by Gremlin's GRE\n.Quantify~ Quanti:ty_B\n(5,5)(77) ((5)(7) )5+7\nO Quantity A is greater.\n0 1Quantity B, is greater.\n1\nO The two quantities are equal.\n0 The relationship cannot b,e detemrined fron1 the inforn1ation given.\nSel,ect one answer choice.\n[page 90]\nx-y > x\nx+y < y\nQuanti!y...A_ .Quanti!y_B\nX y\n· Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be detenruned fron1 the infon.nation given ..\nSe[,ect one ans·wer choice ..\n[page 91]\nCompiled by Gremlin's GRE\nThe functions f and g are defined by f(x) = l2x 11 and g(x)=3 for aH numbers x. Vvhat is the least value of c for which f (c) = g\n(c)?\nI I\nEnter your answer as an integer or a decimal in the answe.r box. Backspace to eirase.\n[page 92]\nx>O a11dy<0\nQuanti!y_A Quantity_B\nx+y x-y\nO Quantity A is greater.\nQuantity Bis greater.\nO The two quantiti,es are equal.\n0 The relationship cannot be detemnned fron1 the infom1ation given.\n1\nSelect one answer choice.\n[page 93]\nCompiled by Gremlin's GRE\nn is a positive integer\"\nQuanti!y_A Quanti:ty_B\n1\n-3n 3( .1.. )·\n4n\nO Quantity A is greater.\nQuantity B is greater.\n, 1 ·\nO The two quantities are equal.\n,Q The .relationship cannot be determined fron1 the inf on11ation given.\nSelect one answer choice.\n[page 94]\nCompiled by Gremlin's GRE 1 1\nQuantity.A Quantity..B\n221 _224\n2-54\ng27 -826\nO Quantity A is greater.\nQuantity B, is greater.\nO Tl1e t\\Vo quantities are equal.\nO The relationsl1ip cannot be deten1Iined from the information given.\nSelect one answer choice.\n[page 95]\nCompiled by Gremlin's GRE\nWhich of the following values is the largest?\n0 +\n3100 2100\n·O 3010 + 210\n0 (30 + 2) 10\n0 (3 + 20)10\n+\n0 (3 2)100\nSelect one answer choice.\n[page 96]\nSection 29 Medium I Question 2 Of .12 © ShowT~ue\nCompiled by Gremlin's GRE\nx and y are integers\n.Qua:ntifY-A !ln.antijy IJ,\nX y\nO Quantjty A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one ariswer choice.\n[page 97]\nCompiled by Gremlin's GRE\nIf + 6 < -18, which of the follo\" ing is a possible value of y?\n4y\n0 -7\n0 -6\n0 -5\n0 -3\n0- _,\n-\nSelect one answ,er choiice.\n[page 98]\nCompiled by Gremlin's GRE\n•\npis the least pri111e number such that [p-281 < 4.\nQuanti:!y_A .Quantity__!!\np 26\nO Quantity A is greater.\n0 Quantity B is greater,.\nO The hvo quantities are equal.\n·O The relationship cannot be determined fro1n the information given.\nSelect one answer choice.\n[page 99]\n\"'7 )12\nIf a (- , which of the following equals to ,37-12?\n1\no --a\n0 1\na\n0 -a\nO a\no va\nSel,ect one a swer choice.\n[page 101]\nx < y < O\nQuautitx.A .Quanti!xJ!\n1\n½ (x + y) 2x y\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined froin the in.formation given.\nSel.,ect one answer choice.\n[page 102]\nCompiled by Gremlin's GRE\nr > O\nQuantitx.A Quanti!)~\n1\nr\nO Quantity A is greater.\nO Quantity B is greater.\nO The tvvo quantities are equal.\nO The relationship cannot be deter: nined froin the i..nfonnation given.\nSel,ect one ar1swer chofce.\n[page 103]\nCompiled by Gremlin's GRE\na > 0, x#O\nQuanti:ty..A !Jnantity_B\naa;4 (ax)4\nO Quantity A is greater.\nO Quantity Bis greater.\nO The nvo quantities are equal.\nO The relationship cannot be determined from the inf onnation given.\nSelect one answer choj ce.\n[page 104]\nCompiled by Gremlin's GRE\nx 2 + y2 Both an are integers and >\n== 25. x y x y.\nQnanti!Y..A .Quantity_!!\nX 4\n0 Quantity Ais greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one .answer choice.\n[page 105]\nCompiled by Gremlin's GRE\ny >l\nQnanti!Y..A Quantity,J!\n100y2 225(y2 - 1)\n0 Quantity A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be detennined from the inf ormatiou given.\nSelect one answ·er choice.\n[page 106]\nCompiled by Gremlin's GRE\nIf r. == l and I. == l then _r_ =\n8 2 p 3' .s+p\n7\n0 16\nSelect one answer choice.\n[page 107]\nThere are n different values of x that satisfy the equation (x-l)(x+S)==-9.\nQuanti!yA Quanti:tyB\nn I\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.\n[page 108]\n+\nVvhich of the following .indicates all values ofb such (x - b )2 1 is positive?\nO b<O\nO b<l\no O<b < l\nO All real nun1bers b\n-\nSelect one answer choice.\n[page 109]\nCompiled by Gremlin's GRE\n- -d\n, - 1, L .... I ~\n.Quantity_A Quantify...J!\np\n0\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer chofce.\n[page 110]\nCompiled by Gremlin's GRE\nn is an integer greater than l\nQuantity-A Quantity.J!\n5 5 5\n-+-\nn -H n - 1\nn\n2\nO Quantity A is greater.\n0 ,Quantity B is greater.\nO The nvo quantities are equal.\nO The relationship cannot be detennined from the information gi · en.\nSel,ect ,one answer ,choice\"\n[page 111]\nCompiled by Gremlin's GRE\nSelect one or more answer choices that., when used to comp,lete the sentencet fit the meaning of the sentence as a\nwhole and produce completed sentences that are alike in meaning.\nThe operation@ is defined by a@b=3a-2b for all inte.gers a and b. Ifx and y are t\\vo integers such that x@y=l 7, which of the\nfollowing could be the value of y?\nIndicate ~ such values.\nSe,lect one or mo,r,e answer ehok:es.\n[page 112]\nCompiled by Gremlin's GRE\nWh. ·1 f h 11 . ., h b . f (l 6.s)(iD3) ?\n.f:\",\n1c 1 o t e .10 o\\vmg 1s t e est esttmate o (0_51)(10_11 ) •\n0 (3.3 )(1015 )\n0 (3.3)(109\n0 (3.3)(108\nSelect one answer choice.\n[page 113]\nCompiled by Gremlin's GRE\nx is an integer.\nx-5 > -8\n2x+5 <3\nQuantity A :Q 1u1ntity B.\nX -2\nO Quantity A is greater.\nO Quantity Bis greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be detennined from the inf onnation gi -en.\nSelect one answer choice.\n[page 114]\nCompiled by Gremlin's GRE\n0 < x < l\nQuauti~A !luanti!f. B\nx - 2 2\nX\nO Quantity A is greater.\nO ·Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer ch aice.\n[page 115]\nCompiled by Gremlin's GRE\n-1 <x<y<O\nQnanti!f.A :Quanti!y. B\n2x y\nO Quantity A is greater.\n,O Quantity B is greater.\nO The n,vo quanti ies aie equal.\nO The 1-elationship cannot be deten11ined from the infon11ation given.\nSelect one answer choke.\n[page 116]\nCompiled by Gremlin's GRE\n1 1\n10 < y < 5\nQuanti!:y A !JuantitY. B\n- 1 , I - 1\nx + y\nx y\no ,Quantity A is greater.\nO ,Quantity B is greater.\nO The t\\vo quantities are equal..\nO The relationship cannot be detennined from the infonnahon given.\nSelect one answer choice.\n[page 117]\nCompiled by Gremlin's GRE\nWhat is the product of the nvo solutions of the equation 3x2 + 17x + 10 = 0?\n0 3\n,o 11 0\n,Q 30\n- 10\no -3\nSe ect one answer choice.\n[page 118]\nCompiled by Gremlin's GRE\nx and y are different positive integers.\nQuantity A .Qnanti!Y- B\nThe greatest possible value of r.r 5 'JI 5\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the :information given.\nSele,ct one answer choice ..\n[page 119]\nCompiled by Gremlin's GRE\nQnanti!Y.A :Quantity. B\n2\n(x - y) 3\nO Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the infonnation.\nSelect one answ,er chofce,.\n[page 120]\nCompiled by Gremlin's GRE\na < b\nQuanti!Y.A .Quantify B\na-b la-bl\nO Quantity A is greater .\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSel,ect one• aTiswer choice.\n[page 121]\nCompiled by Gremlin's GRE\ny=2x • I, where x > 0.\nQuan.ti!}: A Quantity B\nThe percent increase in the value of y when the value 10%\nof x :is increased by 10%\nO Quantity A. is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be deten11ined from the information given.\nSelect one answer choice.\n[page 122]\nCompiled by Gremlin's GRE\n:z:3 1\n- -\ny 6 27\nQnanti!Y.A QnantityB\ny'l\n3x\nO ,Quantity A is greater.\nO Quantity B is greater.\nO The rnro quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one ,answer choice.\n[page 123]\nCompiled by Gremlin's GRE\na < 0 andb :/=O\nQnauti!Y.A QuantifY.B\nib2 +al 1a - b2i\nO Quantity A is greater.\nO Quantity B is greateL\nO The tvlo quantities are equal.\nO The relationship cannot be determined. fron1 the .itnformation gi en.\nSelect one answer choice.\n[page 124]\nCompiled by Gremlin's GRE\n(x + y)2, y2 x2·, x2' 2\nIf -x < y < 0, which of the following state1nents is true about the three quantities - and - y ?\n(x +\n0 x2 _ y2 < y2 _ .x2 < y)2\no x2 -y2 < (x +y)2 <y2 -x2\n0 + y)2 < - - y2\n(x y2 x2 < x·2\n+\ny2 _ x2 < .x2 _ y2 < (x y)2\n+\n0 y2 _ x2 < (x y)2 < x2 _ y2\nSelect one answe. choice.\n[page 125]\nPositive integers m and k are to be chosen such that 7; < < 1;'\nk\nQuanti!yA Quantity-B\nThe least possible value of k 1\nO Quantity A is greater.\n,Q Quantity B :is greater.\nO The twu quantities are equal.\n,Q The relationship cannot be determined from the inf onnation given.\nSelect one answer choice.\n[page 126]\nCompiled by Gremlin's GRE\nw < -65\nQuanti!):_A Quantity_!!\nw 2 - 65w 0\nO Quantity A is greater.\nO ,Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be detennined fron1 the infonnation given.\nSel,ect one answer chorce ..\n[page 127]\nCompiled by Gremlin's GRE\nx > y > O\n.Quanti!Y..A Quantity.J!\n+\n;! y 2\ny z\n·O Quantity A is greater.\nO ·Quantity B is greater.\n·O The t\\vo quantities are equal.\nO The relationship cannot be detennined from the information given.\nSelect one answer choice.\n[page 128]\nCompiled by Gremlin's GRE\n4 3x2 + 2 = 0 and x > 1\nx -\n,.Quan tin:.!!\nX v12\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSefect one answ,er choiceL\n[page 129]\nCompiled by Gremlin's GRE\n-1 < x < 0 < y < z < l\nQua.ntifY-A .Quantity B\nThe median of x, y and z The median of x 2 , y2 and z'2\nO Quantity A is greater.\nO Quantity B is greater.\nO The hvo quantities are equal.\n,o The relationship cannot be determined fro1n the information given.\nSelect one i:lAswe0r choice--.\n[page 130]\nCompiled by Gremlin's GRE\nIfa < b, which of the following must be tn1e?\nO[al < lbl\n,Q a<!abl\no a-b < ]a-bl\nO b-a < la+bl\nO a+b < [al+[bl\nSele Gt 011e answer choke.\n[page 131]\n1\n½ )-2+ ( ¼ )-2?\nWhich of the following is equivalent to (\n_!_)-2\n(\n· 12\n(!)·.· -2\n7\n( !. ) .. -2\n5\n.· ( t\n)-2\n(½)-2\nserect one answer choice ..\n[page 132]\nFo,r which of tl1e followmg can it be co11cluded that (0, 1}?\n· x<l\n- x 2 < 1\n. x 2 <x\nx3 < x ·2\nSelect one answer choice.\n[page 133]\nCompiled by Gremlin's GRE\n-4 < x < 2 and -2 < x < 4\nQnantitx.A Quantity_J!\nixl 2\nO Quantity A is ,greater.\nO Quantity B is greater.\nO The two quantities a-re equal.\nO The relationship cannot be determined from the inf onnation given.\nSelect one answer choice,.\n[page 134]\nCompiled by Gremlin's GRE\nx > y > z\nQnanti!Y.A ~uanti!:y B\nxy yz\nO Quantity A is greater.\nO ,Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be detennined from the infonnation given.\nSelect one answer ,choice.\n[page 135]\n12x + 11 <\n13\nQuanti!yA Quanti!Y. B,\n2\nX 9\nO 'Quantity A is greater.\nO 1Quantity B is greater.\nO The two quantities are equat\n,Q The relationship cannot be detennined fron1 the :information given.\nSelect a.lie answer choice.\n[page 136]\nCompiled by Gremlin's GRE\nc and dare positive integers such that c < d\nQuanti!YA Quanti!Y. B\nc- d bd- c\na\n,o Quantity A is greater.\nO Quantity Bis greater.\nO The t\\vo quantities are equal.\no The relationship cannot be determined fron1 the inf:onnation given.\nSel·ect one answer choice.\n[page 137]\nCompiled by Gremlin's GRE\n]xi < 1-x.\nQuantiJy .. i\\ Quanti!y B\nX 0\nO Quantity A is greater.\nO Quantity B is greater.\n•O The t,vo quantities are equal.\nO Tlie relationship cam1ot be determined fro1n the information given.\nSelect one answer cho·ce.\n[page 138]\nIi Compiled by Gremlin's GRE\nx, y and z are negative nun1bers.\nQuanti!Y.A Quantif.Y. B\n]_\nx ,y+z\nO Quantity Ais greater..\nO ,Quantity Bis greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from tbe- infonnat1on giv,en.\nSetect one ..a11swer choice.\n[page 139]\nCompiled by Gremlin's GRE\n-3 < X < 0\nQuantity A .Quantin,r B\n1\n-3\nO Quantity A is greater.\nO Quantity Bis greater.\nO The t:\\vo quantities are equal.\nO The relationship cannot be detennined fron1 the in.formation given.\nSel,e·ct one answer chofce.\n[page 140]\nCompiled by Gremlin's GRE\nIf c < b < a < 0 which of the following is equal to la-b-c]-lb+cl?\no a\no -a\nO a+2b+2c\nO a-2b-2c\nO -a+_b 2c\nSelect one answer choice.\n[page 141]\nCompiled by Gremlin's GRE\nh2 > 1\nQuauttn A QuantitY. B\n].\nh\nh\n•O Quantity A is greater.\no Quantity Bis greater.\nO The t\\vo. quantities are equal..\nO The relationship cannot be determined from the infonnation given.\nSelect one answer choice.\n[page 142]\nCompiled by Gremlin's GRE\na < O< b < c\nQuanti!Y..A .Quantity.]!\ntic. ac\nb\nO Quantity A is grea er.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSe[.ect one answer choi:ce.\n[page 143]\nCompiled by Gremlin's GRE\n< -8\nX'3\ny 2 > 16\nQuanti!x.A Quan tit}_!!\nX y\nO Quantity A is greater.\nO Quantity B is greater..\nO The two quantities are equal.\nO The relationship cannot be detennined fron1 the infonnation given.\nSel,ect one answer chofce ..\n[page 144]\n1\nx and y are integers and O < x < y.\nQuantity A .Quanti!Y.l!\nxY yx\nO Quantity A is greater.\n•O Quantity Bis greater~\nO The t.,vo quantities are equal.\nO The relationship cam1ot be dete1mined fro1n the info1matio11 given.\nSefect one answer cha·ce.\n[page 145]\nCompiled by Gremlin's GRE\nI I\nEnter your answer as an integer or a decimal in the answer be' . Backspace to erase.",
+     "ocr_header": {
+      "group": null,
+      "number": 4
+     },
+     "answer": "C",
+     "continuation_pages": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+     ],
+     "quantity_a": "a+b",
+     "quantity_b": "10"
+    }
+   ]
+  }
+ ],
+ "formulas_and_techniques": "REmlin's\nGRE\n\nProblems"
+}

@@ -1,0 +1,1126 @@
+{
+ "title": "07 Coordinate Geometry",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+ "source_pdf_drive_id": "1RVb95QExa17E_Lxou0_A7VeOHkC9-egE",
+ "source_pdf_url": "https://drive.google.com/file/d/1RVb95QExa17E_Lxou0_A7VeOHkC9-egE/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "16",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 3,
+     "type": "multiple_choice",
+     "stem": "The tick marks shown on the number line are equally spaced. Wl1at is the coordinate of the tick mark shown that has the least coordinate that is greater than 0.3? Ente,r your answer as an integer or a decimal in the answet box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nThe tick marks shown on the number line are equally spaced. Wl1at is the coordinate of the tick mark shown that has the least\ncoordinate that is greater than 0.3?\nEnte,r your answer as an integer or a decimal in the answet box. Backspace to erase.",
+     "ocr_header": {
+      "group": "16",
+      "number": 12
+     },
+     "answer": "0.335",
+     "explanation": "0.56-2=0.36. 0.36/8=0.045. 0.2+0.045*3=0.335. Consider whole numbers. Keeping the hypotenuse the same, multiple combinations of base and height can be drawn. As the"
+    }
+   ]
+  },
+  {
+   "group": "24",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 4,
+     "type": "quantitative_comparison",
+     "stem": "In the xy _;plane, the points (2, 7) and (8, 3) ar,e the endpoints of a line segment that is the hypotenuse of a right triangle.",
+     "quantity_a": "The x -coordinate of the v,ertex at the right angle of the triangle",
+     "quantity_b": "The y -coordinate of the vertex at the right angle of the triangle",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater .. 10 The two quantities are equaL",
+      "The relationship cannot be deten.nined fro1n the infonnation giv,en. Select one a swer choice."
+     ],
+     "raw_text": "In the xy _;plane, the points (2, 7) and (8, 3) ar,e the endpoints of a line segment that is the hypotenuse of a right triangle.\nQuanti!y_A Quantity.JI\nThe x -coordinate of the v,ertex at the right angle of The y -coordinate of the vertex at the right angle of\nthe triangle the triangle\n,Q Quantity A is greater.\n,Q Quantity B is greater ..\n10 The two quantities are equaL\nO The relationship cannot be deten.nined fro1n the infonnation giv,en.\nSelect one a swer choice.",
+     "ocr_header": {
+      "group": "24",
+      "number": 1
+     },
+     "answer": "D",
+     "explanation": "combination is not fixed, the answer is inconclusive."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 51,
+     "type": "quantitative_comparison",
+     "stem": "1 1 .. In plane P, point Q is on line l. Quanti!y_A Quanti!y...Jl The number of points in plane P whose distance from 4 line 1 is 2 and whos,e distance from po:int Q is 3",
+     "choices": [
+      "Quantity A is greater. 10 Quantity B is greater. The two quantities are equal.",
+      "The relationship cam1ot be dete1mined from the infon.nation giv,en."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE 1 1\n..\nIn plane P, point Q is on line l.\nQuanti!y_A Quanti!y...Jl\nThe number of points in plane P whose distance from 4\nline 1 is 2 and whos,e distance from po:int Q is 3\n,Q Quantity A is greater.\n10 Quantity B is greater.\nThe two quantities are equal.\nO The relationship cam1ot be dete1mined from the infon.nation giv,en.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "24",
+      "number": 2
+     },
+     "answer": "C",
+     "explanation": "Draw figure"
+    }
+   ]
+  },
+  {
+   "group": "59",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 5,
+     "type": "multiple_choice",
+     "stem": "In the rectangular coordinate system, the vertices R, S, and T of triangle RST have coordinates (3, 1), (3, 7), and (k, 4) respective]y~ If k > 3 which of the following must be true?",
+     "choices": [
+      "SR== ST",
+      "SR<ST",
+      "SR==RT",
+      "ST==RT",
+      "ST<RT"
+     ],
+     "raw_text": "In the rectangular coordinate system, the vertices R, S, and T of triangle RST have coordinates (3, 1), (3, 7), and (k, 4) respective]y~ If\nk > 3 which of the following must be true?\n,o SR== ST\nO SR<ST\nO SR==RT\nO ST==RT\nO ST<RT\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "59",
+      "number": 10
+     },
+     "answer": "D",
+     "explanation": "After plotting the points, observe the lengths and compare."
+    }
+   ]
+  },
+  {
+   "group": "62",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 6,
+     "type": "multiple_choice",
+     "stem": "I I In the xy-plane sho,vn what is the tnaximum distance from an endpoint of line seg1nent AB to a vertex of triangle DEF? I I Ente your answer as an integer or a decimal' in the answe.r box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\n-\nI\nI\nIn the xy-plane sho,vn what is the tnaximum distance from an endpoint of line seg1nent AB to a vertex of triangle DEF?\nI I\nEnte your answer as an integer or a decimal' in the answe.r box. Backspace to erase.",
+     "ocr_header": {
+      "group": "62",
+      "number": 8
+     },
+     "answer": "10",
+     "explanation": "Pythagorean ratio of 6, 8, and 10."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 57,
+     "type": "multiple_choice",
+     "stem": "In the xy-plane what is the x-intercept of the line that passes through the point (2, -4 and is perpendicular to the line 6x-3y=4? 0-6 o-3 ,QO 04 010",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the xy-plane what is the x-intercept of the line that passes through the point (2, -4 and is perpendicular to the line 6x-3y=4?\n0-6\no-3\n,QO\n04\n010\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "62",
+      "number": 6
+     },
+     "answer": "A",
+     "explanation": "Perpendicular slope= negative inverse. Plug values of m and find b."
+    }
+   ]
+  },
+  {
+   "group": "14",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 7,
+     "type": "numeric_entry",
+     "stem": "In quadrant I of the xy-plane a triangle has ve1i ices at (r, r) 4r r), and (r 3r). For wha value of r is the area of the triangle equal to 300? Ent-er your answ·er as an integer or a decimqr in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "In quadrant I of the xy-plane a triangle has ve1i ices at (r, r) ( 4r r), and (r 3r). For wha value of r is the area of the triangle equal\nto 300?\nEnt-er your answ·er as an integer or a decimqr in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "14",
+      "number": 12
+     },
+     "answer": "10",
+     "explanation": "3r*2r=600. r^2=100. r=10."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 59,
+     "type": "multiple_choice",
+     "stem": "whole and produce completed sentences that are alike in meaning. :+!? In the xy-plane which of the following values are x-intercepts of the graph of the equation y == Indicate ~ such values.",
+     "choices": [
+      "X == 1",
+      "X == - 3",
+      "x== - .!. 3 Select one or mo,r,e answer ehoi,ces."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer choices that., when used to comp,lete the sentence, fit the meaning of the sentence as a\nwhole and produce completed sentences that are alike in meaning.\n:+!?\nIn the xy-plane which of the following values are x-intercepts of the graph of the equation y ==\nIndicate ~ such values.\n□ X == 1\n□ X == - 3\nO x== - .!.\n3\nSelect one or mo,r,e answer ehoi,ces.",
+     "ocr_header": {
+      "group": "14",
+      "number": 13
+     },
+     "answer": "A",
+     "explanation": "Replace Y for 0. Something/0 ≠ 0. 0/something = 0."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 66,
+     "type": "multiple_choice",
+     "stem": "Wl1ich of the lines shown in the xy-plane contains only points witl1 coordinates (x, y) for whicl1 x==-y Q R -s . T u",
+     "choices": [],
+     "raw_text": "Wl1ich of the lines shown in the xy-plane contains only points witl1 coordinates (x, y) for whicl1 x==-y\nQ\nR\n-s\n. T\nu\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 6
+     },
+     "answer": "B",
+     "explanation": "Left-leaning slope which goes through the center."
+    }
+   ]
+  },
+  {
+   "group": "46",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 8,
+     "type": "numeric_entry",
+     "stem": "\"What is the area of the shaded region shoV,in in the xy-plane? I I Enter your answ-er as an integer or a decimal in the answ,er box. Backspace to erase,.",
+     "choices": [],
+     "raw_text": "\"What is the area of the shaded region shoV,in in the xy-plane?\nI I\nEnter your answ-er as an integer or a decimal in the answ,er box. Backspace to erase,.",
+     "ocr_header": {
+      "group": "46",
+      "number": 6
+     },
+     "answer": "16",
+     "explanation": "Find all the individual areas: 2+4+3+10–3."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 17,
+     "type": "multiple_choice",
+     "stem": "The line with equation y - 3x 2 will b,e translated 4. units to tl1e rigl1t and 5 units up in tl1e xy-plane. Wl1icl1 of tl1e following is the equation of the resulting line? .· y = 3x + 15 . y=3x + 5 y=3x - 9",
+     "choices": [
+      "y = 3x - 13 . y = 3x - 21"
+     ],
+     "raw_text": "The line with equation y - 3x 2 will b,e translated 4. units to tl1e rigl1t and 5 units up in tl1e xy-plane. Wl1icl1 of tl1e following is\nthe equation of the resulting line?\n.· y = 3x + 15\n. y=3x + 5\ny=3x - 9\n· y = 3x - 13\n. y = 3x - 21\nSelect one answer choiGe.",
+     "ocr_header": {
+      "group": "46",
+      "number": 12
+     },
+     "answer": "C",
+     "explanation": "Y–5 = 3*(x–4) –2 → Y = X – 9. Plug m=3 and 4. That will be the range of intercept values."
+    }
+   ]
+  },
+  {
+   "group": "15",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 9,
+     "type": "multiple_choice",
+     "stem": ".r 'i The shaded triangle in the xy-plane above is bounded by the x-axis and the graphs ofy--x+3 and y=( )x ' 3. What is the area of the triangle?",
+     "choices": [
+      "3 04.5",
+      "7.5",
+      "10.5",
+      "15"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n.r\n'i\nThe shaded triangle in the xy-plane above is bounded by the x-axis and the graphs ofy--x+3 and y=( )x ' 3. What is the area of the\ntriangle?\n0 3\n04.5\n0 7.5\nO 10.5\n0 15\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 5
+     },
+     "answer": "C",
+     "explanation": "Height when x=0. Base when y=0."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 54,
+     "type": "numeric_entry",
+     "stem": "Line l: y= x+8 Line k: y -j x+b The x-coordinate of the intersection point of line 1 and k is 6. What is the x-intercept of line k? Give your ans,ver as a decimal. Enter your a1nswer as an integer or a, decimal in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\n!\nLine l: y= x+8\nLine k: y -j x+b\nThe x-coordinate of the intersection point of line 1 and k is 6. What is the x-intercept of line k?\nGive your ans,ver as a decimal.\nEnter your a1nswer as an integer or a, decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": null,
+      "number": 9
+     },
+     "answer": "31.5",
+     "explanation": "Put x for L and K to find the value of b. Put the value of b=21 in Line K eqN."
+    }
+   ]
+  },
+  {
+   "group": "39",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 10,
+     "type": "multiple_select",
+     "stem": "Section 39 Medium I Question i...,; Of 12 © Shm;vTime whole and produce completed sentences that are alike in meaning. Points P, Q, R and Sare consecutive ve1tices of a s,quase in the· xy-plane,where the coordinates of P are(2 2). Which of the foHowing statements indi idual.ly provide(s) sufficient additional info,rmation to determine the area of the :squarn? Indicate all such statements.",
+     "choices": [
+      "The coordinates of Qare (5, 6 .",
+      "The distance between P and R is 5/2.",
+      "The distance between Q and the origin is Jfil."
+     ],
+     "raw_text": "Section 39 Medium I Question i...,; Of 12 © Shm;vTime\nCompiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the meaning oft 1e sentence as a\nwhole and produce completed sentences that are alike in meaning.\nPoints P, Q, R and Sare consecutive ve1tices of a s,quase in the· xy-plane,where the coordinates of P are(2 2).\nWhich of the foHowing statements indi idual.ly provide(s) sufficient additional info,rmation to determine the area of the :squarn?\nIndicate all such statements.\nD The coordinates of Qare (5, 6 .\nD The distance between P and R is 5/2.\nD The distance between Q and the origin is Jfil.\nSelect one or more answer ehoicas.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A, B",
+     "explanation": "For area, you need either a side or diagonal length."
+    }
+   ]
+  },
+  {
+   "group": "56",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 11,
+     "type": "multiple_choice",
+     "stem": "In the xy-plane, ln1e segin,ent RS is a side •Of a square. The coordinates of R ar,e (2 I 0) and the coordinates of the midp,oint of RS are (7 12). Wl1icl1 of the followi11g CANNOT be the coordinates of a vertex of the square? . (6, 0) (8, 4) _ (8, 24) . (12, 14) (16, 4)",
+     "choices": [],
+     "raw_text": "In the xy-plane, ln1e segin,ent RS is a side •Of a square. The coordinates of R ar,e (2 I 0) and the coordinates of the midp,oint of RS\nare (7 12). Wl1icl1 of the followi11g CANNOT be the coordinates of a vertex of the square?\n. (6, 0)\n(8, 4)\n_ (8, 24)\n. (12, 14)\n(16, 4)\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "56",
+      "number": 5
+     },
+     "answer": "B",
+     "explanation": "Draw the figure. 3 techniques"
+    }
+   ]
+  },
+  {
+   "group": "67",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 12,
+     "type": "multiple_select",
+     "stem": "who[e and produce completed sentences that are alike in meaning. In the xy-plane if three of the vertices of a parallelogram have coordinates (2, -1), (1 2), and (5 1) which of the follo\\·ving could be the coordinates of the fourth vertex? Indicate all such coordinates , (6, -2)",
+     "choices": [
+      "(-2, 0) I (4, 4) Select one ,or more answer cho,ices."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the s,entence, fit the meaning of the s·entence as a\nwho[e and produce completed sentences that are alike in meaning.\nIn the xy-plane if three of the vertices of a parallelogram have coordinates (2, -1), (1 2), and (5 1) which of the follo\\·ving could be\nthe coordinates of the fourth vertex?\nIndicate all such coordinates\n, (6, -2)\n0 (-2, 0)\nI (4, 4)\nSelect one ,or more answer cho,ices.",
+     "ocr_header": {
+      "group": "67",
+      "number": 12
+     },
+     "answer": "A, B, C",
+     "explanation": "Plot the points"
+    }
+   ]
+  },
+  {
+   "group": "28",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 13,
+     "type": "multiple_choice",
+     "stem": "I tJ 0 In the xy-plane, line seginent PR intersects the x-axis at point Q a.ndl is. parallel to the y-axis. If the legnth of PQ is twice the length of QR, what ar,e the corrdinates of point R in terms of a and b?",
+     "choices": [
+      "(-3 -b)",
+      "-b) Sel,ect one answer choice.,"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nI tJ )\n0\nIn the xy-plane, line seginent PR intersects the x-axis at point Q a.ndl is. parallel to the y-axis. If the legnth of PQ is twice the length of\nQR, what ar,e the corrdinates of point R in terms of a and b?\nO (-3 -b)\n0 (-; -b)\nSel,ect one answer choice.,",
+     "ocr_header": {
+      "group": "28",
+      "number": 9
+     },
+     "answer": "E",
+     "explanation": "Value of x didn’t change→a. Value of Y halved and became negative→ –b/2"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 18,
+     "type": "multiple_select",
+     "stem": "A line in tlhe xy-p,lane has the equation y- 1nx+6, where m is a constant and 3 < tn < 4. Which of the follff\\:ving could be the x- intercept of the line? Indicate all such values. ..2 4 02 01 4 Se ect one or mor,e, ,answer cho,ice,s.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nA line in tlhe xy-p,lane has the equation y- 1nx+6, where m is a constant and 3 < tn < 4. Which of the follff\\:ving could be the x-\nintercept of the line?\nIndicate all such values.\n..2\n4\n02\n01\n4\nSe ect one or mor,e, ,answer cho,ice,s.",
+     "ocr_header": {
+      "group": "28",
+      "number": 11
+     },
+     "answer": "B, C",
+     "explanation": "–6/3 to –6/4 → –2 to –1.5."
+    }
+   ]
+  },
+  {
+   "group": "19",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 10,
+     "page": 14,
+     "type": "multiple_choice",
+     "stem": "Which of the following is an equation of a line in the xy-plane that ]1as a slope of 2 and tbat intersects the x-axis at x 3?",
+     "choices": [
+      "y-2x-6 ==O",
+      "y-2x-3==0",
+      "y-2x+6==0",
+      "y+2x+3==0",
+      "y+ 2x+6==0"
+     ],
+     "raw_text": "Which of the following is an equation of a line in the xy-plane that ]1as a slope of 2 and tbat intersects the x-axis at x 3?\n,Q y-2x-6 ==O\n0 y-2x-3==0\n0 y-2x+6==0\nO y+2x+3==0\n,Q y+ 2x+6==0\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 10
+     },
+     "answer": "C",
+     "explanation": "Option elimination based on Slope=2. X-intercept=3."
+    }
+   ]
+  },
+  {
+   "group": "49",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 15,
+     "type": "numeric_entry",
+     "stem": "In the xy-plane, line k passes through points (-2, 6) and (4, 3). Vithat is they-intercept of line k? I I Enter your answer as an integ,er or a decimal in the answer be\" . Backspace to erase.",
+     "choices": [],
+     "raw_text": "In the xy-plane, line k passes through points (-2, 6) and (4, 3). Vithat is they-intercept of line k?\nI I\nEnter your answer as an integ,er or a decimal in the answer be\" . Backspace to erase.",
+     "ocr_header": {
+      "group": "4",
+      "number": 5
+     },
+     "answer": "5",
+     "explanation": "m=(6–3)/(–2–4)= –½ . Putting m→ 6=( –½ )*–2 + b. Y-intercept = b=5. MidPoint: (a , b) = (X1+X2)/2 , (Y1+Y2)/2."
+    }
+   ]
+  },
+  {
+   "group": "44",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 16,
+     "type": "multiple_choice",
+     "stem": "In the xy-plane, line m pass,es through the point (7, 7) and is perp,endicular to the line x + y == 4. The point a,, b) is on line m and is halfway b,etween the point (7, 7) and the line x + y 4. What is the value of a+ b? ==",
+     "choices": [
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     "raw_text": "In the xy-plane, line m pass,es through the point (7, 7) and is perp,endicular to the line x + y == 4. The point ( a,, b) is on line m and is\nhalfway b,etween the point (7, 7) and the line x + y 4. What is the value of a+ b?\n==\n0 9\n0 10\n0 11\n0 12\nSelect one answer choice .",
+     "ocr_header": {
+      "group": "44",
+      "number": 14
+     },
+     "answer": "B",
+     "explanation": "a+b = (X1+X2+Y1+Y2)/2. Here, (7+7+4)/2=9."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 67,
+     "type": "numeric_entry",
+     "stem": "The table shows values of the function f for selected values of x. The graph of y == f x) is a hne in the xy-plane. What is the value of/ (1 )? Gi e your ans\\ver as a fraction. I I I I Enter your answer as a fraction, With the numerator and denominator i,n their respective answer boxes~ Backspace to erase ..",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\n-\nThe table shows values of the function f for selected values of x. The graph of y == f ( x) is a hne in the xy-plane. What is the\nvalue of/ (1 )?\nGi e your ans\\ver as a fraction.\nI I\nI I\nEnter your answer as a fraction, With the numerator and denominator i,n their respective answer boxes~ Backspace to erase ..",
+     "ocr_header": {
+      "group": "44",
+      "number": 13
+     },
+     "answer": "11/3",
+     "explanation": "From 4 to 2, increment=7/3 –(–⅓)=8/3. Per unit increment=4/3. 7/3+4/3=11/3. On circle=on circumference. In circle=inside the circumference. radius=√(4^2+2^2)=2√5."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 69,
+     "type": "quantitative_comparison",
+     "stem": "In the xy-plane, points (-4, 0) and point (4,, 0) lie on a circle.C. QuantifY-A ,Quanti!Y. B. The radius of circle C 4",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal. 1",
+      "The relationship cannot be deternuned fron1 the inforn1ation given. Select one answe. choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the xy-plane, points (-4, 0) and point (4,, 0) lie on a circle.C.\nQuantifY-A ,Quanti!Y. B.\nThe radius of circle C 4\nO Quantity A is greater.\nO Quantity B is greater.\n0 The two quantities are equal.\n1\nO The relationship cannot be deternuned fron1 the inforn1ation given.\nSelect one answe. choice.",
+     "ocr_header": {
+      "group": "44",
+      "number": 3
+     },
+     "answer": "D",
+     "explanation": "The radius can be 4 or more as those points can be part of any chord. (5,3) or the middle point is equidistant. But other points like (5,2) (5,4) are also equidistant."
+    }
+   ]
+  },
+  {
+   "group": "10",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 19,
+     "type": "multiple_select",
+     "stem": "whole and produce completed sentences that are alike in m,eaning ,. In the xy-plane line n has x-intercept h and y-intercept t, where hand tare positive numbers . Which of the fol.lowing points 1nust he on linen? Indicate all such points. (h, 0) (0, h) ID (t, o) ID (o, t) ID (h, t)",
+     "choices": [],
+     "raw_text": "whole and produce completed sentences that are alike in m,eaning ,.\nIn the xy-plane line n has x-intercept h and y-intercept t, where hand tare positive numbers . Which of the fol.lowing points 1nust\nhe on linen?\nIndicate all such points.\n(h, 0)\n(0, h)\nID (t, o)\nID (o, t)\nID (h, t)\nSelect one or more answer choices,.",
+     "ocr_header": {
+      "group": "10",
+      "number": 14
+     },
+     "answer": "A, D, F",
+     "explanation": "Two intercepts and their midpoint."
+    }
+   ]
+  },
+  {
+   "group": "11",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 20,
+     "type": "multiple_choice",
+     "stem": "In the xy-plane which of the following best represents the graph of the equation 2y - 2 == f - 3? Select one answ,er choice.",
+     "choices": [],
+     "raw_text": "In the xy-plane which of the following best represents the graph of the equation 2y - 2 == f - 3?\nSelect one answ,er choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 11
+     },
+     "answer": "D",
+     "explanation": "Find Y-intercept=-1/ 2. Then Compare with the X-intercept. Consider the positive value of x and the negative value of x."
+    }
+   ]
+  },
+  {
+   "group": "47",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 21,
+     "type": "multiple_choice",
+     "stem": "Which of the following best represents the graph of y = lxl - x in the xy-plane? 0",
+     "choices": [
+      "A",
+      "B",
+      "c Select one• answ,er choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhich of the following best represents the graph of y = lxl - x in the xy-plane?\n) )\n0\nO A\nO B\no c\nSelect one• answ,er choice.",
+     "ocr_header": {
+      "group": "47",
+      "number": 10
+     },
+     "answer": "B",
+     "explanation": "If x is positive, Y=X–X=0. If x is negative, Y=2X. x^2+2x+1 or x^2+1. Y-intercept=1. Option A and D stay. Compare the similarities and differences. In A,"
+    }
+   ]
+  },
+  {
+   "group": "36",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 22,
+     "type": "multiple_choice",
+     "stem": "The functions / and g ar,e defined for all nuinbers x by J(x) x 2 and g( x) bx + 1 where b is a constant and O ,< b < 2. Which of == == the following could be the graph of y f x) + g(x) in the xy~plane? == 0 0 0 0 0 Select one a · swe·r choice.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nThe functions / and g ar,e defined for all nuinbers x by J(x) x 2 and g( x) bx + 1 where b is a constant and O ,< b < 2. Which of\n== ==\nthe following could be the graph of y f ( x) + g(x) in the xy~plane?\n==\n0\n0\n0\n0\n0\nSelect one a · swe·r choice.",
+     "ocr_header": {
+      "group": "36",
+      "number": 8
+     },
+     "answer": "D",
+     "explanation": "Y has the least value when x is positive and in D, when x is negative."
+    }
+   ]
+  },
+  {
+   "group": "8",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 23,
+     "type": "multiple_choice",
+     "stem": "Of the foUowing, which best represents the graph of the function y == (x2 - x)(x - 2) '?' 0 0 0 0 Sel,ect one answer chof.ce·.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nOf the foUowing, which best represents the graph of the function y == (x2 - x)(x - 2) '?'\n0\n0\n0\n0\nSel,ect one answer chof.ce·.",
+     "ocr_header": {
+      "group": "8",
+      "number": 11
+     },
+     "answer": "D",
+     "explanation": "Find the X-intercepts. Then compare the movement of the graph. To intersect the X-axis, Y=0. Simplify."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 49,
+     "type": "quantitative_comparison",
+     "stem": "In the rectangular coordinate syste1n, the distance bet\\veen the points a, 2) and (b, 6) is 5. Qnantity..A Quantity...l! la-bl 3",
+     "choices": [
+      "Quantity A is greater.",
+      "·Quantity B, is greater.",
+      "The t\\vo quantities are equal.",
+      "The relationship cannot be detennined from the .information given. Select one a nswet choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the rectangular coordinate syste1n, the distance bet\\veen the points ( a, 2) and (b, 6) is 5.\nQnantity..A Quantity...l!\nla-bl 3\n0 Quantity A is greater.\nO ·Quantity B, is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be detennined from the .information given.\nSelect one a nswet choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 1
+     },
+     "answer": "C",
+     "explanation": "(a-b)^2=9. |a-b|=3"
+    }
+   ]
+  },
+  {
+   "group": "52",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 24,
+     "type": "quantitative_comparison",
+     "stem": "In the graph of function = x 3 x2 3) { x + 3) intersects the x-axis at k ,different the .xy-plane , tl1e y - points.",
+     "quantity_a": "k",
+     "quantity_b": "3",
+     "choices": [
+      "Quantity A is greater. . Quantity B is greater . . Tl1e two quantities are equaL ·. The relationship cannot be determined from the information given .."
+     ],
+     "raw_text": "In the graph of function = x 3 x2 3) { x + 3) intersects the x-axis at k ,different\nthe .xy-plane , tl1e y ( - points.\nQuantity_A Quantity__B\nk 3\n· Quantity A is greater.\n. Quantity B is greater .\n. Tl1e two quantities are equaL\n·. The relationship cannot be determined from the information given ..\nSelect one answer choice.\n[page 25]\nCompiled by Gremlin's GRE\nHow many x-intercepts, and y-intercepts does the graph of the equation 4x2-9y2=111ave?\nO No x-intercepts an.d two y-intercepts\no Onex-intercept and hvo y-intercepts\nO Two x-intercepts and no y-intercepts\nO Tv.lo x-intercepts and one y-intercept\nO Tvlo x-intercepts and two y-intercept.s\nSel·ect one answ,er choi,ce.\n[page 26]\n=- + l)(x -\nOf the following, wl1ich best represents tl1e graph in tl1e xy-plane of the equation y (x2 3)?\nO A\nO B\nC\n- o\nO E\nSelect one answer choice ..\n[page 27]\nSelect one or more answer choices that, when used to complete the sentence, fit the m 1eaning ,of the sentence as a\nwhole and produce completed sentences that are. alike in m,eaning.\nIn the xy-plane above, both the x-intercept and they-intercept of lines 1 and mare integers.\nThe coordinates (x, y) of each point in the shaded region satisfy which two of the following inequalities?\nIndicate BOTH of the inequalities.\nD y<x+ 1\nD y < x - 1\nD y < 2x + 2\nD y< -2x + 2\nD y>x+ 1\nD y>x - 1\nD y>2x + 2\nD y>-2x + 2\nSelect one or mo · e answer choices~\n[page 28]\nOf the following which graph best represents a shaded region in which ev,ery ·point ( x , y) satisfies the inequality y < Ix I,?\nI\n0\n0\n0\n0\nSelect one a sweT choice.\n[page 29]\nCompiled by Gremlin's GRE\n..\nIn the rectangular coordinate syste1n sho'\\\\70, ho,v rnany of the five points Q, RS., T \"\" and U have coordiuates that satisfy th.e\ninequality y > -x + 3,?\nQ One\nO Two\nO Three\nO Four\nO Five\nserect one ,answer choice.\n[page 30]\nCompiled by Gremlin's GRE\na\nIn the xy-coordinate plane the point a. b , not shown, lies below the x-axis and o the left of the y-axis,. and a 1.b.\nQuantity A Quantity B\na b\nO Quantity Ais greater.\nO Quantity B · s greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the information given.\n•\nSelect one answer choke .\n[page 31]\nCompiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the· 1meaning of the sentence as a\nwhole and produce complet!ed sentences that are alike in meani:ng.\nLine Jc hes in the xy-plane. The x-intercept and they-intercept of line k are a and b respectively~ ;vhere a:#) and b/0.\nWhich of the following statements individually provide( s) sufficient additional in:fonnation to conclude that the slope of line k is\npositive?\nIndicate all such state1rnents.\na+b < 0\na-b < O\nab < 0\nSelect one or more answer choices.\n[page 32]\na < O\nb < O\n,Qna nti!Y...A. Qu:antity...B,\nIn the xy -plane , the slope of the line containing the h1 the xy-plane,. the slope of the line cot ta-ining the\npoints (a, b) and (0, 2) points (a, b) and (2, 0)\n·O Quantity A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer choice.\n[page 33]\nCompiled by Gremlin's GRE\nQuanti!:y..A Quantity.J!\nlal lbl\nO Quantity A is greater.\nO ,Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer choice.\n[page 34]\nCompiled by Gremlin's GRE\nWhich of the following shaded regions represents the set of all points (a, b) in the xy-plane-above such that (a+ 1, b + 1) is in\nquadrant I? (Note that a point lies on axis is not in ru1y quadrant)\n0\n0\n0\n0\n0\nSelect one answer cho.if:e.\n[page 35]\nCompiled by Gremlin's GRE\nT\\vo shaded square regions, including their edges are shown above in the xy -plane and are labeled I and IL respectively. S is tbe set\nof aU poss\"ble slopes of line segments P'Q, \\.Vhere oint Pis in region I and point Q is in region IL\nQuantity A QuantityB\n4\nThe greatest me1nber of set S\n3\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be detennined from the iufom1ation given.\nSe,lect one answer choi,ce.\n[page 36]\nCompiled by Gremlin's GRE\nIn the XY'-plane, ten points are sele,cted from the h.ne with equation y = O.Bx - 24. If the range of the y coordinate-S of the ten points is\n7 what is the range of the x-coordinates of the ten points?\n03.2\nQ6.25\n08.75\nQ9.4\nOll..75\nSe ect one answ,er choice.\n[page 37]\nIn tl1e xy ... plane shown, the x, ... ax_is represe11ts an east ... west road tl1e y ... axis rep·resents a north-south road and tl1e origin represents\nthe intersection of the two roads. Point A and point B represent the centers of Town A and 'Town B, respectively, and the center of\n! ,\nTown A is 5 kilometers north of the intersection. If the line through the origin and point B has slope which of the following is\nclosest to the dista11ce, m kilometers between the centers of Town A and Town B?\n2\n. 2.5\n· 3\n3.5\n4\nSelect oAe an_swer cheice.\n[page 38]\nIn the xy-plane (not shown), a right triangle has its right angle at the origin and bas its hypotenll;se along the line y=7x-1 . If none of the\nsides of the triangle are vertical, what is the product of the slopes of the three sides of the triangle .\no -1\n1\no - -7\n0 1\nSelect one answer chofce.\n[page 39]\nA circle in the xy-plane is given by the equation (x - a)2 + (y - b)2 == c2 where a_ b and care nonzero constants. If the point\n(b + a, b - a) lies on the circle which of the following is an equation of the tangent lire to the circle at this point?\nO y == { (x - b +a)+ (a + b1)\nO y == ¾ (x - b+a)+(a+b)\n! (x - b - a)+(b-a)\nO y ==\nSelect one answer enoice.\n[page 40]\nCompiled by Gremlin's GRE\nIn the. xy-plane, circle C is centered at (0 3) and passes through the point (2, 0 .\n,Quanti!Y_A $1nantity_B\nThe area of circle C 13rr\n0 Quantity A is greater.\nO Quantity B is greater.\nO The hvo quantities are equal.\nO The relationship cannot be determined from the information given.\nserect one answer choice.\n[page 41]\n- 11\nThe graph of the ellipse ,vith eq1 at ion x 2 + 4y-2 = 4 is sho,v in the xy-plane. Circle C (not sho,vn) has its center at he point (-1 , 0)\nand a radius of l ,. At how many points does the graph of circle C intersect the graph of the eUipse?\n0 0\n0 1\n0 3\n0 4\nSelect one answe.r choice.\n[page 42]\nIn the rectangular coordinate plane, (x, y) is a point 011 the circle ,vith center O and radius 1, and xy -=fo 0.\nQuanti!Y..A, Quantitx.1!\nlx3 + Y31 I\nO Quantity A is greater.\nO Quantity Bis greater.\no , The t,vo quantities are equal.\n,Q The relationship cannot be detennined fro1n the infonnation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "52",
+      "number": 1
+     },
+     "answer": "A",
+     "explanation": "x^2 - 3 have 2 roots. Other expressions have one root each. So, k=4.",
+     "continuation_pages": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 71,
+     "type": "quantitative_comparison",
+     "stem": "Line segment QT has length 28. Point Pis on QT. and line segment PT has length 15. Point Xis also on QT. and line segment XP has length 3. QoantieyA Q,uantity:B The length of line segment QX The length of line segment QP",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The hvo quantities are equal",
+      "The .relationship cannot be determined frmn the infonnation given. Se:te t one answer 'Choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nLine segment QT has length 28. Point Pis on QT. and line segment PT has length 15. Point Xis also on QT. and line segment XP has\nlength 3.\nQoantieyA Q,uantity:B\nThe length of line segment QX The length of line segment QP\nO Quantity A is greater.\nO Quantity B is greater.\n,Q The hvo quantities are equal\nO The .relationship cannot be determined frmn the infonnation given.\nSe:te t one answer 'Choice.\n[page 72]\nCompiled by Gremlin's GRE\nIn the xy-plane line segment RS is one of the sides of square RSTU (not sho¥ln).\nQnaut.in,:A !JuanttfxB\nThe area of square RSTU 13\nO Quantity A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal\nO The rela ion.ship cannot be determined from the inf onnation given.\nSelect one· a nsw,er choice.\n[page 73]\nCompiled by Gremlin's GRE\nIn the xy-plane a triangle has vertices (0,, 3), (b, 3) and (0, 3b), where bis a constant. If the area of the triangle is 18. which of the\nfollowing is a possible value of b?\n0 -4\n0 -3\n0 2\n0 6\nSele,ct one answer choice.\n[page 74]\nCompiled by Gremlin's GRE\nLine I: y= ~ x+8\nLine k: y=- ; x+b\nThe x-coordinate of the intersection point of line 1 and kis 6. What is the x-intercept of line k?\nGive your answer as a decimal.\nI I\nEnt,er your answer as an inte:ger or a decimal in the answ,er box. Backspace to erase.\n[page 75]\nCompiled by Gremlin's GRE\nIn the xy-plane, what is the x-intercept of the line given by thee uation 4x + 3y 24?\n===\nEnter your answer as an inte,ger or a decimal in the answer box. Backspace to 1erase,.\n[page 76]\nIn the xy-plane, a line ,v:ith equation y=mx+b, where m and bare constants and mhpO hag, a y-intercept that is twice the x-intercept.\nQuantit)_A Quaoti!Y....D.\nlD -2\nO ,Quantity A is greater.\nO ,Quantity Bis greater.\nO The hvo quantities are equal\nO The relationship cam1ot be detennined from the infonnation given.\nSelect one answe,r chorea ..\n[page 77]\nCompiled by Gremlin's GRE\nx-i .\nIn the xy-plane, the point (t, St-5) ]ies on the line with equation y== ~. What is the value oft?\nGive your answer as a fraction.\nI I\nI I\nEnter your answer as a fraction, with the numeratoi:; and denominator 1n tbei-r respective answer boxes. Backspa,ce to eras.e,.\n[page 78]\nCompiled by Gremlin's GRE\nThree of the vertices of parallelogran1 RSTU in the xy-plane are R(-3, -2) S(l -5)., and T(9 1 ). Which of the foUo,ving could be the x-\ncoordi.nate of vertex U?\n0 3\n0 4\n0 5\n0 6\n0 7\nSelect ,one answer choke.\n[page 79]\n1\nIn the xy-plane, which of the following best represents the graph of y == ( x - 1 )2 - 8?\n·O\n0\nO A\nO B\n,Q C\nD\n,Q E\nSelect one answer choice.\n[page 80]\nWhich of the following could be a portion of the graph of Y' = (x + 2) 2 5 in tlie xy-plane?\n-\n0\n0\n0\n0\nSel,ect one answer choice __\n[page 81]\nCompiled by Gremlin's GRE\ny=ax+b, where a < 0, and b = 0\ny=cx+d, where c=O and d > 0\nWhich of the following best represents the graphs of the ·equations shown?'\n0 0 0\nQ A\nO B\no c\nO D\nO E\nSelect one answer choice.\n[page 82]\nIn the xy-plane, the graph of which of the foHowing equations doe:s NOT intersect the y-axis?\nO x y+l\nO x=y2-1\n·O x=y2+1\nO y=x2-1\nQ y=x 2+1\nSel,ect one answer choi,ce.\n[page 83]\nCompiled by Gremlin's GRE\nIn the xy-plane what is the slope of the line containing the two points with coordinates (7a -lOa · and (-]l3a, -4a), where a/0?\n0 10\n3\n3\no --\n10\n3a\no --\n10\nO - 10a\n3\nSelect one answer choice ..",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D",
+     "explanation": "Depending on the position of X.",
+     "continuation_pages": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "group": "23",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 47,
+     "type": "multiple_choice",
+     "stem": "In the xy-plane points Rand Shave coordinates {7a, - l0a) and (-13a, - 4a ), respectively, where a i- 0. What are the coordinates of the n1idpoint of line seg1nent RS?",
+     "choices": [
+      "-3, -7) 0(-7,-3)",
+      "(-3, -3)",
+      "-3a, -7a)",
+      "(-7a~ -3a) Sele,ct one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the xy-plane points Rand Shave coordinates {7a, - l0a) and (-13a, - 4a ), respectively, where a i- 0. What are the coordinates of\nthe n1idpoint of line seg1nent RS?\n0 -3, -7)\n0(-7,-3)\n0 (-3, -3)\n0 -3a, -7a)\nO (-7a~ -3a)\nSele,ct one answer choice.",
+     "ocr_header": {
+      "group": "23",
+      "number": 5
+     },
+     "answer": "D",
+     "explanation": "A(x1.y1) B(x2,y2). Mid point=(x1+x2)/2,(y1+y2)/2"
+    }
+   ]
+  },
+  {
+   "group": "6",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 48,
+     "type": "multiple_choice",
+     "stem": "Mand N are two different points in the plane. Which of the foUowing is tn1e about the set of all points in he plane hat are the same distance fro1n :rvr as they are from ?",
+     "choices": [
+      "The set contains no points.",
+      "The set contains only one poir t.",
+      "The set contains exactly t\\vo points.",
+      "The set is a line.",
+      "The set is a circle."
+     ],
+     "raw_text": "Mand N are two different points in the plane. Which of the foUowing is tn1e about the set of all points in he plane hat are the same\ndistance fro1n :rvr as they are from\n?\nO The set contains no points.\nO The set contains only one poir t.\nO The set contains exactly t\\vo points.\nO The set is a line.\nO The set is a circle.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 6
+     },
+     "answer": "D",
+     "explanation": "Visualise."
+    }
+   ]
+  },
+  {
+   "group": "12",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 50,
+     "type": "multiple_choice",
+     "stem": "On the number line above, the points with coordinates a, b and c are in the order indicated. Which of the following 1nust be true?",
+     "choices": [
+      "a+b = c",
+      "a+c = b",
+      "b-a < c",
+      "ac > bc",
+      "ab > ac Select one answ,er chofce."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nOn the number line above, the points with coordinates a, b and c are in the order indicated. Which of the following 1nust be true?\nO a+b = c\nO a+c = b\nO b-a < c\nO ac > bc\nQ ab > ac\nSelect one answ,er chofce.",
+     "ocr_header": {
+      "group": "12",
+      "number": 6
+     },
+     "answer": "E",
+     "explanation": "Remove “a” from both side and change the sign. b<C."
+    }
+   ]
+  },
+  {
+   "group": "30",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 52,
+     "type": "quantitative_comparison",
+     "stem": "In the sequence a 1, £12 , a3 , .. .... . , the nth tenn an is the distance in the xy-plane between (O,_ l and (n 0) for each positive integer n. The figure shoVt7s the first four tern1S oftJ1e sequence. .Qunnti!Y..A Quantity.]! v'40l",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The hvo quantities are equal.",
+      "The relationship cannot be determined frotn the infonnation given. ,,"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the sequence a 1, £12 , a3 , .. .... . , the nth tenn an is the distance in the xy-plane between (O,_ l ) and (n 0) for each positive integer n.\nThe figure shoVt7s the first four tern1S oftJ1e sequence.\n.Qunnti!Y..A Quantity.]!\nv'40l\nO Quantity A is greater.\nO Quantity Bis greater.\nO The hvo quantities are equal.\nO The relationship cannot be determined frotn the infonnation given.\n,,\nSelect one answer cho[ce.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C",
+     "explanation": "For a1,x=1. For a2, x=2. So, For a20, x=20. Distance: √(20^2 + 1^2)=√401"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 68,
+     "type": "multiple_choice",
+     "stem": "1 In the recta11g11lar coordinate system, the point (2, 1) is on a circle wl1ose c,enter is (-2, ·-1). Wl1at is th·e circu1nference of the circle? 12x 201r 2x\\1'3 2x\\1'5 4x./5 ,Select on·e answer choice\"",
+     "choices": [],
+     "raw_text": "1\nIn the recta11g11lar coordinate system, the point (2, 1) is on a circle wl1ose c,enter is (-2, ·-1). Wl1at is th·e circu1nference of the circle?\n12x\n201r\n2x\\1'3\n2x\\1'5\n4x./5\n,Select on·e answer choice\"",
+     "ocr_header": {
+      "group": "30",
+      "number": 11
+     },
+     "answer": "E",
+     "explanation": "Circumference=2*π*2√5=4π√5."
+    }
+   ]
+  },
+  {
+   "group": "48",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 53,
+     "type": "multiple_choice",
+     "stem": "What is the area of the shaded region in the rectangular coordinate system above?",
+     "choices": [
+      "36",
+      "38",
+      "39",
+      "46",
+      "61 Sele,ct one answer choice_."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n•\nWhat is the area of the shaded region in the rectangular coordinate system above?\n0 36\n0 38\n,Q 39\n,Q 46\n0 61\nSele,ct one answer choice_.",
+     "ocr_header": {
+      "group": "48",
+      "number": 7
+     },
+     "answer": "C",
+     "explanation": "Divide into triangles and trapezium."
+    }
+   ]
+  },
+  {
+   "group": "21",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 55,
+     "type": "multiple_choice",
+     "stem": "whole and produce completed sentences that are alike in meanmg. In the xy-plane line k has a positive slope and intersects the line y=4-x at a point with x-coordinate 3. Which of the follo\"'ring values could be the y-intercept of k? [ndicate fill such values. 106 102",
+     "choices": [
+      "10 □-2 ID-4 Select one or more answe,r choices."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nwhole and produce completed sentences that are alike in meanmg.\nIn the xy-plane line k has a positive slope and intersects the line y=4-x at a point with x-coordinate 3. Which of the follo\"'ring values\ncould be the y-intercept of k?\n[ndicate fill such values.\n106\n102\n0 10\n□-2\nID-4\nSelect one or more answe,r choices.",
+     "ocr_header": {
+      "group": "21",
+      "number": 12
+     },
+     "answer": "D, E, F",
+     "explanation": "1=3m+C. 1-3m=C. As m is positive, C is less than 1."
+    }
+   ]
+  },
+  {
+   "group": "22",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 56,
+     "type": "numeric_entry",
+     "stem": "f + j + In the xy-plane,, line p has the ,equation y == x 8, and line ,l has the equation y == - x c, where c is a constant. The two lines intersect at a point with x-coordinate 6. What is the x-intercept of line l? Enter your answer as an integer or a decimal in fhe answer box .. Backspace to erase.,",
+     "choices": [],
+     "raw_text": "f + j +\nIn the xy-plane,, line p has the ,equation y == x 8, and line ,l has the equation y == - x c, where c is a constant. The two\nlines intersect at a point with x-coordinate 6. What is the x-intercept of line l?\nEnter your answer as an integer or a decimal in fhe answer box .. Backspace to erase.,",
+     "ocr_header": {
+      "group": "22",
+      "number": 10
+     },
+     "answer": "31.5",
+     "explanation": "3/2*6+8=⅔*6+c. C=21. x=21*3/2=31.5"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 63,
+     "type": "multiple_choice",
+     "stem": "In the figur,e above, OP= OQ and QS = 4RS .. If ,6.0PQ and LcQRS have equal area, what ar,e tl1e coordinates of point R?",
+     "choices": [
+      "(36, 6) ·0 (24 6)",
+      "(16, 4)",
+      "(6, 36)",
+      "(6, 24)"
+     ],
+     "raw_text": "In the figur,e above, OP= OQ and QS = 4RS .. If ,6.0PQ and LcQRS have equal area, what ar,e tl1e coordinates of point R?\n0 (36, 6)\n·0 (24 6)\n,o (16, 4)\n,o (6, 36)\n,Q (6, 24)\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "22",
+      "number": 7
+     },
+     "answer": "A",
+     "explanation": "12^2=4*RS^2. RS=6. y=0+6=6. x=12+6*4=36."
+    }
+   ]
+  },
+  {
+   "group": "70",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 58,
+     "type": "multiple_choice",
+     "stem": "Which of the follo,ving points lies between the y-intercepts of the two lines 3x+ 2y = 3 and x- 2y=-1 ?'",
+     "choices": [
+      "(0, -2)",
+      "(0~ -1",
+      "(O, O)",
+      "(0 1)",
+      "(0 2) Sel,ect one answer choice.,"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhich of the follo,ving points lies between the y-intercepts of the two lines 3x+ 2y = 3 and x- 2y=-1 ?'\n0 (0, -2)\nO (0~ -1\n0 (O, O)\n0 (0 1)\n0 (0 2)\nSel,ect one answer choice.,",
+     "ocr_header": {
+      "group": "70",
+      "number": 9
+     },
+     "answer": "D",
+     "explanation": "Find the Y intercepts first and then compare with options"
+    }
+   ]
+  },
+  {
+   "group": "26",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 60,
+     "type": "quantitative_comparison",
+     "stem": "In the xy-plane, the point (c,c) lies on the graph of the equation 0.3x + 0.3y ==12 Quanti!y_A Quantity_H The value of c 20",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be deten.nined fro1n tbe infonnation giv,en."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the xy-plane, the point (c,c) lies on the graph of the equation 0.3x + 0.3y ==12\nQuanti!y_A Quantity_H\nThe value of c 20\n0 Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be deten.nined fro1n tbe infonnation giv,en.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "26",
+      "number": 1
+     },
+     "answer": "C",
+     "explanation": "0.3c + 0.3c = 12. c=12/0.6 = 20"
+    }
+   ]
+  },
+  {
+   "group": "54",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 61,
+     "type": "numeric_entry",
+     "stem": "y=-½ In the xy-plane the point (3p, Sp-I) lies on the line with equation x- ¼. What is the value of p? Give your answer as a ft•a,ction.. I I I I Enter your answer as a fraction, with the numerator and denominator in thefr respect-ve answer boxes. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\ny=-½\nIn the xy-plane the point (3p, Sp-I) lies on the line with equation x- ¼. What is the value of p?\nGive your answer as a ft•a,ction..\nI I\nI I\nEnter your answer as a fraction, with the numerator and denominator in thefr respect-ve answer boxes. Backspace to erase.",
+     "ocr_header": {
+      "group": "54",
+      "number": 11
+     },
+     "answer": "-0.10256",
+     "explanation": "Simplify the equation. Put values of x and y later."
+    }
+   ]
+  },
+  {
+   "group": "2",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 62,
+     "type": "multiple_select",
+     "stem": "whole and produce completed sentences that are alike in m,eaning. In the xy-plane the point (2, 5) is a vertex of a square that has sides of ]ength 3. Which of the foHowing points could be the vertex of the square that is diagonaHy opposite the vertex ...:, 5)? Indicate all such points. 10 ' -1 8)",
+     "choices": [
+      "(2 8)",
+      "(5 8) Select one or more answe,r choices."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the· sentence, fit the ,meaning of the sentence as a\nwhole and produce completed sentences that are alike in m,eaning.\nIn the xy-plane the point (2, 5) is a vertex of a square that has sides of ]ength 3. Which of the foHowing points could be the vertex of\nthe square that is diagonaHy opposite the vertex ( ...:, 5)?\nIndicate all such points.\n10 ' -1 8)\n0 (2 8)\n0 (5 8)\nSelect one or more answe,r choices.",
+     "ocr_header": {
+      "group": "2",
+      "number": 12
+     },
+     "answer": "A, B, D",
+     "explanation": "Keyword=Diagonally opposite. Length of diagonal instead of side."
+    }
+   ]
+  },
+  {
+   "group": "17",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 64,
+     "type": "multiple_choice",
+     "stem": "Which of the foHowing best represents the graph in the xy-plane of y == (x - :2)2 - x2?",
+     "choices": [
+      "A",
+      "B",
+      "c",
+      "D",
+      "E"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhich of the foHowing best represents the graph in the xy-plane of y == (x - :2)2 - x2?\nO A\nO B\no c\nO D\nO E\nSelect one answer ch aice ..",
+     "ocr_header": {
+      "group": "17",
+      "number": 11
+     },
+     "answer": "A",
+     "explanation": "Find the X-intercept. Y=0 only for x=1. Single intercept."
+    }
+   ]
+  },
+  {
+   "group": "61",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 65,
+     "type": "multiple_choice",
+     "stem": "In the xy-jplane, ,vhich oftbe following could be the graph ofy kx+b, \\¥here k < b < -1? 0",
+     "choices": [
+      "A",
+      "B",
+      "c",
+      "D",
+      "E Setect one _zrnswer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the xy-jplane, ,vhich oftbe following could be the graph ofy kx+b, \\¥here k < b < -1?\n0\nO A\nO B\no c\nO D\nO E\nSetect one _zrnswer choice.",
+     "ocr_header": {
+      "group": "61",
+      "number": 9
+     },
+     "answer": "B",
+     "explanation": "Look for Y-intercept"
+    }
+   ]
+  },
+  {
+   "group": "53",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 70,
+     "type": "quantitative_comparison",
+     "stem": "In tl1e rectangular coordinate system, point (x,y) is e,quidistant fton1 points (3 ,3) and (7 ,3).",
+     "quantity_a": "y Quantity A is greater. Quantity B is greater. The two quantities are equal. The relationship cannot be determined Select one",
+     "quantity_b": "3 from the information given~ answer choice.",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In tl1e rectangular coordinate system, point (x,y) is e,quidistant fton1 points (3 ,3) and (7 ,3).\nQuantity_A Quanti:ty..J!\ny 3\nQuantity A is greater.\nQuantity B is greater.\nThe two quantities are equal.\nThe relationship cannot be determined from the information given~\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "53",
+      "number": 2
+     },
+     "answer": "D",
+     "explanation": "So, Y doesn’t need to be 3."
+    }
+   ]
+  }
+ ],
+ "formulas_and_techniques": "REmlin's\n    GRE\nCOORDINATE\n GEOMETRY\n\nProblems"
+}

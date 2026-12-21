@@ -1,0 +1,564 @@
+{
+ "title": "09 Data Interpretation",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+ "source_pdf_drive_id": "1n-kN2ZKAJHm6RbwuqL9yNpwEif22UTN7",
+ "source_pdf_url": "https://drive.google.com/file/d/1n-kN2ZKAJHm6RbwuqL9yNpwEif22UTN7/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "1",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 2,
+     "type": "multiple_choice",
+     "stem": "Which of the following is closest to the ratio of the land area of the Earth to the water area of he Earth?",
+     "choices": [
+      "1 to 5",
+      "1 to 3",
+      "2to 5",
+      "3 to 5",
+      "2to3"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhich of the following is closest to the ratio of the land area of the\nEarth to the water area of he Earth?\nO 1 to 5\n0 1 to 3\nO 2to 5\n0 3 to 5\nO 2to3\nSelect one answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C",
+     "explanation": "7"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 3,
+     "type": "multiple_choice",
+     "stem": "The South China. Sea occupies 2 97 4 600 square kilometers of ,vater area of the Pacific Ocean. Approximately what percent of the water area of the Pacific Ocean is occupied by the South China Sea?",
+     "choices": [
+      "2%",
+      "6o/o",
+      "10%",
+      "14%",
+      "18%"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe South China. Sea occupies 2 97 4 600 square kilometers of\n,vater area of the Pacific Ocean. Approximately what percent of\nthe water area of the Pacific Ocean is occupied by the South China\nSea?\n0 2%\n0 6o/o\n0 10%\n0 14%\n0 18%\nSelect one answer choice.,",
+     "ocr_header": {
+      "group": "1",
+      "number": 7
+     },
+     "answer": "A",
+     "explanation": "3/(360*0.5)"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 4,
+     "type": "multiple_choice",
+     "stem": "Of the water area occupied by the four oceans, the percent occupied by the Indian Ocean is closest to which of the fallowing?",
+     "choices": [
+      "14.3%",
+      "20.3%",
+      "21.9%",
+      "24 . 8%",
+      "27..5%"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nOf the water area occupied by the four oceans, the percent\noccupied by the Indian Ocean is closest to which of the fallowing?\n0 14.3%\n0 20.3%\n0 21.9%\n0 24 . 8%\n0 27..5%\nSelect one answer choice'\"",
+     "ocr_header": {
+      "group": "1",
+      "number": 8
+     },
+     "answer": "C",
+     "explanation": "Compare ratios."
+    }
+   ]
+  },
+  {
+   "group": "3",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 5,
+     "type": "multiple_choice",
+     "stem": "For which of the first five years shown ,vas the total annual per nn capita consumption of coffee and ice cream combined closest to the annual per capita consumption of poultry?",
+     "choices": [
+      "1920",
+      "1930",
+      "1940 !..",
+      "1950",
+      "1960 Select one answe choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nFor which of the first five years shown ,vas the total annual per\nnn\ncapita consumption of coffee and ice cream combined closest to\nthe annual per capita consumption of poultry?\n0 1920\n0 1930\n0 1940\n!..\n0 1950\n0 1960\nSelect one answe choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 6
+     },
+     "answer": "E",
+     "explanation": "Notice the signs and compare individually firstly then combinedly."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 6,
+     "type": "multiple_choice",
+     "stem": "Let a, b and c represent the ranges of the annual per capita consurnption of fresh vegetables, poultry and ice cream, respectively for the eight years shown. Vlhich of the follo,ving statenrients is true?",
+     "choices": [
+      "a > b > c",
+      "a > c > b ·O b > a > c ·O b > c > a",
+      "c > a > b f' Selact one answer choi•ce."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nLet a, b and c represent the ranges of the annual per capita\nconsurnption of fresh vegetables, poultry and ice cream,\nrespectively for the eight years shown. Vlhich of the follo,ving\nstatenrients is true?\n0 a > b > c\n0 a > c > b\n·O b > a > c\n·O b > c > a\nO c > a > b\nf'\nSelact one answer choi•ce.",
+     "ocr_header": {
+      "group": "3",
+      "number": 8
+     },
+     "answer": "C",
+     "explanation": "Just compare visually."
+    }
+   ]
+  },
+  {
+   "group": "9",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 7,
+     "type": "multiple_choice",
+     "stem": "In 1998 the ratio of the number off e1nale temporary employees to the number of n1ale te1nporary employees ,vas. 1 to x where x > 0. m In terms of x, what was the number, in thousands of female ten1porary en1ployees in 1998?",
+     "choices": [
+      "253(x -l)",
+      "253x -Ll) ........... 253 0 X 253 0 x- 1 2'53 0 x+ l SeJect one answer cho i c.e ."
+     ],
+     "raw_text": "In 1998 the ratio of the number off e1nale temporary employees to\nthe number of n1ale te1nporary employees ,vas. 1 to x where x > 0.\nm\nIn terms of x, what was the number, in thousands of female\nten1porary en1ployees in 1998?\n0 253(x -l)\n0 253x -Ll)\n........... 253\n0\nX\n253\n0\nx- 1\n2'53\n0\nx+ l\nSeJect one answer cho i c.e .",
+     "ocr_header": {
+      "group": "9",
+      "number": 8
+     },
+     "answer": "E",
+     "explanation": "1:x. Total=1+x. Female: 1/(1+x) of 253 => 253/1+x For the least cost of 10 rooms, we have to find the houses with the least cost per room. Then make sure the"
+    }
+   ]
+  },
+  {
+   "group": "11",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 8,
+     "type": "multiple_choice",
+     "stem": "A group of IO couples plans to rent bayside summer houses on Waekly· Rental Rates for Realtor iM'1 Sum·mar Houses on -__ an: • X. Island X from Realtor M for a certain week. The total rental cost for the houses will be evenly distlibuted among the 10 couples) 'N : mbe -· af Bedrooms r I Locatia and each couple will have their o,vn bedroom. If Realtor M bas at ,2.Bedoo 3 Bedrooms 4Bedmoms least three bayside smnmer houses of each type available that week, what is the least possible rental cost per couple? Oceanside BOO · 90 000 Ba sid · o",
+     "choices": [
+      "0 $400 In.and 50 .60 ' ',70□",
+      "S300",
+      "$240",
+      "$220",
+      "$190"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nA group of IO couples plans to rent bayside summer houses on\nWaekly· Rental Rates for Realtor iM'1 Sum·mar Houses on -__ an: • X. Island X from Realtor M for a certain week. The total rental cost\nfor the houses will be evenly distlibuted among the 10 couples)\n'N : mbe -· af Bedrooms r I\nLocatia and each couple will have their o,vn bedroom. If Realtor M bas at\n,2.Bedoo 3 Bedrooms 4Bedmoms\nleast three bayside smnmer houses of each type available that\nweek, what is the least possible rental cost per couple?\nOceanside BOO · 90 000\nBa sid · o\n0 0 $400\nIn.and 50 .60 ' ',70□\n0 S300\nO $240\n0 $220\nO $190\nSelect one answer chotce.",
+     "ocr_header": {
+      "group": "11",
+      "number": 7
+     },
+     "answer": "D",
+     "explanation": "room numbers add up to 10. 800*2 + 600*1 = 2200. 800*1 + 700*2 = 2200. Divisibility problem. 8800-8400=400. There’s no house worth 400. 8800-7700=1100. 500+600=1100. So,"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 9,
+     "type": "multiple_choice",
+     "stem": "If Realtor M 1s inland sum1ner houses on Island X 2\"enerate a total ...., Weekly -e _J IRates for _ ealtor I- _'s Summa_· Houses on Jan _._ X weekly rental income of $8 800 when they are aU rented, what is the greatest possible number of inland 4-bedrooin sumtner houses that Realtor M can have'? .2Bedmo 3 1Badrooms Bedmams I I",
+     "choices": [
+      "8 Oceansi , 80 90 0 Oi Ba si,de 0 800 0 9 I I la 500 0 '''700",
+      "10",
+      "11",
+      "12 Se]ect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf Realtor M 1s inland sum1ner houses on Island X 2\"enerate a total\n....,\nWeekly -e _J IRates for _ ealtor I- _'s Summa_· Houses on Jan _._ X weekly rental income of $8 800 when they are aU rented, what is\nthe greatest possible number of inland 4-bedrooin sumtner houses\nthat Realtor M can have'?\n.2Bedmo 3 1Badrooms Bedmams\nI I\n0 8\nOceansi , 80 90 0 Oi\nBa si,de 0 800 0 9\nI\nI la 500 0 '''700\n0 10\n0 11\n0 12\nSe]ect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 8
+     },
+     "answer": "D houses worth 700 can be at max 11."
+    }
+   ]
+  },
+  {
+   "group": "13",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 10,
+     "type": "multiple_choice",
+     "stem": "The median of the scores on exa1n 1 was how 1nuch higher or lower than the median of the scores on exam 2?",
+     "choices": [
+      "lOlower",
+      "6lower",
+      "2 higher",
+      "4 higher",
+      "8 higher"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe median of the scores on exa1n 1 was how 1nuch higher or\nlower than the median of the scores on exam 2?\nO lOlower\n0 6lower\nO 2 higher\n0 4 higher\nO 8 higher\nSelect one answer choice'\"",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A",
+     "explanation": "Find the x value for test 1 and the y value for test 2 to find the 8th value. 86-76=10."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 11,
+     "type": "multiple_choice",
+     "stem": "One of the 15 students had a total score of 182 on the two exa1ns. What is the \" 'eighted mean of that student s hvo scores if the score on exam 1 has a weight of 40 percent and the score on exam 2 has a weigh of 60 percent?",
+     "choices": [
+      "89",
+      "90",
+      "91",
+      "92",
+      "93 Se·lect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nOne of the 15 students had a total score of 182 on the two exa1ns.\nWhat is the \" 'eighted mean of that student s hvo scores if the score\non exam 1 has a weight of 40 percent and the score on exam 2 has\na weigh of 60 percent?\n0 89\n0 90\n0 91\n0 92\n0 93\nSe·lect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 7
+     },
+     "answer": "B",
+     "explanation": "96*0.4 + 86*0.6 = 38.4 + 51.6 = 90."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 12,
+     "type": "multiple_choice",
+     "stem": "A pair of students is to be chosen to write a certain report, and each of the chosen .students must have a total score of 1 70 or higher on the t\\vo exams. How rnany different pairs of students meet this requirement?",
+     "choices": [
+      "6",
+      "8",
+      "16",
+      "21",
+      "28"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nA pair of students is to be chosen to write a certain report, and each\nof the chosen .students must have a total score of 1 70 or higher on\nthe t\\vo exams. How rnany different pairs of students meet this\nrequirement?\n0 6\n0 8\n0 16\n0 21\n0 28\nSelect one answer choice.,",
+     "ocr_header": {
+      "group": "13",
+      "number": 8
+     },
+     "answer": "E",
+     "explanation": "8C2. 8*7/2 = 28. 55%of400=220. To minimize the number of days without service calls, we have to put all the service calls in"
+    }
+   ]
+  },
+  {
+   "group": "17",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 13,
+     "type": "multiple_select",
+     "stem": "During the week sho,vn what is the least possible number of days on \\Vhich the business could have received one or more calls about service issues?",
+     "choices": [
+      "One",
+      "1\\vo",
+      "Three",
+      "Four",
+      "Five Se:lect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nDuring the week sho,vn what is the least possible number of days\non \\Vhich the business could have received one or more calls about\nservice issues?\n0 One\n0 1\\vo\n0 Three\n0 Four\nO Five\nSe:lect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 7
+     },
+     "answer": "D the days with the most calls. 85+75+55=215. So, a 4th day is needed for the other service calls. Avg= x, sum→ 953x. Avg= y, sum→ 1332y."
+    }
+   ]
+  },
+  {
+   "group": "19",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 14,
+     "type": "multiple_choice",
+     "stem": "In 2000, the pop1datio11 density in Lake County was x people per r.', L.o.J ,------------------------ square n1ile, and the population density in Osceola County ,vas y people p,er square mile. What was the population density, in people per square mile., for the two counties combined? x+ y - 0 2' x+y 0 9'53,+ 1 ~3,22 953+ 1r3,22 0 x+y 953x+ 1,322y 953+1,322 1,322x+953y 0 953+1r322 ,,",
+     "choices": [],
+     "raw_text": "In 2000, the pop1datio11 density in Lake County was x people per\nr.',\nL.o.J\n,------------------------\nsquare n1ile, and the population density in Osceola County ,vas y\npeople p,er square mile. What was the population density, in\npeople per square mile., for the two counties combined?\nx+ y\n-\n0\n2'\nx+y\n0\n9'53,+ 1 ~3,22\n953+ 1r3,22\n0\nx+y\n953x+ 1,322y\n953+1,322\n1,322x+953y\n0\n953+1r322\n,,\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 8
+     },
+     "answer": "D New avg=(953x+1332y)/953+1332"
+    }
+   ]
+  },
+  {
+   "group": "21",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 15,
+     "type": "multiple_choice",
+     "stem": "For l1ow 1nany of the categories showi1 was the dollar amount of fh,e exp,enditures in 1995 less tl1an $1 billion? - One",
+     "choices": [
+      "Two",
+      "Three Five"
+     ],
+     "raw_text": "For l1ow 1nany of the categories showi1 was the dollar amount of fh,e exp,enditures in 1995 less tl1an $1 billion?\n- One\n· Two\n· Three\nFive\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "21",
+      "number": 6
+     },
+     "answer": "C",
+     "explanation": "1 billion is around 8% of 12.8 billion. So any value under that range."
+    }
+   ]
+  },
+  {
+   "group": "23",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 16,
+     "type": "multiple_choice",
+     "stem": "1 The Snnths' total bank account balance on January l, 2000 was 1.5 times their total bank account balance on D,ecember 1 1999. Their total bank account balance on December l. 1999, was $600 1nore than it ,vas on Noven1ber 1. 1999. If the Sn1iths' total bank account balance on ovember I, 1999 was x dollars then x satisfies which of the following equations?",
+     "choices": [
+      "l.S(x-600)==1,600",
+      "1.S(x+600)=1,600",
+      "1.S(x-600) 2 _400",
+      "l.5x+600=2,400",
+      "l.5(x+600)- 2,400"
+     ],
+     "raw_text": "1\nThe Snnths' total bank account balance on January l, 2000 was 1.5 times their total bank account balance on D,ecember 1 1999. Their\ntotal bank account balance on December l. 1999, was $600 1nore than it ,vas on Noven1ber 1. 1999. If the Sn1iths' total bank account\nbalance on ovember I, 1999 was x dollars then x satisfies which of the following equations?\nO l.S(x-600)==1,600\n0 1.S(x+600)=1,600\n,Q 1.S(x-600) 2 _400\n0 l.5x+600=2,400\nO l.5(x+600)- 2,400\nSelect one answer choiceL",
+     "ocr_header": {
+      "group": "23",
+      "number": 6
+     },
+     "answer": "E",
+     "explanation": "January=1.5(x+600)=Check+Savings=1600+800."
+    }
+   ]
+  },
+  {
+   "group": "27",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 17,
+     "type": "multiple_choice",
+     "stem": "Ho,v 1nany of the fau1ilies o\\vn exactly 2 1not0:r vehicles?",
+     "choices": [
+      "610",
+      "360",
+      "285",
+      "250",
+      "175 Sel,ect one answer choice."
+     ],
+     "raw_text": "Ho,v 1nany of the fau1ilies o\\vn exactly 2 1not0:r vehicles?\n0 610\n0 360\n0 285\n0 250\n0 175\nSel,ect one answer choice.",
+     "ocr_header": {
+      "group": "27",
+      "number": 7
+     },
+     "answer": "B",
+     "explanation": "Exactly 2 = At least 2 - more than 2. 610-250=360"
+    }
+   ]
+  },
+  {
+   "group": "29",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 18,
+     "type": "multiple_choice",
+     "stem": "I In 1992 if 7.9 percent of the families in the survey o,vned both savings bonds and n1uru.al funds, what percent O¥lned neither savings bonds nor 1nun1a.l funds.?",
+     "choices": [
+      "41.8%",
+      "58.2%",
+      "74.0%",
+      "78.3%",
+      "92.1%"
+     ],
+     "raw_text": "I In 1992 if 7.9 percent of the families in the survey o,vned both\nsavings bonds and n1uru.al funds, what percent O¥lned neither\nsavings bonds nor 1nun1a.l funds.?\nO 41.8%\nO 58.2%\nO 74.0%\nO 78.3%\nO 92.1%\nSelect one answer chofce.,",
+     "ocr_header": {
+      "group": "29",
+      "number": 8
+     },
+     "answer": "C",
+     "explanation": "A+B-A∩B= AUB. 100–(22.7%+11.2%–7.9%)=74."
+    }
+   ]
+  },
+  {
+   "group": "33",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 19,
+     "type": "multiple_choice",
+     "stem": "Select one or mo,re answer choices that, when us1ed to complete the sentence, fit the meaning of the sentence as a whole ,and produce co,mpleted sentences that are alike 'in mean]ng . -- - - - - - -- -- -- - I Based on the information given~ ,vhich of the following statements are tn1e? Indicate an such staten1ents.",
+     "choices": [
+      "The city having the least daily round-trip cornmute t.i1ne in 1995 also had ilie !east in 2005.",
+      "The city having the greatest daily round-trip cotnmute tin1e in 1995 also had the greatest in 2005.",
+      "The city having the median daily round-tnp corrumute time in 1995 also had the median in 2005."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or mo,re answer choices that, when us1ed to complete the sentence, fit the meaning of the sentence as a\nwhole ,and produce co,mpleted sentences that are alike 'in mean]ng .\n-- - - - - - -- -- -- - I\nBased on the information given~ ,vhich of the following statements are tn1e?\nIndicate an such staten1ents.\nD The city having the least daily round-trip cornmute t.i1ne in 1995 also had ilie !east in 2005.\nD The city having the greatest daily round-trip cotnmute tin1e in 1995 also had the greatest in 2005.\nD The city having the median daily round-tnp corrumute time in 1995 also had the median in 2005.\nSelect one or more answer choices.",
+     "ocr_header": {
+      "group": "33",
+      "number": 6
+     },
+     "answer": "A, C",
+     "explanation": "Compare with graph. 0:00Find the 10% at first. Look for an edge case that is almost close to the range so that you can have a benchmark"
+    }
+   ]
+  },
+  {
+   "group": "35",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 20,
+     "type": "numeric_entry",
+     "stem": "1 What is the ratio of the number of months for which the percent increase from 2015 to 2016 in the average daily ,electric use was greater than 28 percent to the nutnber of 1nonths for which the perc,ent increase fro1112015 to 2016 in the av,erage daily electric use was greater than 10 percent? Give your answer as a f:raction. I I I I Enter your answer aSi a fraction with the nu1nerator and deno111inator in_ their respective answer boxes. Backspace to erase.",
+     "choices": [],
+     "raw_text": ", 1\nWhat is the ratio of the number of months for which the percent\nincrease from 2015 to 2016 in the average daily ,electric use was\ngreater than 28 percent to the nutnber of 1nonths for which the\nperc,ent increase fro1112015 to 2016 in the av,erage daily electric\nuse was greater than 10 percent?\nGive your answer as a f:raction.\nI I\nI I\nEnter your answer aSi a fraction with the nu1nerator and deno111inator in_\ntheir respective answer boxes. Backspace to erase.",
+     "ocr_header": {
+      "group": "35",
+      "number": 8
+     },
+     "answer": "5-03-08 estimate and consider all values within that range."
+    }
+   ]
+  },
+  {
+   "group": "39",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 21,
+     "type": "numeric_entry",
+     "stem": "The increase in electronic retail sal,es frorn 2010 to 2012 was wlmt perent of the increase in e.!ectronk r,etail sales from 20 l 5 to 2017? Give your answer to the nearest whole percenL I l Enter your answer as a11 integer or a decimal in the ans,ver box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nThe increase in electronic retail sal,es frorn 2010 to 2012 was wlmt\nperent of the increase in e.!ectronk r,etail sales from 20 l 5 to 2017?\nGive your answer to the nearest whole percenL\nI l\nEnter your answer as a11 integer or a decimal in the ans,ver box.\nBackspace to erase.",
+     "ocr_header": {
+      "group": "39",
+      "number": 6
+     },
+     "answer": "53",
+     "explanation": "What percent of→ the first half is numerator, and second half is denominator."
+    }
+   ]
+  },
+  {
+   "group": "41",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 22,
+     "type": "multiple_choice",
+     "stem": "For the twelve categories in the table, wl1ich of tbe follo,ving is closest to the median nmrnber of restaurants?",
+     "choices": [
+      "20",
+      "35",
+      "so",
+      "65",
+      "80"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nFor the twelve categories in the table, wl1ich of tbe follo,ving is closest to the median nmrnber of restaurants?\n0 20\n0 35\no so\nQ 65\n0 80\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "41",
+      "number": 7
+     },
+     "answer": "C",
+     "explanation": "Ascending order of percent values and 6% is the median, 6% of 800= 48 It says number not percent. The percentages are almost similar but the total number has increased gradually."
+    }
+   ]
+  },
+  {
+   "group": "43",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 7,
+     "page": 23,
+     "type": "multiple_choice",
+     "stem": "Of the 10 selected years which had the greatest total number of United States residents in the combined age groups of , 5 years and younger' and '~65 years and older''?",
+     "choices": [
+      "1900",
+      "1920",
+      "1960",
+      "1980",
+      "1990"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nOf the 10 selected years which had the greatest total number of\nUnited States residents in the combined age groups of , 5 years and\nyounger' and '~65 years and older''?\n0 1900\nO 1920\n0 1960\nO 1980\n0 1990\nSelect one answer choice.\n[page 24]\nCompiled by Gremlin's GRE\nWhich of the following expressions gives the number of grarns of Trail Mix that contain N grams of saturated fa1?\n0 9N\n139\nQ l3-9N\n11\nQ 14N\nQ 9N\nSe1lect one answe,r cho·ce.\n[page 25]\nCompiled by Gremlin's GRE\nIf the total annua] booksaJes iu. 1992 was $50.0 million and if this\ntotal increased by at least 1.0 million annually from 1992 to 1996,\n,vhat ,vas the greatest possible annual increase in this total frmn\n1992 .o 1996?\n0 $5.0 million\n0 $6.0 1nillion\n, '-- Com ,G ,Q $7 .0 1nillion\n~,~ill O -- illi\n0 $8.0 1nillion\n0 $9.0 1nil.r on\nSelect one answer choice.\n[page 26]\n·For l1ow 1nany o,ftl1e 12 1nontl1s sl1own did the long-tenn average water level decreas,e durin,g the mo11th by at least 20 billion gallons?\n1\n- 2\n3\n4\n5\n[page 27]\nBased on th 1e inf or1nation giv,en, which of the following\nstatements a.re tn1e?\nIndicate all such staten1ents.\nD For the fa1ni.lies scholarships the\nthat use grants or as\nmain source to pay for college expenses., the nun1ber·\nwith students in t\\vo-year public colleges is less than the\nnumber with students in four-year public colleges.\nD For the fa1nilies that use or savings as the main\ninco1ne\nsource to pay for college expenses, the nun1ber with\nstudents in two-year public colleges is ],ess than the\nnun1ber with students in four-year private colleges.\nD For the fa1nilies that loans the pay\nuse as n1ain source to\nfor college 1expenses the nu1nber with students in four-\nyear public. colleges is less than the nu.111ber with\nsh1dents in f ouT-year private colleges ..\n•\nSelect one or more answer choice:Sa\n[page 28]\nOf the 3-letter vvords listed by P]ayer A or Player B} 4 vvords were\nlisted by both players. How rnany of the 3-letter words listed were\nlisted by only one of the two players 7\n0 7\n,....\n0 11\n0 IS\n0 19\nThe graph shows the results of a word ga1ne in which two players\nwere given identical sets of 12 different letters. Using only the 12\nletters, each player listed as many words as the player could think\nof in three minutes without repeating any letters ,vithin a 'Word.\nNeither player list,ed a word with fewer than 3 or rnore than 7\n]etters,.\nSelect one answer choice.\n[page 29]\nCompiled by Gremlin's GRE\nWhat is the average (arithmetic 1nean number of letters per word\nin the ,vords listed by Player B?\n0 4.95\nO 5.00\nO 5.25\n-\n·O 5.50\nI 0 6.00\n-\nThe graph shows the results of a word garne in ,vh.ich two players\nwere given identical sets of 12 different letters. Using only the 12\netters., each player listed as 1rnany words as the player could think\nof in three minutes ,vithout repeating any letters within a word.\neither player listed a word with fewer than 3 or more tlian 7\nletters.\nSeJect one answer choice.\n[page 30]\nCompiled by Gremlin's GRE 1\nIf a pa1r of different cities. is chosen at random fron1 the seven\ncities, 'Which of the foUo,ving is closest to the probability that in\nthe pair chosen, the city with the higher 1naximum temperature is\nalso the city ,vith he ower 1nini1naJ temperah1re?\n0 0.01\n0 0.05\n0 0.07\n0 0.09\n0 0.14\nSelect one answer chofce.\n[page 31]\nCompiled by Gremlin's GRE 1\nAt Site II if the average (arithmetic mean) salaries in production,\nadministration. and research are x y and z doi ars respectively\nwhat is the average salary, in dollars, of all employees at Site II?\n(x+y+z)\n0\n3\nO 0.3x,0.3y+0.4z\n(0.3x+0.3y+ O.4.z)\n0\n3\nO (0.3x+0.3y+ 0.4z)\n1530\no (0.3}(1530)x+(0.3)(1530)y (0.4){1530)z\nSelect one answer chafe~.\n[page 32]\nCompiled by Gremlin's GRE\nIf the daily low temperatures for June 1997 are ordered fro1n least\nto greatest, which of the following is closest to the 90th percentile\nof the daily low ten1peratures, in degrees Fahrenheit?\nO 40\no , 70\n80\nO 90\note: The highest and lowest te1nperature measureni:ents on a\nparticular day are calLed the daily high and low te1nperatures of\nthat day.\nSelect on,e answer choice\n[page 33]\nFor each of the 5 months July through ovember, the stock price\nper share of Brand D coffee decreased fron1 the price for the\npreceding n1onth. Which of the :following is closest to the average\n(arithmetic rnean) of the 5 decreases in price per share?\n0 $1\n·O $2\n0 $3\n0 $4\n0 $5\nSel,ect one answer choice.",
+     "ocr_header": {
+      "group": "43",
+      "number": 7
+     },
+     "answer": "E So, 1990 has a greater number",
+     "continuation_pages": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  }
+ ],
+ "formulas_and_techniques": "REmlin's\nGRE"
+}

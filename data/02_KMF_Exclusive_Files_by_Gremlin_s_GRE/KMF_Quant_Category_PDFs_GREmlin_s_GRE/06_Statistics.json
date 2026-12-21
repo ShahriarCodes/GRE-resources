@@ -1,0 +1,589 @@
+{
+ "title": "06 Statistics",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+ "source_pdf_drive_id": "1pMnM7e2YczqQDGRwFG2YCYKvMyfw6mpK",
+ "source_pdf_url": "https://drive.google.com/file/d/1pMnM7e2YczqQDGRwFG2YCYKvMyfw6mpK/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "38",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 8,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The expected value of X",
+     "quantity_b": "The expected value ofY",
+     "choices": [
+      "Quautity A is greater.",
+      "Quantity B is greater.",
+      "The h-\\o quan it1es are equal.",
+      "TI1e relationship cannot be detennined from the info.nnation given. Sel1ect one answer cho·ce.,"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nQuanti!Y. A. Quantity B\nThe expected value of X The expected value ofY\nO Quautity A is greater.\nO Quantity B is greater.\nO The h-\\o quan it1es are equal.\no TI1e relationship cannot be detennined from the info.nnation given.\nSel1ect one answer cho·ce.,",
+     "ocr_header": {
+      "group": "38",
+      "number": 3
+     },
+     "answer": "B",
+     "explanation": "QA: 0*0.05+1*0.15+2*0.25+3*0.55=2.3 QB:2.5"
+    }
+   ]
+  },
+  {
+   "group": "43",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 9,
+     "type": "multiple_select",
+     "stem": "Sel,ect one or more answer choices that, when us,ed to comp~ete the sentence, fit the meaning of the sente:nce as a whol,e )and produce completed sentences that ,are alike tn me,aning. Miguel drove a distance of 150 miles nonstop from his house to his brother1s house. Miguel drove the first half of the distance at an average speed of 3 0 miles per hour and he drove the second half of the distance at an average spe,ed of 50 miles per hour. Which of the follovving statements rnust be tn1e? Indicate aU such state1nents.",
+     "choices": [
+      "It took Miguel 1 hour less to drive the second half of the distance than the first half of the distance.",
+      "It took Miguel 3 .5 hot rs to drive the entire distance from his house to his brother1s house.",
+      "Miguel drove the en ire distance from his house to his brother1s house at an average speed of 40 tniles per hour. Select ane or mof\",e answer cho]ces."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSel,ect one or more answer choices that, when us,ed to comp~ete the sentence, fit the meaning of the sente:nce as a\nwhol,e )and produce completed sentences that ,are alike tn me,aning.\nMiguel drove a distance of 150 miles nonstop from his house to his brother1s house. Miguel drove the first half of the distance at an\naverage speed of 3 0 miles per hour and he drove the second half of the distance at an average spe,ed of 50 miles per hour. Which of the\nfollovving statements rnust be tn1e?\nIndicate aU such state1nents.\nD It took Miguel 1 hour less to drive the second half of the distance than the first half of the distance.\nD It took Miguel 3 .5 hot rs to drive the entire distance from his house to his brother1s house.\nD Miguel drove the en ire distance from his house to his brother1s house at an average speed of 40 tniles per hour.\nSelect ane or mof\",e answer cho]ces.",
+     "ocr_header": {
+      "group": "43",
+      "number": 12
+     },
+     "answer": "A",
+     "explanation": "First half time 2.5h and second half time 1.5h. Calculation shortcut."
+    }
+   ]
+  },
+  {
+   "group": "64",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 10,
+     "type": "multiple_choice",
+     "stem": "Select one or ;m,ore answer choices that, when used to comp]ete the sentence, fit the meaning of the sentence as a whole and p,roduce completed sentences that are aUke 'in 1meani11g. At a certain online bookstore, the price of each book is the same.The total price of a customer order is the sum of the prices of the books in the order plus a shipping fee that is constant regardless of the ntunber of books purchased. Last year the average (aritmnetic rnean) number of books per custorner order was 1. 5, and the average of the total prices of the orders ,vas $10.50. Which of the following atnounts could be the book price and the shipp ·ng fee last year? Indicate a1.1 such amounts.",
+     "choices": [
+      "$4.00 per book and $4.50 shipping fee",
+      "$4.50 per book and $3.50 shipping fee",
+      "$5. 00 per book and $3 .00 shipping fee",
+      "$5.50 per book and $2.25 shipping fee Se~ect one or more ,answer choices."
+     ],
+     "raw_text": "Select one or ;m,ore answer choices that, when used to comp]ete the sentence, fit the meaning of the sentence as a\nwhole and p,roduce completed sentences that are aUke 'in 1meani11g.\nAt a certain online bookstore, the price of each book is the same.The total price of a customer order is the sum of the prices of the\nbooks in the order plus a shipping fee that is constant regardless of the ntunber of books purchased. Last year the average (aritmnetic\nrnean) number of books per custorner order was 1. 5, and the average of the total prices of the orders ,vas $10.50. Which of the\nfollowing atnounts could be the book price and the shipp ·ng fee last year?\nIndicate a1.1 such amounts.\nD $4.00 per book and $4.50 shipping fee\nD $4.50 per book and $3.50 shipping fee\nD $5. 00 per book and $3 .00 shipping fee\nD $5.50 per book and $2.25 shipping fee\nSe~ect one or more ,answer choices.",
+     "ocr_header": {
+      "group": "64",
+      "number": 12
+     },
+     "answer": "A, C, D",
+     "explanation": "If book changes 1 unit, shipping should change 1.5 unit on the opposite."
+    }
+   ]
+  },
+  {
+   "group": "4",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 11,
+     "type": "multiple_choice",
+     "stem": "The _5 numbers in list K have an average (arithrnetic 1nean) of 20. List G consists, of he first 10 numbers in list K, and list H consists of the last 15 numbers in list K. If the average of the nutnbers in Hst G is bet,veen 12 and 18. which of the foUuwing values could be the average of the numbers in list H ? Indicate an such values 02 022 023 024 025 026 027 028",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nThe _5 numbers in list K have an average (arithrnetic 1nean) of 20. List G consists, of he first 10 numbers in list K, and list H\nconsists of the last 15 numbers in list K. If the average of the nutnbers in Hst G is bet,veen 12 and 18. which of the foUuwing values\ncould be the average of the numbers in list H ?\nIndicate an such values\n02\n022\n023\n024\n025\n026\n027\n028\nSelect one or more answer choices.",
+     "ocr_header": {
+      "group": "4",
+      "number": 12
+     },
+     "answer": "B, C, D, E",
+     "explanation": "500-(12 to 18)*10=380 to 320. Avg of H=(320 to 380)/15 = 22 to 25"
+    }
+   ]
+  },
+  {
+   "group": "6",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 12,
+     "type": "multiple_choice",
+     "stem": "A certain data set consists of n values, and the mean of the values is positive . If an additional value equal to 70 percent of the 1nean is included in the data set to create a new data set then the mean of the values in the new data set wiH be 2 percent less than the mean of the values in the original data set. What is the value of n?",
+     "choices": [
+      "14",
+      "15",
+      "16",
+      "34",
+      "35 Select one answ,er choice."
+     ],
+     "raw_text": "A certain data set consists of n values, and the mean of the values is positive . If an additional value equal to 70 percent of the 1nean is\nincluded in the data set to create a new data set then the mean of the values in the new data set wiH be 2 percent less than the mean of\nthe values in the original data set. What is the value of n?\n0 14\n0 15\n0 16\n0 34\n0 35\nSelect one answ,er choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 10
+     },
+     "answer": "A",
+     "explanation": "(n*m + 0.7m)=98%m(n+1). 70m=-2nm+98m. 28m=2nm. n=14"
+    }
+   ]
+  },
+  {
+   "group": "11",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 13,
+     "type": "numeric_entry",
+     "stem": "For the 3 numbers in a certain list the average arithmetic mean) and the median are equal to 20 .. If the greatest number in the list is 20 greater than the least number \\.Vhat is the greatest number in the list? Enter your answer as an integ,er or a decimal 1in the answ,er box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nFor the 3 numbers in a certain list the average arithmetic mean) and the median are equal to 20 .. If the greatest number in the list\nis 20 greater than the least number \\.Vhat is the greatest number in the list?\nEnter your answer as an integ,er or a decimal 1in the answ,er box. Backspace to erase.",
+     "ocr_header": {
+      "group": "11",
+      "number": 12
+     },
+     "answer": "30",
+     "explanation": "When median=mean, Numbers are evenly spaced. 10, 20, 30."
+    }
+   ]
+  },
+  {
+   "group": "17",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 14,
+     "type": "multiple_choice",
+     "stem": "The average a1ithmetic mean) of 6 measure1nents is n. When a statistician discards one of the measurements the average of the ren1aining 1neasuren1ents is n-2. What is the value of the discarded measurernent, in terms of n?",
+     "choices": [
+      "n+6",
+      "n",
+      "n-2",
+      "n-5"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe average ( a1ithmetic mean) of 6 measure1nents is n. When a statistician discards one of the measurements the average of the\nren1aining 1neasuren1ents is n-2. What is the value of the discarded measurernent, in terms of n?\no n+6\nO n\nO n-2\nO n-5\nSelect one answer choice,.",
+     "ocr_header": {
+      "group": "17",
+      "number": 5
+     },
+     "answer": "A",
+     "explanation": "6n - 5(n-2) =n+10. n+5*2. Similar to Q3."
+    }
+   ]
+  },
+  {
+   "group": "20",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 15,
+     "type": "multiple_choice",
+     "stem": "For a group of 9 steel beams stored together the average (aritl1IDetic mean) length of the bea1n is 7.2 meters and the median lenoth is 8~4 meters. 1\\vo additional steel beams-one that is longer than all 9 bea1ns and one that is shorter than aH 9 beruns-\\.Vil.l be stored vvith the 9 beams. For the combined group of 11 steel beams the average length is m 1neters and the 111edian length is d meters. Which of the following statements Inust be true·? Indicate fill such statements.",
+     "choices": [
+      "m < 7 .. 2 ID m == 7 . 2·",
+      "m > 7.2",
+      "d == 8.4",
+      "d > 8.4 Select one or more answ.er choices."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nFor a group of 9 steel beams stored together the average (aritl1IDetic mean) length of the bea1n is 7.2 meters and the median lenoth is\n8~4 meters. 1\\vo additional steel beams-one that is longer than all 9 bea1ns and one that is shorter than aH 9 beruns-\\.Vil.l be stored vvith\nthe 9 beams. For the combined group of 11 steel beams the average length is m 1neters and the 111edian length is d meters. Which of\nthe following statements Inust be true·?\nIndicate fill such statements.\nD m < 7 .. 2\nID m == 7 . 2·\nD m > 7.2\n□ d == 8.4\n□ d > 8.4\nSelect one or more answ.er choices.",
+     "ocr_header": {
+      "group": "20",
+      "number": 14
+     },
+     "answer": "E",
+     "explanation": "Median remain unchanged."
+    }
+   ]
+  },
+  {
+   "group": "27",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 16,
+     "type": "numeric_entry",
+     "stem": "In the distribution of the weights of the fish in a certain sample a \\.Veight of 30 pounds is 2 .2 standard deviations above the rnean and a weight of 14 pounds is 1.8 standard deviations below the mean.. What is the mean of the wv,eights of the fish in this sa1nple to the nearest pound? I I Enter your answer as an integer or a decimal fn the answer box. B,ackspace to erase.",
+     "choices": [],
+     "raw_text": "In the distribution of the weights of the fish in a certain sample a \\.Veight of 30 pounds is 2 .2 standard deviations above the rnean\nand a weight of 14 pounds is 1.8 standard deviations below the mean.. What is the mean of the wv,eights of the fish in this sa1nple\nto the nearest pound?\nI I\nEnter your answer as an integer or a decimal fn the answer box. B,ackspace to erase.",
+     "ocr_header": {
+      "group": "27",
+      "number": 9
+     },
+     "answer": "21",
+     "explanation": "m+2.2d=30. m-1.8d=14. 4d=16. d=4 m=30-8.8=21.2. Nearest Digit=21"
+    }
+   ]
+  },
+  {
+   "group": "34",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 17,
+     "type": "multiple_choice",
+     "stem": "whole and produce completed sentences that are aHke in meaning. At the end of each business day, the owners of Stores X and Y calculate the total daily revenue received that day. For a five-business- day period the average , arithmetic mean) total daily revenue ,vas $6,000 for Store X and $5,000 for Store Y. Which of the follo\\ving statements 1nust be true? Indicate .wl such statements. DI The total daily revenue of Store X was greater than that of Store Y for at least one of five days DI The total daily revenue of Store X \"\\N·as greater than that of Store Y for at least hvo of .fi · e days IOI The greatest total daily revenue of Store X for the five days was greater than that of Store Y.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the rnean'ing of the s,entence as a\nwhole and produce completed sentences that are aHke in meaning.\nAt the end of each business day, the owners of Stores X and Y calculate the total daily revenue received that day. For a five-business-\nday period the average , arithmetic mean) total daily revenue ,vas $6,000 for Store X and $5,000 for Store Y. Which of the follo\\ving\nstatements 1nust be true?\nIndicate .wl such statements.\nDI The total daily revenue of Store X was greater than that of Store Y for at least one of five days\nDI The total daily revenue of Store X \"\\N·as greater than that of Store Y for at least hvo of .fi · e days\nIOI The greatest total daily revenue of Store X for the five days was greater than that of Store Y.\nSelect one or more answer choices.",
+     "ocr_header": {
+      "group": "34",
+      "number": 6
+     },
+     "answer": "A",
+     "explanation": "Only A can be concluded with certainty."
+    }
+   ]
+  },
+  {
+   "group": "35",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 18,
+     "type": "multiple_choice",
+     "stem": "The harmonic mean of t\\vo positive numbers is the reciprocal of the average (arithmetic mean) of their reciprocals. The haimonic mean of 10 and 20 is closest to which of the following?",
+     "choices": [
+      "10",
+      "13",
+      "15",
+      "17",
+      "20 Select one ,answer ,choice,."
+     ],
+     "raw_text": "The harmonic mean of t\\vo positive numbers is the reciprocal of the average (arithmetic mean) of their reciprocals. The haimonic mean\nof 10 and 20 is closest to which of the following?\n0 10\n0 13\n0 15\n0 17\n0 20\nSelect one ,answer ,choice,.",
+     "ocr_header": {
+      "group": "35",
+      "number": 9
+     },
+     "answer": "B",
+     "explanation": "Follow one step at a time. 40/3"
+    }
+   ]
+  },
+  {
+   "group": "40",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 19,
+     "type": "multiple_select",
+     "stem": "whole and produce completed sentences that are al 1ike in meaning. A research report states that the average (arithrmetic mean) of 120 measurements \\Vas 72.5, the greatest of the 120 measure1nents \"1·as 92.8 and the range of the 120 measurements was 51.6. The information given above is sufficient to detern1ine the value of ·which of the folln\\ving statistics. Indicate all such statistics. -1 The least of the 120 measurements DI The median of the 120 measurements The standard deviation of the 120 measurements",
+     "choices": [
+      "The sum of the 0 n1easure1nents 1.. ..."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the meaning of the sentence as a\nwhole and produce completed sentences that are al 1ike in meaning.\nA research report states that the average (arithrmetic mean) of 120 measurements \\Vas 72.5, the greatest of the 120 measure1nents \"1·as\n92.8 and the range of the 120 measurements was 51.6.\nThe information given above is sufficient to detern1ine the value of ·which of the folln\\ving statistics.\nIndicate all such statistics.\n-1 The least of the 120 measurements\nDI The median of the 120 measurements\nThe standard deviation of the 120 measurements\nD The sum of the 0 n1easure1nents\n1.. ...\nSelect one or more answer choices.",
+     "ocr_header": {
+      "group": "40",
+      "number": 14
+     },
+     "answer": "A, D",
+     "explanation": "Least value can be derived from max and range, Sum from mean and number of measurements (n). Simplify: QA: (1/s)^2 + 1/s + s^2 QB:7s. Only s^2 and 7s matter. The values will converge around 7."
+    }
+   ]
+  },
+  {
+   "group": "49",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 20,
+     "type": "quantitative_comparison",
+     "stem": "S is an integer that is greater than 2. QuantiiY..A Quantity.]! The average (arithmetic mean of ; S, and 8 2 2S 2 , ~,",
+     "choices": [
+      "Quantity Ais greater.",
+      "Quantity Bis greater.",
+      "The t,:vo quantities are equal.",
+      "The relationship cannot be detennined frorn the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nS is an integer that is greater than 2.\nQuantiiY..A Quantity.]!\nThe average (arithmetic mean of ; S, and 8 2 2S\n2 , ~,\nO Quantity Ais greater.\nO Quantity Bis greater.\nO The t,:vo quantities are equal.\nO The relationship cannot be detennined frorn the information given.\nSelect one answer choi·ce.",
+     "ocr_header": {
+      "group": "49",
+      "number": 3
+     },
+     "answer": "D",
+     "explanation": "If 7≤s then ans A, If s≤6 then ans B."
+    }
+   ]
+  },
+  {
+   "group": "70",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 21,
+     "type": "multiple_select",
+     "stem": "whole ,and p reduce completed sentences that a re a I ike in meaning. The average arithmetic mean) ,.veight of the packages in a certain shipment of 3 0 packages is 6.0 pounds. If 10 additional packages are added to the shipn1ent, the average weight of the packages in the 40-package shipment will be betvte,en 0.5 pound and 1.2 pounds less than the average \\Veight of the packages 1n the original sh:llpment of 30 packages. Which of the follo,ving values could be the average weight, in pounds, of the IO additional packages? Indicate al] such values.",
+     "choices": [
+      "0.5",
+      "1.0",
+      "1.8",
+      "2.7",
+      "3.5",
+      "4.3 Seiect one or mor,e answer cha.ices."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer choices that, when used to c,o,mp]ete the sentence, fit the mean.ing of the se•ntence as a\nwhole ,and p reduce completed sentences that a re a I ike in meaning.\nThe average ( arithmetic mean) ,.veight of the packages in a certain shipment of 3 0 packages is 6.0 pounds. If 10 additional packages are\nadded to the shipn1ent, the average weight of the packages in the 40-package shipment will be betvte,en 0.5 pound and 1.2 pounds less\nthan the average \\Veight of the packages 1n the original sh:llpment of 30 packages. Which of the follo,ving values could be the average\nweight, in pounds, of the IO additional packages?\nIndicate al] such values.\n0 0.5\n0 1.0\n□ 1.8\n0 2.7\n0 3.5\n□ 4.3\nSeiect one or mor,e answer cha.ices.",
+     "ocr_header": {
+      "group": "70",
+      "number": 11
+     },
+     "answer": "C, D, E",
+     "explanation": "Find the range first."
+    }
+   ]
+  },
+  {
+   "group": "53",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 22,
+     "type": "multiple_select",
+     "stem": "whole and produce completed sentences that are alike in meaning. n IO The boxplot above summarizes a list of240 numbers. \\Vhich of the follo,1,1ing state1nents must be true? Indicate all such expressions.",
+     "choices": [
+      "The list contains the numbe-r 60.",
+      "The range of the numbers in the list is less than 4 tilnes the interq11artile rnnge of the numbers.",
+      "There were more numbers in the list th.at are less than 40 than there numbers that are greater than 70. ai\"e"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer chokes that, when used to compJete tile sentence, fit Ure mea11ing of the SE;ntence as a\nwhole and produce completed sentences that are alike in meaning.\nn IO\nThe boxplot above summarizes a list of240 numbers. \\Vhich of the follo,1,1ing state1nents must be true?\nIndicate all such expressions.\nD The list contains the numbe-r 60.\nD The range of the numbers in the list is less than 4 tilnes the interq11artile rnnge of the numbers.\nD There were more numbers in the list th.at are less than 40 than there numbers that are greater than 70.\nai\"e\nSelect one or more answer choices-.",
+     "ocr_header": {
+      "group": "53",
+      "number": 12
+     },
+     "answer": "B",
+     "explanation": "For even number of values, the median is not necessarily part of the set. Percentiles."
+    }
+   ]
+  },
+  {
+   "group": "67",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 23,
+     "type": "multiple_choice",
+     "stem": "The boxplots above sununarize the values for two data sets~ A and B. Based on the boxplots, ,vhich of th~ foHovring statements must be true?",
+     "choices": [
+      "The interquartile range of the values it1 A is greater than the interquartile range of the vaJues in B.",
+      "The median of the values in A is less than fh.e first quartile of the values in B.",
+      "The nwmber of values in A is less than the nutnber of values in B.",
+      "The nun1ber of values belo,¥ the 1nedian in A is greater than the number of values below the first quartile in B.",
+      "The nwmber of values below the first quartile in A is less than the nurnbe1· of values below the first ,quartile in B."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe boxplots above sununarize the values for two data sets~ A and B. Based on the boxplots, ,vhich of th~ foHovring statements must\nbe true?\nO The interquartile range of the values it1 A is greater than the interquartile range of the vaJues in B.\nO The median of the values in A is less than fh.e first quartile of the values in B.\nO The nwmber of values in A is less than the nutnber of values in B.\nO The nun1ber of values belo,¥ the 1nedian in A is greater than the number of values below the first quartile in B.\nO The nwmber of values below the first quartile in A is less than the nurnbe1· of values below the first ,quartile in B.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "67",
+      "number": 5
+     },
+     "answer": "A",
+     "explanation": "Interquartile range doesn’t mean number of values."
+    }
+   ]
+  },
+  {
+   "group": "57",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 24,
+     "type": "multiple_choice",
+     "stem": "The scores earned by 635 college students on an English test and a Spanish test are integers and are sununarized in the boxplots shown above.For each student the interaction score is defined to be the product of the scores that the student earned on ·the two tests. Which of the following staten1ents n1ust be true?",
+     "choices": [
+      "o student's interaction score is below 55,2 .",
+      "At least one student's interaction score is equal to (55)(47). At least one students interaction score is equal to 982.",
+      "T11e range of the interaction scores is at n1ost 1 982 - (55)(47).",
+      "The range of the interaction scores is at n1ost (98-5 5)(98-4 7),."
+     ],
+     "raw_text": "The scores earned by 635 college students on an English test and a Spanish test are integers and are sununarized in the boxplots shown\nabove.For each student the interaction score is defined to be the product of the scores that the student earned on ·the two tests. Which of\nthe following staten1ents n1ust be true?\n0 o student's interaction score is below 55,2 .\n,o At least one student's interaction score is equal to (55)(47).\nAt least one students interaction score is equal to 982.\n· T11e range of the interaction scores is at n1ost 1 982 - (55)(47).\nO The range of the interaction scores is at n1ost (98-5 5)(98-4 7),.\nSelect one answer choicer",
+     "ocr_header": {
+      "group": "57",
+      "number": 10
+     },
+     "answer": "D",
+     "explanation": "Could be true VS Must be true: Try to prove the options incorrect."
+    }
+   ]
+  },
+  {
+   "group": "69",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 25,
+     "type": "multiple_choice",
+     "stem": "T · ho -k mnber ofPag (:'\"\"l .o. - - A 510 B 480",
+     "choices": [
+      "490",
+      "520 E The table shows the number of pages in each of 5 textbooks. What is the greatest possible value of x for ,vhich the average (arithmetic n1ean) number of pages of the 5 textbooks is equal to the 1ned·an nu111ber of pages of the 5 textbooks? I I Enter your answer as an integer or a decimal in the answer box. Backspace to erase."
+     ],
+     "raw_text": "T · ho -k mnber ofPag (:'\"\"l\n.o.\n- -\nA 510\nB 480\nC 490\nD 520\nE\nThe table shows the number of pages in each of 5 textbooks. What is the greatest possible value of x for ,vhich the average\n(arithmetic n1ean) number of pages of the 5 textbooks is equal to the 1ned·an nu111ber of pages of the 5 textbooks?\nI I\nEnter your answer as an integer or a decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "69",
+      "number": 10
+     },
+     "answer": "550",
+     "explanation": "510 is the median. A=change same but base different. B=increased less than decreased so it was greater than the avg."
+    }
+   ]
+  },
+  {
+   "group": "3",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 26,
+     "type": "multiple_select",
+     "stem": "1 whole and produce completed sentences that are alik,e in meaning. J I The table above lists the rainfall, in centi1neters, for June, July, and August in selected cities. Based on the information given which of the foUowing staten1ents are true? Indicate all such state1nents.",
+     "choices": [
+      "In City A the percent decrease in the rainfall from June to July was equal to the percent n1cr,ease in the rainfall frotn July to August.",
+      "In City C., the rainfall for July wag, greater than the average· (aritln11etic mean) of the rainfall amounts for June July and August.",
+      "The standard deviation of the rainfall a1nounts for June, July, and August in City E was greater than that in City C."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE 1\nSelect one or more answer choices that, when used to complete the sentence, fit the meantng of the sentenc,e as a\nwhole and produce completed sentences that are alik,e in meaning.\nJ I\nThe table above lists the rainfall, in centi1neters, for June, July, and August in selected cities. Based on the information given which of\nthe foUowing staten1ents are true?\nIndicate all such state1nents.\nD In City A the percent decrease in the rainfall from June to July was equal to the percent n1cr,ease in the rainfall frotn July to August.\nD In City C., the rainfall for July wag, greater than the average· (aritln11etic mean) of the rainfall amounts for June July and August.\nD The standard deviation of the rainfall a1nounts for June, July, and August in City E was greater than that in City C.",
+     "ocr_header": {
+      "group": "3",
+      "number": 11
+     },
+     "answer": "B, C",
+     "explanation": "C= distance from median is more in E. A)Median has 6 values above and below. There are odd numbers of elements so the median is part of the set. There are 6 values under 3.4 and another value of 3.4 exists. So, 7 lower than 3.6 B)Mean doesn’t have to be part of the set."
+    }
+   ]
+  },
+  {
+   "group": "41",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 27,
+     "type": "multiple_choice",
+     "stem": "Select one o-r more answer choices that, when used to c,omp]ete the sentence, fit the meaning of the sentence as a whole ,and produce completed sentences that are a ike in meaning. The playing times of the 13 songs on a cm:npact disc were measured. The average (arithmetic mean) playing time of the songs is 3.6 minutes and the median playing time is 3.4 1ninutes. Which of the following state1nents 1nust be t:rue? Indicateall such statements.",
+     "choices": [
+      "At least 7 of the songs have a playing ti1ne of less than 3.6 tninutes",
+      "At least 1 of the songs have a playing ti1ne of 3.6 minutes",
+      "At least 7 of the songs have a playing time of more than 3.4 minutes Se ect one or more answer cho1ces."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one o-r more answer choices that, when used to c,omp]ete the sentence, fit the meaning of the sentence as a\nwhole ,and produce completed sentences that are a ike in meaning.\nThe playing times of the 13 songs on a cm:npact disc were measured. The average (arithmetic mean) playing time of the songs is 3.6\nminutes and the median playing time is 3.4 1ninutes. Which of the following state1nents 1nust be t:rue?\nIndicateall such statements.\nD At least 7 of the songs have a playing ti1ne of less than 3.6 tninutes\nD At least 1 of the songs have a playing ti1ne of 3.6 minutes\nD At least 7 of the songs have a playing time of more than 3.4 minutes\nSe ect one or more answer cho1ces.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A",
+     "explanation": "C) 6 more confirmed not 7."
+    }
+   ]
+  },
+  {
+   "group": "42",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 28,
+     "type": "multiple_choice",
+     "stem": "A certain list has 5 entries and each entries is an integer behveen 55 and 70 inclusive~ The 111edian of the 5 entries is 60. If 1n is the average (arithmetic mean) of the 5 entries, which of the following must be true?",
+     "choices": [
+      "56 < m < 62",
+      "57 < m < 63",
+      "58 < m < 64 Select one answe. choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nA certain list has 5 entries and each entries is an integer behveen 55 and 70 inclusive~ The 111edian of the 5 entries is 60. If 1n is the\naverage (arithmetic mean) of the 5 entries, which of the following must be true?\n0 56 < m < 62\n0 57 < m < 63\n0 58 < m < 64\nSelect one answe. choice.\n[page 29]\nCompiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the· 1meaning Oif the sentence a.s a\nwhole and produce completed sentences that are alike in mean~ng.\nLarry and Tony ,vork for different companies. Larry's salary is the 90th percentile of the salaries .i.n his company: and Tony's sa[ruy is\nthe 70th percentile of the salaries in his company.\nWhich of the f oUowing statements individually provide( s) sufficient additional information to conclude that Larry s salary is higher\nthan Tony s salary?\nIndicate all such statements.\nID The average ( arithmetic mean) salary in Larry s company is higher than the average salary in Tony's company\nD The median salary in Larry's company is equal to the median salary in Tony's company\n_I The 80th percentile in Larry's cotnpany is higher than the 70th percentile salary in Tony's company\nSelect ·one or more answer choices.\n[page 30]\nList A consists of25 positive integers a1 a2, a3, ... a25 that are ordered from least to gr1eatest. The median and the 1node of the\nintegers in A ar,e both equal to 10. List B. consists of 25 positive integers b1, b2, b3 , ... ,b25 that are ordered fro1n least to gr,eatest. The\nmedian and the mode of the integers in B are both ,equal to 15. List C consists. of the 25 sums Oi, +bi, for all integers i such that 1 < i <\n25. The mode of the integers in C ism.\nQuanti!y_A QuautifY- B,\nThe n1edian of the integers in 1C m\nO Quantity A is greater.\n,Q Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be detennined from the infonnation giv,en .\nSelect one answer choice.\n[page 31]\nSelect one or more answer choices that., when used to compJete ·th,e sentence, fit the meantng of the -sentenoe as a\nwhole and produce completed sentences that are alike in meaning ..\nIn a neighborhood consisting of 2,000 hotnes, 80 percent of the ho1nes are valued at $325 000 or less. Which of the £ollowing\nstatements about the values of the homes in the neighborhood must be true?\nIndicate all such statements.\nD The average (arithmetic 1ne.an) value is at most $325. 000.\nD The median value is at most $325 000.\nD At most 400 homes have values greater than $325 000.\nSelect one or more answer chojces.\n[page 32]\n..\n,.\n-\nI I\n- ,\nII\nII i '\nI\nTbe histogrrun shows the frequency distribution of caffeine an101mts . rounded to the nearest nulligram for 20 brands of coffee where\neach interval shown includes its left endpoint and excludes its right endpoint Based on the histogra1n which of the following could be\nthe respective values of the average (arithinetic n1ean) and the median of the caffeine amounts for the 20 brands?\nO 100 and 125\n125 and 100\nO 125 and 149\n149 and 125\n0 149 and 148\nSel,ect one a swer choi,ce.\n[page 33]\nCompiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the meaning of the sentence as a\nwhole and produce completed sentences that are alike in meaning,.\nMr. Thomas gave a chemistry test to 25 students and assigned each student a score. Of the 25 students, 12 sn1dents received scores that\nwere greater than 80.\nWhich of the foHo,ving statements individuallY. provide(s) sufficient additional information to determine the median of the 25 scores.\nIndicate !ll such state1rnents ..\nD The average (arithmetic mean) of the 25 scores 80\n'Was\nD One students received a score of 80\nD T\\velve students received scores that ,vere less than or equal to 7 5\nSelect one or more answer choices.\n[page 34]\nCompiled by Gremlin's GRE\nINum er ,oi coHege.s vis·te, 1d 0 1 2 31 ,4 ,o:r more\nI\nINum r of st dents 3 X :24 32 7\nI\nThe frequency distribution above shows the number of colleges visited by a sample of students. If the median of the numbers of\ncolleges visited is 3, which of the following could be the value of x?\nIndicate all such values.\noo\nDi ]s\n□1 24\nSelect one· or more answer choicesa\n[page 35]\nCompiled by Gremlin's GRE\nSelect one or m ,ore answer choices that, when used to c,omp]ete the sentence, fit the meanjng of the se•ntence as a\nwhole ,and produce completed sentences that are alike in meaning.\nIn a certain to,vn. the median daily noon temperah1re for a 7-day period was less than 60°F. In the town, ,vhich of the following could\nbe he total number of days during the 7-day period on which the daily noon ternperature ,vas less than 60°F?\nIndicate aU such nu1nbers.\no s\nSelect one or mor,e answer choices.\n[page 36]\nCompiled by Gremlin's GRE\nQuantity:A Quantitr B\nThe median number of days per n1onth for a year in The median number of days per n1onth for a year in\nwhich February has 28 days which February has 29 days\nO Quantity A is greater.\nO Ql.kwtity b is greater.\nO The two quantities are equal\n. TI1e relationship cannot be deternuned fron1 the information given.\nSelect one answer choice.\n[page 37]\nCompiled by Gremlin's GRE 1\nSel,ect one or more answer choices that,. when used to compete the sentence, fit the mearfng of the sentenc~ as a\nwhol,e and produce completed sentences that are alike in meaning.\nList S: l, 2, 3, k, 2k\nIf k < 2 which of the following numbers could be the median of the five nu1nbers in list S?\nIndicate iill, such numbers .\n0 2\n□ k\nSe'lect one or mo e answer choices.\n[page 38]\nCompiled by Gremlin's GRE\nThe variable x takes on integer values between 1 and 8, inclusive. The frequency distribution of xis shown in the graph above. What is\nthe median value of x?\no 4\n0 - .5\n0 5\n0 5.5\n0 6\nSele·ct one answe·r chorea ..\n[page 39]\nCompiled by Gremlin's GRE\n23 21,20,32 3~ 35, 26 31 , 30 24\nFor which integer in the list above are 90 percent of the integers in the list less than that integer?\n023\n0 24\n0 30\n0 34\n0 35\nSelect one answer choice.\n[page 40]\nCompiled by Gremlin's GRE\n•\nFr\n7 l\nThe table above shows the number of points scored by a team in ea.ch of 48 games. What is the 3rd quartile of the distribution\nof the data?\nI I\nEnt er your answer ,as an integer o,r a decimal i·n the answer box. Backspace to erase.\n[page 41]\nCompiled by Gremlin's GRE\nList S consists of n different positive values, \\Vhere n is greater than 1. List T consists of the squares of the n va]ues in S.\nQuanti!xA .Quanti!y B\nThe square of the range of the values in S The range of the values in T\nO Quantity A is greater.\n,o Quantity Bis greater.\nO The nvo quantities are equal.\nO The relationship cam1ot be detennine-d fron1 the in.f:onnation gh en.\nSel,ect one answer choice.\n[page 42]\nCompiled by Gremlin's GRE\nThe least and greatest values in data set X are j and k. respectively and the least and greatest values in data set Y are p and r .\nrespectively, where j < k' < p < r ~ The least value in data set Z is the average (arithn1etic mean) of j and k and the greatest value in\ndata set Z is the average of p and r.\nQuanti!y_A Quantity.JI\nThe average of the range of the values in data set X The range of tl1e values in data set Z\nand the range of the values in data set Y\nO Quantity A is greater.\nO Quantity B is greater.\nO The tw\"o quantities are equal.\nO The relationship cam1ot be determined frotn the information giv,en.\n,,\nSelect one answer choice.\n[page 43]\nAfter taking a quiz,, 25 students each received a score on the quiz that was an integer from 1 to 10, inclusive. The average\n(arithn1etic mean) of the 25 scor,es was 8.8. Only 1 student r,eceived the lowest score , and the s1m1 ofth,e 24 scores greater than\nthe lo,vest scor,e was 217. What was the range of the 25 scores?\nEnter your ,a nsw,er as an i ntE:lger or a deci ma I in the answer box. Backspace to erase.\n[page 44]\nCompiled by Gremlin's GRE\nR- {3, 4 7 9}\nT {2 5, 8}\nf?\n[fa number .r is to be chosen from set R and a number t is to be chosen from set T. \\vhat is the range of all possible values of\nO Q\n'9\n0 ~\n'!}\n11\no-\n- ,3\nSele,ct -one answer choice.\n[page 45]\n40 < r < s < t < 60\nr s and t are ev,en integers. What is the range of all tb:e possible values of 1+ s+t?\nEnter your answer as an integ,er or a decjmal in the answer box. Backspace to erase ..\n[page 46]\nCompiled by Gremlin's GRE\nThe figure shows a nom1al distribution with mean m and standard deviation d, it1cluding approxin1ate percents of the distribution\ncorresponding to the six regions shown.\nThe random variable Y is normally distributed with mean 576. If d1e value 628 .is at the 84th percentile of the distribution ofY, which\nof the following is the best ,esti1nate of the value at the 98th percentile of the distribution ofY?\n0 472\n0 524\n0 604\n0 642\n0 680\nSelect one answer choice.\n[page 47]\nCompiled by Gremlin's GRE\n1] , 12, 13, 14 15\nWhich of the following changes to the list of numbers above would increase the average (arithn1etic mean) of the numbers but not\naffect their standard deviation?\nO Adding the number u 13 11 to the list\nO Adding the number 1120 11 to the list\nO Multiplying each number in the list by 2\nO Adding, 3 to each number in the list\nO Replacing the u 15 11 with a '120'1'\nSelect one answer choice.\n[page 48]\nCompiled by Gremlin's GRE\nSelect one or ·more answer choices that, when used to complete the sentence, fit the meaning of the sentence as a •\nwhole and produce completed sentences that are alike in meaning.\n,/\"f,\nThe standard deviation ofn numbers X1, x2 x3 ...•.. , Xn, with mean xis equal to where Sis the sum of the squared differences\n2\n( xi - x) for 1 < i < n.\nList S: 3 4, 7, 9 l 0 15\nFor which of the following lists is the standard deviation of the numbers in the list equal to 4 times the standard deivation of the\nnun1bers in list S?\nIndicate all such lists.\n0 6 8 14 18 .. 20 30\n0 12, 16 ..... 8~ 36, 40~ 60\n0 18, 22, 34, 42, 46, 66\nSelect one ,or more answer choices.\n[page 49]\nSelect one or more answer choices that, when used to com'pJete the sentence, fit the meaning of the sentence as\na whole and produce completed sentences that are alike in meaning.\n/'f,\nThe standard deviation of n numbers Xi, x2 , x ...... , Xn, with mean xis equal to where Sis the sum of the squared\n3,\ndifferences (.xi -. · x )2 for 1 < i < n.\nIf tl1e standard deviation of the 5 numbers 20-2c, 20-c, 20, 20+c, and 20+2c is greater tl1an 6, which of the following could be the\nvalue of c?\nIndicate all such values.\nID\n7\nl□l -5\n□l -3\nl□J -1\nIOI 1\nl□J s\n1□1 7\nSelect one or more answer choices\n[page 50]\nIn a normal distribution, the amount of the distribution that lies within 1 standard deviation of the mean is 68 percent, rounded to the\nnearest \\Vhole percent. A certain set of values is normally distributed '\"'~ith a n1ean of 81 and a standard deviation of 5. A value x ,;vi.11 be\nrandomly selected from the set\nQuanti!Y.A QuantityB\nThe probability that x wiU be less than 76 or greater The probability that x will be benveen 81 and 86\nthan 86\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be detennined from the infonnation given.\nSelect one a nswet choice.\n[page 51]\nCompiled by Gremlin's GRE\n1 la.·-- -:1\n::::,\nr\n~ I\no------\nl'S- 16 11\nQnantity..A .Quantity_!!\nThe standard deviation of data set l The standard deviation of data set II\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined fron1 the information gi en.\nSelect one answer choice.\n[page 52]\nThe standard deviation of x y, and z is d.\nQuanti!y \"\".\\ Quauti!Y.B\nThe standard + l + l, and +\ndeviation of x y z 1 d+l\nO Quantity A is greater.\nO Quantity B is greater.\nO The hvo quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one ahswer choice.\n[page 53]\nCompiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sente,nce .. fit the 'meaning of the sentence as a\nwhole and produce completed sentences that are alike in meaning.\nA certain distribution of 6 temperatures t1, t2, t3 t4 t5, t6 has a standard deviation of 2.14 degrees Celsius. Which of the foUo,ving\ndistributions of temperatures must also have a standard deviation of 2.14 degrees Celsius?\nIndicate all such distributions.\nSelect one or mo,re answer choices.\n[page 54]\nThere were 5 different ne'\\\\, houses for sale in a certain town last month. This n1onth the prices of 3 of these houses decreased by\n$45,000 each, 'While the prices of the other 2 houses remained the saine.\nQuanti!Y..A .Quantity.JI\nThe standard deviation of the original 5 prices The standard deviation of the resulting 5 prices, after\nthe 3 prices decreas,ed\nO Quantity A is greater.\nO Quantity B is greater.\n,Q The two quantities are equal.\n,Q The relationship caooot be detennined fro1n the infonnation given.\nSel,ect one answer choice.\n[page 55]\nQuantity_A :Quantity_R\nThe standard deviation of tbe distribution of X The standard deviation of the distribution of Y\nO Quantity A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be detennined frmn the infom1ation given.\nSeJ,ect one answer choice.\n[page 56]\nDala Sci\n1\nf ' J\nI\nM ,~·ean1 1001 200\n:RaD,se 1001 11001\nThe table shows the n1eans and ranges of two data sets, X and Y. each containing the same number of measurernents .\n.Quantity_A Qualltity_l!\nThe standard devia.t · on of data set X The standard deviation of data set Y\nO Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equaL\nO The relationship cannot be determined fro1n the infonnation given.\nSel.ect one answ,er choice.\n[page 57]\nCompiled by Gremlin's GRE\nList R contains 30 values and the average (arithmetic mean) of the values in R ism. List S contains 20 values and the average of the\nvalues in S is m+40. List T consists of the vaues in R follo\\ved by the values in S.\nQuanti!Y.A Quanti!Y. B\nTbe average of the values in T lll ' 16\n,Q Quantity A is greater.\nO Quantity B is greater.\no The quantities are equal.\nt\\VO\no The relationship cannot be, determined frotn the information given.\nSel,ect one .aTiswer choice.",
+     "ocr_header": {
+      "group": "42",
+      "number": 10
+     },
+     "answer": "E",
+     "explanation": "Min=(55+55+60+60+60)/5=58. Max=(60+60+60+70+70)/5=64.",
+     "continuation_pages": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ],
+     "quantity_a": "The average of the range of the values in data set X and the range of the values in data set Y",
+     "quantity_b": "The range of tl1e values in data set Z"
+    }
+   ]
+  }
+ ],
+ "formulas_and_techniques": "FORMULAS AND TECHNIQUES\n Expected Value, E(x) =     x . P(x)\n                          Same as weighted average, where it would\n                          be W(x) instead of P(x); W(x) means\n                          weight for that particular value of x.\n                           Sum of Values\n                                           R n's\n Artihmetic Mean      =\n                          Number of Values\n                              n + 1 th\nMedian is the value of the (        ) term for odd number of terms\n                                             i\n                               2\n                                   G l\n                                                    E\n                                n th            n     th\nMedian is the average of the (\nfor even number of terms.\n                                2\n                                     m\n                                   ) and the ( + 1 ) terms\n                                                2\n                           RE\n    If you see the word median, arrange the terms in either of\n    ascending or descending order instantly.\n    If the median is given for an odd number of terms, the median\n    must exist as a term in the list. The same can’t be said for an\n    even number of terms.\n    1   2 4 7 8           Median: 4        Exists in the list\n    1   2 5 7 8 8\n                          Median: 6        Doesn’t exist in the list\n    1   2 5 5 8 8                           Exists in the list\n                           Median: 5\n\nWhenever you see average, have a tendency to find total.\nFor a truly symmetrical data distribution, especially when it is\nunimodal (has a single mode), the mean and median are generally\nequal because the data is balanced around the center, making the\naverage (mean) and the middle value (median) coincide\n                                G l    R n's\n                                         i\n                                                E\n                                  m\n                         RE\n             Remember, tail pulls the mean\n   Unsymmetrical Data\n    Symmetrical Data\n\nQuartiles and Boxplots\n                                  G l     R n's\n                                            i\n                                                  E\n                                    m\n  The three lines divide the list into 4 parts, and this can be\n                          RE\n  represented visually using a boxplot. Each part in the boxplot\n  contains 25% of all data.\n  Interquartile Range (IQR) = Q3 - Q1\n  Median splits data in half. Q1 is the median of the\n  lower half, Q3 is the median of the upper half.\n  Simple: half   →\n                 then half again.”\n  A percentile tells you what percent of the data falls\n  below a certain value.\n\nCalculate Standard Deviation Manually\n                            1 2 3 4 5\n Mean is 3. The difference of mean from each term is respectively\n 2, 1, 0, 1, and 2. Square the differences, we get: 4, 1, 0, 1, 4. After\n adding, we get 10. Finally, we divide 10 by the number of terms,\n that is 5, and get the result 2. This is variance.\n Variance is just the average of the squared gaps from the mean.\n                                             R n's\n The square root of variance is standard deviation. Therefore, the\n starndard deviation for the given list is √2\n                                    G l        i\n                                                     E\nStandard Deviation Perks\n                                      m\n   Adding or subtracting the same number to all values doesn’t\n                            RE\n   change the standard deviation.\n   Multiplying or dividing all values by a number does change the\n   standard deviation (it gets scaled). It changes by the multiplied\n   amount\n                             Adding 2\n               1 2 3                         3 4 5\n         Standard deviation is the same in both cases - 1\n                          Multiplying by 2\n             1 2 3                              2 4 6\n          Standard Deviation was 1 in the first case; it becomes\n          2 after multiplying each term by 2.\n\nNormal Distribution\n                                  G l     R n's\n                                            i\n                                                   E\n                                    m\n                           RE\n   About 68% of data lies within 1 standard deviation of the mean,\n   about 95% within 2 standard deviations, and about 99.7% within 3\n   standard deviations.\nQuestion: If the mean is 10 and the standard deviation is 2, what\nvalue of x covers about 98% of the data below it? (Hint: Percentiles)\nSolution: The mean is at the center (10). Within 1 standard deviation\n(±2), we cover about 68% of the data, so half of that (34%) is to the\nright of the mean. Within 2 standard deviations (±4), we add another\n14% on the right side.\nSo, 50% (left of mean) + 34% (1 SD right) + 14% (2 SD right) ->\n98%.\nThat means the cut off value is: x = 10 + 2 * 2 = 14\n\nProblems"
+}

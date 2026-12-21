@@ -1,0 +1,1159 @@
+{
+ "title": "04 Plane Geometry",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+ "source_pdf_drive_id": "1G78XVOP3KCTTWRyUojcx26lmdDFqV3z_",
+ "source_pdf_url": "https://drive.google.com/file/d/1G78XVOP3KCTTWRyUojcx26lmdDFqV3z_/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "9",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 9,
+     "type": "quantitative_comparison",
+     "stem": "Q11ant1!y-_A ,Qnantity_J! X y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal. 10 The relationship cannot be determined fro1n the information given. Select one· answer choice.,"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nQ11ant1!y-_A ,Qnantity_J!\nX y\nO Quantity A is greater.\n0 Quantity B is greater.\nO The two quantities are equal.\n10 The relationship cannot be determined fro1n the information given.\nSelect one· answer choice.,",
+     "ocr_header": {
+      "group": "9",
+      "number": 1
+     },
+     "answer": "C",
+     "explanation": "Vertically opposite angles."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 61,
+     "type": "quantitative_comparison",
+     "stem": "\"f,/ In a. certain scale dra,-ving of a rectangular garden, 1 inch represents 3 feet. The scale drawing of the garden has an area of 6 square inches.",
+     "quantity_a": "The total area of the garden",
+     "quantity_b": "5 0 square feet",
+     "choices": [
+      "Quantity A is oreater.",
+      "Quantity B is greater.",
+      "The t\\::vo quantities are equal.",
+      "The relationship cannot be determined from the .infonna ion gi en."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE \"f,/\nIn a. certain scale dra,-ving of a rectangular garden, 1 inch represents 3 feet. The scale drawing of the garden has an area of 6 square\ninches.\nQuanti:ty..A, Quantity.J!\nThe total area of the garden 5 0 square feet\n0 Quantity A is oreater.\nO Quantity B is greater.\nO The t\\::vo quantities are equal.\nO The relationship cannot be determined from the .infonna ion gi en.\nSelect one answer chofce.",
+     "ocr_header": {
+      "group": "9",
+      "number": 3
+     },
+     "answer": "A",
+     "explanation": "6*3^2=54 Add all the cicrumferences and all the perimeter then the circumf with the"
+    }
+   ]
+  },
+  {
+   "group": "26",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 10,
+     "type": "numeric_entry",
+     "stem": "l In the figure above; what is the sum of a and b? a + b= -- Enter your ,answer as an integer or a, decimal in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE l\nIn the figure above; what is the sum of a and b?\na + b=\n--\nEnter your ,answer as an integer or a, decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "2",
+      "number": 11
+     },
+     "answer": "260",
+     "explanation": "(180 – a) + (180 – b) = 180–100. a+b=360–100=260."
+    }
+   ]
+  },
+  {
+   "group": "29",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 11,
+     "type": "quantitative_comparison",
+     "stem": "z > 140 Quantity:A .Quantify B y-x 10",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be detennined from the .inform.at.ion given. Sefed one answer chohs~."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nz > 140\nQuantity:A .Quantify B\ny-x 10\n0 Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be detennined from the .inform.at.ion given.\nSefed one answer chohs~.",
+     "ocr_header": {
+      "group": "29",
+      "number": 1
+     },
+     "answer": "A",
+     "explanation": "40- and 50+. No need for extra equations."
+    }
+   ]
+  },
+  {
+   "group": "18",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 12,
+     "type": "quantitative_comparison",
+     "stem": "In the figure, line seginent RM SM, and TM bisect the angles of ~RST. Qnanti!):.A Quanti!y_B x+y - 33 2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationsl1ip cannot be deten11ined fron1- the infom1atio11 given .. Select one answe'r choice."
+     ],
+     "raw_text": "In the figure, line seginent RM SM, and TM bisect the angles of ~RST.\nQnanti!):.A Quanti!y_B\nx+y\n- 33\n2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationsl1ip cannot be deten11ined fron1- the infom1atio11 given ..\nSelect one answe'r choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 3
+     },
+     "answer": "C",
+     "explanation": "180-24*2=132. 132/2=66. 66/2=33."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 65,
+     "type": "quantitative_comparison",
+     "stem": "PQ=QR=QS Quantity.A 'QuantitiJ! PS RS",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B .is greater ..",
+      "The h-vo quantities are equa .",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nPQ=QR=QS\nQuantity.A 'QuantitiJ!\nPS RS\nO Quantity A is greater.\nO Quantity B .is greater ..\nO The h-vo quantities are equa .\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 4
+     },
+     "answer": "D",
+     "explanation": "depending on how we draw QP and QR."
+    }
+   ]
+  },
+  {
+   "group": "36",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 13,
+     "type": "multiple_choice",
+     "stem": "In quadrilateral ABCD AB=BC=BD and the measure of angJe ABC is 60 degrees What is the 1neasure of angle ADC?",
+     "choices": [
+      "ll0°",
+      "140°",
+      "150°"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn quadrilateral ABCD AB=BC=BD and the measure of angJe ABC is 60 degrees What is the 1neasure of angle ADC?\nO ll0°\n0 140°\n0 150°\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 6
+     },
+     "answer": "E",
+     "explanation": "BAD=BDA. BDC+BCD. (Isosceles triangle) 360–60=300/2=150."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 76,
+     "type": "quantitative_comparison",
+     "stem": "..",
+     "quantity_a": "The perimeter ofABCD",
+     "quantity_b": "The sun1 of the lengths of diagonals AC and BD,",
+     "choices": [
+      "Quantity A ig, greater.",
+      "Quantity Bis greater.",
+      "The two quant\"ties are equal",
+      "The relationship cannot be de ermined from the infom1ation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n..\n.Quantity A QnantityB\nThe perimeter ofABCD The sun1 of the lengths of diagonals AC and BD,\nO Quantity A ig, greater.\no Quantity Bis greater.\no The two quant\"ties are equal\nO The relationship cannot be de ermined from the infom1ation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "36",
+      "number": 2
+     },
+     "answer": "A",
+     "explanation": "Add all→2(AB+BC+CD+DA)>2(AC+BD)."
+    }
+   ]
+  },
+  {
+   "group": "74",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 14,
+     "type": "multiple_choice",
+     "stem": "Angle A measures r degrees. The complement of angle A measures 90 - r degrees, and the supplement of angle A measures 180 - r degrees. If the 1neasure of angle A is greater than the measure of its co1nplement and less than one-half he n1easure of its suppletnent, '\\Vhich of the foUowing gives all poss,ible values of r?",
+     "choices": [
+      "0 < r < 45",
+      "45 < r < 60",
+      "60 < r < 90",
+      "90 < r < 180",
+      "180 < < 270 T Sel,ect one answer choi,ce."
+     ],
+     "raw_text": "Angle A measures r degrees. The complement of angle A measures 90 - r degrees, and the supplement of angle A measures 180 - r\ndegrees. If the 1neasure of angle A is greater than the measure of its co1nplement and less than one-half he n1easure of its suppletnent,\n'\\Vhich of the foUowing gives all poss,ible values of r?\n0 0 < r < 45\n0 45 < r < 60\n0 60 < r < 90\n0 90 < r < 180\nQ 180 < < 270\nT\nSel,ect one answer choi,ce.",
+     "ocr_header": {
+      "group": "74",
+      "number": 13
+     },
+     "answer": "B",
+     "explanation": "Make two inequalities"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 18,
+     "type": "multiple_choice",
+     "stem": "11 ul rum A IO-foot long board is parallel to level ground and the fuknun supporting it is at the board's 1nidpoint. as shown in the figure above. If the board is tipped, with the fulcnnn remaining at the board's midpoint, so that the board•s left end just touches the ground, ,vhich of the :follo\\ving is dosest to the number of feet that the right end of the board is above the ground?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "raw_text": "11 Compiled by Gremlin's GRE\nul rum\nA IO-foot long board is parallel to level ground and the fuknun supporting it is at the board's 1nidpoint. as shown in the figure above.\nIf the board is tipped, with the fulcnnn remaining at the board's midpoint, so that the board•s left end just touches the ground, ,vhich of\nthe :follo\\ving is dosest to the number of feet that the right end of the board is above the ground?\n0 4\n0 5\n0 6\n0 7\n0 8\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "74",
+      "number": 14
+     },
+     "answer": "6",
+     "explanation": "Right angle triangle ratio; two triangles here. Same angle=same ratio."
+    }
+   ]
+  },
+  {
+   "group": "13",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 15,
+     "type": "multiple_choice",
+     "stem": "Qnanti!Y..A Quallti!y.Jl x+y 90",
+     "choices": [
+      "Quantity A :is greater.",
+      "Quantity B is greater ..",
+      "The nvo quantities are equal",
+      "The relationship cannot be determined from the information given. Select one .answ,er chojce."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n•\nQnanti!Y..A Quallti!y.Jl\nx+y 90\nO Quantity A :is greater.\nO Quantity B is greater ..\nO The nvo quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one .answ,er chojce.",
+     "ocr_header": {
+      "group": "13",
+      "number": 1
+     },
+     "answer": "C",
+     "explanation": "90-x + 90-y = 90. x+y=90."
+    }
+   ]
+  },
+  {
+   "group": "11",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 16,
+     "type": "quantitative_comparison",
+     "stem": "I QnHntity_A Quantit}:J! Tbe length of line s,egment CG Twice the length of line segment DF",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equat",
+      "The relationship cannot be detenni.ned from the infonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n, I\nQnHntity_A Quantit}:J!\nTbe length of line s,egment CG Twice the length of line segment DF\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equat\nO The relationship cannot be detenni.ned from the infonnation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 4
+     },
+     "answer": "C",
+     "explanation": "Draw a perpendicular from F on CG to divide CG into two equal parts. Similar triangle so it's the same ratio. See what you already know and find"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 31,
+     "type": "multiple_select",
+     "stem": "I whol.e and produce compl,eted sentences that are alike in meani·ng. The distance from the center of tree A to the center of tree B -is, 20 feet. The distance from the center of tree A to the center of tree C is 12 feet. The centers of the three trees are not, in a straight line. Which of the foil owing values could be the distance in feet, from the center of tree B to the center of tree C? Indicate all such values, l□1 s 1024 1□1 32 1D14o Sel 1ecl one ,or more answer choicesa",
+     "choices": [],
+     "raw_text": "I Compiled by Gremlin's GRE\nSelect one or more answer choices that., when used to, com1plete the s.entence, fit the meaning of the sentence as a\nwhol.e and produce compl,eted sentences that are alike in meani·ng.\nThe distance from the center of tree A to the center of tree B -is, 20 feet. The distance from the center of tree A to the center of tree C is\n12 feet. The centers of the three trees are not, in a straight line. Which of the foil owing values could be the distance in feet, from the\ncenter of tree B to the center of tree C?\nIndicate all such values,\nl□1 s\n1024\n1□1 32\n1D14o\nSel 1ecl one ,or more answer choicesa",
+     "ocr_header": {
+      "group": "11",
+      "number": 10
+     },
+     "answer": "B, C",
+     "explanation": "Range is between 8 and 32. 8=20-12, 32=20+12."
+    }
+   ]
+  },
+  {
+   "group": "68",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 17,
+     "type": "multiple_choice",
+     "stem": "The figure above represents a pond and the nearby land that surro1u1ds it. Lucia plans to measure the distance across. the pond from point A to point B. First~ she ,vill ineasure the distance from a rock on land at point R to point Don line AR. Next, she \\\\r:iU rneasure the distance., along a line parallel to line AB, fro.1tn point D to point C~ ,vhid1 lies on line BR. Of the following, ,vhicb additional 1neasure1nen ,viU be sufficient to determine the distance from A to B?",
+     "choices": [
+      "The distance from A to R",
+      "The distance from B to R",
+      "The distance from C to R •O The measure nf angle ARB",
+      "The measure of angle DAB •"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe figure above represents a pond and the nearby land that surro1u1ds it. Lucia plans to measure the distance across. the pond from\npoint A to point B. First~ she ,vill ineasure the distance from a rock on land at point R to point Don line AR. Next, she \\\\r:iU rneasure\nthe distance., along a line parallel to line AB, fro.1tn point D to point C~ ,vhid1 lies on line BR. Of the following, ,vhicb additional\n1neasure1nen ,viU be sufficient to determine the distance from A to B?\nO The distance from A to R\nO The distance from B to R\nO The distance from C to R\n•O The measure nf angle ARB\no The measure of angle DAB\n•\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "68",
+      "number": 11
+     },
+     "answer": "A the additional info needed."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 25,
+     "type": "numeric_entry",
+     "stem": "AH angles in the figure above are right angles. What is the straight-line distance from point P to point Q? I I Enrer your answer as an integer or a decimaf ·n the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nAH angles in the figure above are right angles. What is the straight-line distance from point P to point Q?\nI I\nEnrer your answer as an integer or a decimaf ·n the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "68",
+      "number": 7
+     },
+     "answer": "5",
+     "explanation": "Find the base and height first."
+    }
+   ]
+  },
+  {
+   "group": "48",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 19,
+     "type": "multiple_choice",
+     "stem": "The interior of the figure shown is divided into two squares and tltree triangles .. Quantity_A Quantity__H The 1neasure of angle x 56 Quantity A is ,greater. 1 Quantity B is greater. Tl1e tw\"o quantiti,es are e,qual. The relationship, cannot be detertnine,d from the .infonnation given~",
+     "choices": [],
+     "raw_text": "The interior of the figure shown is divided into two squares and tltree triangles ..\nQuantity_A Quantity__H\nThe 1neasure of angle x 56\nQuantity A is ,greater.\n1\nQuantity B is greater.\nTl1e tw\"o quantiti,es are e,qual.\nThe relationship, cannot be detertnine,d from the .infonnation given~\nSelect one answer choice",
+     "ocr_header": {
+      "group": "48",
+      "number": 5
+     },
+     "answer": "A",
+     "explanation": "180–56–56=62"
+    }
+   ]
+  },
+  {
+   "group": "49",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 20,
+     "type": "multiple_choice",
+     "stem": "R 0 T In quadrilateral ·QRST, the lengtb of RS is less than the length of QT~ and RS is parallel to QT. .Quanti!Y..A ;Quantity_]! The length of QR The length of ST",
+     "choices": [
+      "Qllantity A ig, greater.",
+      "Quantity Bis greater.",
+      "The two quantities are equal",
+      "The relationship cannot be de ennined from the infornriation given. Se(,ect one answer choi:ce."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nR\n0\nT\nIn quadrilateral ·QRST, the lengtb of RS is less than the length of QT~ and RS is parallel to QT.\n.Quanti!Y..A ;Quantity_]!\nThe length of QR The length of ST\nO Qllantity A ig, greater.\nO Quantity Bis greater.\nO The two quantities are equal\nO The relationship cannot be de ennined from the infornriation given.\nSe(,ect one answer choi:ce.",
+     "ocr_header": {
+      "group": "49",
+      "number": 2
+     },
+     "answer": "B",
+     "explanation": "QR is a perpendicular but ST is not. Pythagorean pattern: 1: 1: root 2 = 45, 45, 90."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 29,
+     "type": "multiple_choice",
+     "stem": "In tl1e figure above what is the lengtl1 of AB? 15 16 17",
+     "choices": [
+      "18 19"
+     ],
+     "raw_text": "In tl1e figure above what is the lengtl1 of AB?\n15\n16\n17\n· 18\n19\nSelect one answer chorce.",
+     "ocr_header": {
+      "group": "49",
+      "number": 11
+     },
+     "answer": "B",
+     "explanation": "Use Pythagorean triplets: 5:4:1, 1:√3:2, 5:12:13. (Important)"
+    }
+   ]
+  },
+  {
+   "group": "59",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 21,
+     "type": "quantitative_comparison",
+     "stem": "AB= 12 AC=30 andAD=2/5(AC .",
+     "quantity_a": "The measure of angle BDC",
+     "quantity_b": "120",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be detennined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nAB= 12 AC=30 andAD=2/5(AC .\nQuanti!y-A .Quantity B\nThe measure of angle BDC 120\n,Q Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be detennined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "59",
+      "number": 4
+     },
+     "answer": "A ADB=45*, BDC=180-45=135*"
+    }
+   ]
+  },
+  {
+   "group": "27",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 22,
+     "type": "quantitative_comparison",
+     "stem": "Qnanti!Y~ Quantity.J! y z",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The two quantities are equat",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Qnanti!Y~ Quantity.J!\ny z\nO Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equat\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 4
+     },
+     "answer": "A",
+     "explanation": "t increased to t+1 so opposite angle of y decreased for z. So z is smaller."
+    }
+   ]
+  },
+  {
+   "group": "66",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 24,
+     "type": "multiple_choice",
+     "stem": "The legs of aright triangle a.re in the ratio of 3 to 1. If the length of the hypotenuse of he triangle is \\!'40, then the perimeter of the triangle is between.",
+     "choices": [
+      "14 and 15",
+      "13 and 14",
+      "12 and 13",
+      "11 and 12 ·O 10 and 11 Sel,ect one aTiswer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe legs of aright triangle a.re in the ratio of 3 to 1. If the length of the hypotenuse of he triangle is \\!'40, then the perimeter of the\ntriangle is between.\nO 14 and 15\no 13 and 14\nO 12 and 13\nO 11 and 12\n·O 10 and 11\nSel,ect one aTiswer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 8
+     },
+     "answer": "A",
+     "explanation": "40=36+4. Perimeter=8+ 6 to 7."
+    }
+   ]
+  },
+  {
+   "group": "28",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 15,
+     "page": 26,
+     "type": "numeric_entry",
+     "stem": "The figure above represents six straight city streets that \\\\1ill be repaved. The figure sho,vs only the centerlines of the streets, and all the streets have the same width. Four of the streets are parallel, with centerlines that are 200 m~ters apart from each other. If the cost to repair each street is estirnated as $72,000 per kilometer of the length of its ,centerline, ,vhat is the total es.tunated cost to repave the six streets? $ I I Enter your answer as an inte.9,er or a decimal in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nThe figure above represents six straight city streets that \\\\1ill be repaved. The figure sho,vs only the centerlines of the streets, and\nall the streets have the same width. Four of the streets are parallel, with centerlines that are 200 m~ters apart from each other. If\nthe cost to repair each street is estirnated as $72,000 per kilometer of the length of its ,centerline, ,vhat is the total es.tunated cost to\nrepave the six streets?\n$\nI I\nEnter your answer as an inte.9,er or a decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "28",
+      "number": 15
+     },
+     "answer": "237600",
+     "explanation": "Total length of all streets=1000+800+150+300+450+600=3300. 33*72=2376."
+    }
+   ]
+  },
+  {
+   "group": "60",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 27,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "X",
+     "quantity_b": "y+z",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The h-vo quantities are equal.",
+      "The relationship cannot be dete1mined from the information given. Sel,ect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nQuanti!Y.A Quantity. B\nX y+z\no Quantity A is greater.\nO Quantity B is greater.\nO The h-vo quantities are equal.\nO The relationship cannot be dete1mined from the information given.\nSel,ect one answer choice.",
+     "ocr_header": {
+      "group": "60",
+      "number": 2
+     },
+     "answer": "A",
+     "explanation": "Pythagorean pattern: 3,4,5. Hypotenuse > 10 so angle > 90."
+    }
+   ]
+  },
+  {
+   "group": "73",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 28,
+     "type": "multiple_choice",
+     "stem": "The lengths of the sides of triangle RST are 3.,4., and y.. Which of the following inequalities. specifies those values of y for \\-:vhich ea,ch angle 1neasure of triangle RSI is less than 90°?",
+     "choices": [
+      "1 < y < 5",
+      "l < y < 6",
+      "2 < y < 5 Se[ ect one answer cho[ce .."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe lengths of the sides of triangle RST are 3.,4., and y.. Which of the following inequalities. specifies those values of y for \\-:vhich ea,ch\nangle 1neasure of triangle RSI is less than 90°?\n0 1 < y < 5\nO l < y < 6\nQ 2 < y < 5\nSe[ ect one answer cho[ce ..",
+     "ocr_header": {
+      "group": "73",
+      "number": 5
+     },
+     "answer": "C",
+     "explanation": "Assume the hypotenuse is y at first then 4"
+    }
+   ]
+  },
+  {
+   "group": "58",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 30,
+     "type": "quantitative_comparison",
+     "stem": "A20-foot ladder leaning against a vertical wall with the base of the ladder 10 feet from the ,vall is pulled 2 feet fai1her out from the wall, causing the top of he ladder to drop x feet. Quantity.A Quanti!:y_l! X 2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater..",
+      "The two quantities are equal.",
+      "The relationship cannot be detennined from the inf onnation given."
+     ],
+     "raw_text": "A20-foot ladder leaning against a vertical wall with the base of the ladder 10 feet from the ,vall is pulled 2 feet fai1her out from the\nwall, causing the top of he ladder to drop x feet.\nQuantity.A Quanti!:y_l!\nX 2\nO Quantity A is greater.\nO Quantity Bis greater..\nO The two quantities are equal.\nO The relationship cannot be detennined from the inf onnation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "58",
+      "number": 5
+     },
+     "answer": "B",
+     "explanation": "Pythagorean ratios. 3:4:5 and 1:√3:2. Additional concepts."
+    }
+   ]
+  },
+  {
+   "group": "62",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 32,
+     "type": "multiple_choice",
+     "stem": "PQ=QR The area of the shaded triangular region is¾ the area of triangular region PQR. Quanti!:y \"'i\\ Quanti!y B ½(PR) PS",
+     "choices": [
+      "Quantity A is grea.te1· ..",
+      ",Quantity B is greater ..",
+      "The two quantities are equal.",
+      "The relationsbip cam1ot be detennined fron1 the i.nfonnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nPQ=QR\nThe area of the shaded triangular region is¾ the area of triangular region PQR.\nQuanti!:y \"'i\\ Quanti!y B\n½(PR) PS\nO Quantity A is grea.te1· ..\nO ,Quantity B is greater ..\nO The two quantities are equal.\nO The relationsbip cam1ot be detennined fron1 the i.nfonnation given.\nSelect one answer chofce.",
+     "ocr_header": {
+      "group": "62",
+      "number": 1
+     },
+     "answer": "B",
+     "explanation": "Area ratio=base*height ratio. If the base increases height has to decrease. They have the same height but different bases. Base bigger means area"
+    }
+   ]
+  },
+  {
+   "group": "64",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 33,
+     "type": "quantitative_comparison",
+     "stem": "r D ~ ,£ ,X' == y B,DIIAE Quantify it\\ !Ju.anti!): B The area of .6ACE The area of LiBDF",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be deten11ined from the information given. Select one a swer choice."
+     ],
+     "raw_text": "r\nD\n~ ,£\n,X' == y\nB,DIIAE\nQuantify it\\ !Ju.anti!): B\nThe area of .6ACE The area of LiBDF\nO Quantity A is greater.\nO Quantity B is greater.\n,Q The two quantities are equal.\nO The relationship cannot be deten11ined from the information given.\nSelect one a swer choice.\n[page 34]\nCompiled by Gremlin's GRE\n•\nABCD is a square. AEFG is a rectangle, and BE- DG.\nQuantity A Quantity B\nThe area of square ABCD The area of rectangle AEFG\n0 Quantity A is greater.\n0 Quantity Bis greater.\nO The n.vo quantities are equal.\nO The relationship cannot be determ·ned from the information given.\n•\nSelect one answer e:hoice:.\n[page 35]\n1: Compiled by Gremlin's GRE\nSquare ABCD and parallelogram AEFD lie in the sarne plane, and AB= AE.\nQuanti!Y...A Quanti!):J!\nThe area of region ABCD The area of region AEFD\n,Q Quantity A is greater.\nO Quantity B .is greater.\nO The nvo quantities are equal.\nO The relationship cannot be detennined fro1n the information. given.\nSe[ect one answer choice.\n[page 36]\nCompiled by Gremlin's GRE\nSUVR is a rectangle.\nQuantitY-A ~uanti:ty B,\nThelenglwfST Theare.an J 6.RSI'\nThelengho fI'l.J Theareaof 6.TUV\nO Quantity A is greater.\nO Quantity B is greater.\nO The t\\,10 quan6ties are equal.\nO The relationship cannot be. det.ennined frmn the information given.\nSelect one answer choke.\n[page 37]\nCompiled by Gremlin's GRE\nA thin metal plate in the shape of a parallelogram has an area of 80 square inches and is cut into t\\vo pieces using two cuts. Each\ncut is parallel to a side of the plate, as sl1own, and the ratio of the length of each cu to the length of the side of the plate to \\Vhich\nthe cut is paraHel is 3 to 4. What is the area, in square inches, of the piece of the plate represented by the sl aded region?\nEnter your answer as an integer or _a decimal in the answer box. Backspace to erase.\n[page 38]\nII\nThe figure above represents tl1e surface of a wall with an irregular shape, where all meast1rements are in meters and point P is 10\nmeters fro1n the botto1n edge a11d l 0 meters fro1n tl1e left edge. The surface is to be painted, and one bucket of p,aint will cover 170\nsquare 1neters of the surface. If tl1e bt1cket of paint will cover the part of the surface from the left edge to a vertical line that is x meters\nfro1n the left edge,, which of tl1.e following is true?\n9 < < 10\nX\n10 < < 11\n1 X\n11 < < 12\nX\n12 < < 13,\nX\nSelect one answ,er choice.\n[page 39]\nCompiled by Gremlin's GRE\nPolygon P has more than 5 sides. Polygon Q has t\\vice as many sides as polygon P.\n.Qnaoti:ty..A .Quantify.J!\n1\\vice the sU.111 of the interior angles of polygon P The sun1 of the interior angles of polygon Q\n0 Quantity A is greater.\nO ,Quantity Bis greater..\nO The tvvo quantities are equal.\nO The relationship cannot be determined from the infonnation given.\nSelect one answer choice.\n[page 40]\nCompiled by Gremlin's GRE\nP' and Q are regular polygons with sides and + 1 side , respectively.\nn n\nQuantity.A Quantity.Jl\n+ ( n - 1 )1800\nThe median of the 2n 1 measures of the interior\nn+l\nangles of P and Q\nO Quantity A is greater.\nO Quantity Bis greater.\nO The t\\vo quantities are equal.\nO The relationship cannot be detennined from the .information given.\nSelect one answer choice.\n[page 41]\nCompiled by Gremlin's GRE\nThe design sho,vn in the figure consists of squares and is created in several steps. In the first step, a square measuring 1 inch on\neach side is dra,vn. In the second step a 1-inch-,::vide border i.s drawn around the square creating a larger square. In each\nsubsequent step_, a I -inch-wide border is drawn around the largesi existing square. What is the number of steps tha will be needed\nin order to create a design in 1,,vhich the largest existing square measures 47 inches on each side?\n___ steps\nEnter your answer as an integer or decimal in the answ,er box. Backspace to erase.\n_a\n[page 42]\nCompiled by Gremlin's GRE\nThe figure shows a square in which each of four interior line segments connects the nridpoint of a .side to a vertex of the square. The\narea of the shaded regions what fraction of the area of the square?\no l\n6\n0 .!.\n5\n0~\n10\n0 ~\n6\nSel·ect one answer chofce.\n[page 43]\nCompiled by Gremlin's GRE\nA ce1tain rectangular painting is 1 . .5 feet hjgh and 3 tnnes as wide as. it is high. The paintmg is to be framed by a wood frmne that is 3\ninches wide as shown in the figtITe.\nh, •\nWhich of the fo!lowing fa closest to the m 'i □imum number of feet of 3-inch-wide wood framing that will be needed to frame the\n_painting? (I foot = 12 inches)\n0 9\n0 10\n0 12\n0 13\n0 16\nSelect one answ~r choice.\n[page 44]\nCompiled by Gremlin's GRE\nwhole and produce compl.eted sentences that are alike jn meaning.\nA rectangular garden has a diagonal that is 26 feet long. If one side of the garden is between 8 feet and 12 feet long which of the\nfollowing values could be the area in square feet, of the garden?\nIndicate ,il,ll such values.\n□ 195\n0 200\n□~40\n0 ..:65\n0 280\n0 300\n•\nSelect one or more a nsw·er choices.\n[page 45]\nCompiled by Gremlin's GRE\nWhat is the greatest possible area of a rectangular region whose perimeter is 60?\nEnter your a1nswer as.an intege.r or a decimal in the answ·er box. Backspace to erase.\n[page 46]\nMand N are two different points in the plane. Which of the foUowing is tn1e about the set of all points in he plane hat are the same\ndistance fro1n :rvr as they are from\n?\nO The set contains no points.\nO The set contains only one poir t.\nO The set contains exactly t\\vo points.\nO The set is a line.\nO The set is a circle.\nSelect one answer choice.\n[page 47]\nCompiled by Gremlin's GRE 1 1\n..\nIn plane P, point Q is on line l.\nQuanti!y_A Quanti!y...Jl\nThe number of points in plane P whose distance from 4\nline 1 is 2 and whos,e distance from po:int Q is 3\n,Q Quantity A is greater.\n10 Quantity B is greater.\nThe two quantities are equal.\nO The relationship cam1ot be dete1mined from the infon.nation giv,en.\nSelect one answer choice.\n[page 48]\nCompiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the meanjng of the sentence as a\nwhole and produce completed sentences that .are al1ike in meantng.\nThe distance from Karen's borne to an office is 98.4 miles along a certain route. Along the route a rest stop is located 83.8 miles from\nher home at d a police car is always within 0.5 mile of the rest stop. Along the route less than 0.5 mile before the office Karen• s car\nbroke down. \\Vlrich of the f ollovving values could be the distance .in miles along the route bet\\veen Karen• s car and the police car?\nIndicate all such values ..\n□ 13.0\n0 13.5\n□ 14.0\n0 14.5\n0 15.0\n0 15.5\n0 16.0\n□ 16.5\n[page 49]\nSel,ect one or more answer choices that, when used to complete the· sentence, fit the meaning of the sentence as a •\nwhole and produce completed sentences that are alike in m,eaning\nIn triangle ABC AB,=9 and BC=] 2. Which of the f ollo,ving values could be the perimeter of triangle ABC?\nIndicate all such values.\n0 21\n0 25\nD128\n0 36\n0 43\n0 47\nSelect one or more answer choices ..\n[page 50]\nCompiled by Gremlin's GRE\nThe sun1 of the lengths of two sides of isosceles triangle T is l O and T has a side of length 5.\nQuanti!y A QuantitY. B\nThe perimeter ofT 15\nO Quantity A is greater.\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be detennined fron1 the infonnation given.\nSelect one answer chofce.\n[page 51]\nCompiled by Gremlin's GRE\nFor the convex polygon above, ,vhich of the following intervals contains all possible value of x?\nO l < x < l7\no 3 < x < 21\n0 4 < x < 12\n0 4 < X < 21\n0 7 < x < 21\nSel,ect one answer choice.\n[page 52]\nSection 32 Hard 11\nThe parallel sides (bases) of trapezoid RSTU have lengtl1s 3 a11d 9, and the 11011parallel sides have lengths 4 and 6, as sl1own i11 tl1e\nfigure. Line seg1nentAB (not show11) is parallel to the two bases ofRSTU witl1 point A on side RS and point B on side 'TU. If AB\ndivides tl1e trapezoid into two trapezoids having equal p,erimeters, what is the sUin of tl1e lengths of the nonparallel sides of\ntrapezoid RABU?\n. 2.0\n- 3.0\n4.0\n· 5.0\nSeJect one answer chojce~",
+     "ocr_header": {
+      "group": "64",
+      "number": 4
+     },
+     "answer": "A bigger.",
+     "continuation_pages": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ],
+     "quantity_a": "The area of square ABCD",
+     "quantity_b": "The area of rectangle AEFG"
+    }
+   ]
+  },
+  {
+   "group": "1",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 57,
+     "type": "quantitative_comparison",
+     "stem": "ABDE is a rectangle . .Quantify...A .Quantity_]! The sum of the areas of triangular regions ABC and The area of triangular region ACE CDE",
+     "choices": [
+      "Quantity A is greater~",
+      "Quantity B is greater ..",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nABDE is a rectangle .\n.Quantify...A .Quantity_]!\nThe sum of the areas of triangular regions ABC and The area of triangular region ACE\nCDE\nO Quantity A is greater~\nO Quantity B is greater ..\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 2
+     },
+     "answer": "C",
+     "explanation": "Rectangle area=2*triangle area. The base and height are the same."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 58,
+     "type": "multiple_choice",
+     "stem": "The ratio of the lengths of the sides of a triangle is 3 to 4 to 5. If the area of the region enclosed by the triangle is 54 . what is the perimeter of the triangle?",
+     "choices": [
+      "12",
+      "18",
+      "36",
+      "48",
+      "96"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe ratio of the lengths of the sides of a triangle is 3 to 4 to 5. If the area of the region enclosed by the triangle is 54 . what is the\nperimeter of the triangle?\n0 12\n0 18\n0 36\n0 48\n0 96\nSelect one answer choj ce.",
+     "ocr_header": {
+      "group": null,
+      "number": 10
+     },
+     "answer": "C",
+     "explanation": "Right angle triangle and base, height are 3x and 4x."
+    }
+   ]
+  },
+  {
+   "group": "4",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 59,
+     "type": "multiple_choice",
+     "stem": "A wall in a museu1n is covered by 60 flat rectangular panels.. If the dimensions of each panel are 4 feet by 7 .5 feet, ,vha is the total area, in ~quare y:ards of the panels? (Note: 1 yard=3 feet.)",
+     "choices": [
+      "200",
+      "600",
+      "1,800",
+      "5,400",
+      "16, __ 00"
+     ],
+     "raw_text": "A wall in a museu1n is covered by 60 flat rectangular panels.. If the dimensions of each panel are 4 feet by 7 .5 feet, ,vha is the total\narea, in ~quare y:ards of the panels? (Note: 1 yard=3 feet.)\n0 200\n0 600\nO 1,800\nO 5,400\n0 16, __ 00\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 10
+     },
+     "answer": "A",
+     "explanation": "60*4*7.5*(1/3)^2"
+    }
+   ]
+  },
+  {
+   "group": "8",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 60,
+     "type": "multiple_select",
+     "stem": "whole ,and produce completed sentences that are ,alike in meaning. A certain triangle bas sides of lengths 5 12, and x. Which of the following could be the value of x? Indicate all such values. □s",
+     "choices": [
+      "10",
+      "12 Select one or mor.e answer choices."
+     ],
+     "raw_text": "Select one or more answer choices that, when used to complete the sentence, fit the meaning of the sentence as a\nwhole ,and produce completed sentences that are ,alike in meaning.\nA certain triangle bas sides of lengths 5 12, and x. Which of the following could be the value of x?\nIndicate all such values.\n□s\n0 10\n0 12\nSelect one or mor.e answer choices.",
+     "ocr_header": {
+      "group": "8",
+      "number": 13
+     },
+     "answer": "B, C, D",
+     "explanation": "The sum of any two sides of a triangle should be greater than the other side."
+    }
+   ]
+  },
+  {
+   "group": "10",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 62,
+     "type": "multiple_choice",
+     "stem": "What is the perimeter of the shaded region of the rectangle shown above if each of the unshaded. regions is a 90-degree sector of a circle with radius r?",
+     "choices": [
+      "(12+2n)r",
+      "(11+2n)r",
+      "(10+21t)r",
+      "(8+2n)r",
+      "(4+2n:)r Sel,ect ene a swer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhat is the perimeter of the shaded region of the rectangle shown above if each of the unshaded. regions is a 90-degree sector of a\ncircle with radius r?\n0 (12+2n)r\n0 (11+2n)r\n0 (10+21t)r\n0 (8+2n)r\n0 (4+2n:)r\nSel,ect ene a swer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 9
+     },
+     "answer": "C",
+     "explanation": "perimeter. 2πr+10r."
+    }
+   ]
+  },
+  {
+   "group": "15",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 1,
+     "page": 63,
+     "type": "quantitative_comparison",
+     "stem": "On a certain map , l centimeter represents 5 kilometers. On the map, region X has an area of 6.4 square centimeters. Quaoti:ty..A, :Quantity...!! The actual area of region X 15 0 square kilometers",
+     "choices": [
+      ",quantity A is greater.,",
+      "Quantity Bis greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be detennined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nOn a certain map , l centimeter represents 5 kilometers. On the map, region X has an area of 6.4 square centimeters.\nQuaoti:ty..A, :Quantity...!!\nThe actual area of region X 15 0 square kilometers\n0 ,quantity A is greater.,\nO Quantity Bis greater.\nO The two quantities are equal.\nO The relationship cannot be detennined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "151",
+      "number": 1
+     },
+     "answer": "A",
+     "explanation": "5*5 *6.4. 25*6.4 is greater than 150. 2 steps→ MPN (1 case) 3 steps→ MPQN MOPN (2 cases) 4 steps→ MOPQN MOLQN (2 cases)"
+    }
+   ]
+  },
+  {
+   "group": "17",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 64,
+     "type": "multiple_choice",
+     "stem": "The figure above represents a game board ,vith a chip at staring point M. On successive plays, the chip rnay be rnoved along the lines from one labled point to an adjacent tabled point, but may not be moved o the same point , wice. Along ho~' inany different paths can the chip be moved from M to in this gmne?",
+     "choices": [
+      "3 04 07",
+      "10",
+      "12 Se ect one answer choice .,"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe figure above represents a game board ,vith a chip at staring point M. On successive plays, the chip rnay be rnoved along the lines\nfrom one labled point to an adjacent tabled point, but may not be moved o the same point , wice. Along ho~' inany different paths can\nthe chip be moved from M to in this gmne?\n0 3\n04\n07\n0 10\n0 12\nSe ect one answer choice .,",
+     "ocr_header": {
+      "group": "17",
+      "number": 9
+     },
+     "answer": "C",
+     "explanation": "5 steps→ MPOLQN MOLQPN (2 cases) Depending on the given info, PS and QS can have different lengths"
+    }
+   ]
+  },
+  {
+   "group": "20",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 66,
+     "type": "multiple_choice",
+     "stem": "The thin rectangular sheet of metal shown in the· figure is 8 inches wide an:d x inches long. An open box is to be made b,y· cutting a 2-ii1ch square fronri each comer oftl1e sheet of metal and then folding up tl1e sides. If the volume oftl1e box is to be 48 cubic inches, what is the value ofx? 6 ' 8 10 12 14 ·Select one answer choice.",
+     "choices": [],
+     "raw_text": "The thin rectangular sheet of metal shown in the· figure is 8 inches wide an:d x inches long. An open box is to be made b,y· cutting a\n2-ii1ch square fronri each comer oftl1e sheet of metal and then folding up tl1e sides. If the volume oftl1e box is to be 48 cubic\ninches, what is the value ofx?\n6\n' 8\n10\n12\n14\n·Select one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 10
+     },
+     "answer": "C",
+     "explanation": "8x-4x-16=24. x=10."
+    }
+   ]
+  },
+  {
+   "group": "21",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 67,
+     "type": "multiple_choice",
+     "stem": "1 ½ In the figure shown,AB is parallel to EC and the length of ED is od the length of AD . .Quantity.A .Quanti!Y. B 1 ...... The ratio of the· area of triangle ECD to the area of 8 quadrilateral AB·CE . Quantity A is greater. Quantity B is greater. - ·. 1 . The two quantities are equal. .· The relationship cannot be determine,d from the mformation given. 1 Select or1:e an_sw.er cheice\"",
+     "choices": [],
+     "raw_text": "1\n½\nIn the figure shown,AB is parallel to EC and the length of ED is od the length of AD .\n.Quantity.A .Quanti!Y. B\n1\n......\nThe ratio of the· area of triangle ECD to the area of\n8\nquadrilateral AB·CE\n. Quantity A is greater.\nQuantity B is greater.\n- ·. 1\n. The two quantities are equal.\n.· The relationship cannot be determine,d from the mformation given.\n1\nSelect or1:e an_sw.er cheice\"",
+     "ocr_header": {
+      "group": "21",
+      "number": 2
+     },
+     "answer": "C",
+     "explanation": "Total area ratio=(⅓ * ⅓ )=1/9. Total=9, ABCE=8, CED=1."
+    }
+   ]
+  },
+  {
+   "group": "22",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 68,
+     "type": "multiple_choice",
+     "stem": "In the figur,e above, OP= OQ and QS = 4RS .. If ,6.0PQ and LcQRS have equal area, what ar,e tl1e coordinates of point R?",
+     "choices": [
+      "(36, 6) ·0 (24 6)",
+      "(16, 4)",
+      "(6, 36)",
+      "(6, 24)"
+     ],
+     "raw_text": "In the figur,e above, OP= OQ and QS = 4RS .. If ,6.0PQ and LcQRS have equal area, what ar,e tl1e coordinates of point R?\n0 (36, 6)\n·0 (24 6)\n,o (16, 4)\n,o (6, 36)\n,Q (6, 24)\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "22",
+      "number": 7
+     },
+     "answer": "A",
+     "explanation": "12^2=4*RS^2. RS=6. y=0+6=6. x=12+6*4=36."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 69,
+     "type": "multiple_choice",
+     "stem": "II The figure above represents the floor plru1 of a basement in wl1ich all tl1e walls m•eet at right angles. Tl1e 1neasurements shown in tl1e floor plan, inclt1ding the two sides of lengtl1 x, are in centin1eters .. Tl1e floor plan is drawn using a scale of 1 centi1neter to 1 .. 5 1neters. If tl1e perimeter of the floor is 39 .. 4 centim,eter:s, approximately what is the area, in square 1neters, ·of the basement floor? - 78 117 122 176 184",
+     "choices": [],
+     "raw_text": "II\nThe figure above represents the floor plru1 of a basement in wl1ich all tl1e walls m•eet at right angles. Tl1e 1neasurements shown in\ntl1e floor plan, inclt1ding the two sides of lengtl1 x, are in centin1eters .. Tl1e floor plan is drawn using a scale of 1 centi1neter to 1 .. 5\n1neters. If tl1e perimeter of the floor is 39 .. 4 centim,eter:s, approximately what is the area, in square 1neters, ·of the basement floor?\n- 78\n117\n122\n176\n184\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "22",
+      "number": 11
+     },
+     "answer": "D",
+     "explanation": "39.4=2x+24. x=7.7. Area=(7.7*10.6)-(2.5*1.4) → 78.12*2.25=175.77."
+    }
+   ]
+  },
+  {
+   "group": "23",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 70,
+     "type": "quantitative_comparison",
+     "stem": "The measure of each interior angle of a regular polygon wi h n sides is between 110° and 13 0°. Qnanti!Y~ Quantity.J! n 8",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The hvo quantities are equal 10 The relationship cannot be detennined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe measure of each interior angle of a regular polygon wi h n sides is between 110° and 13 0°.\nQnanti!Y~ Quantity.J!\nn 8\n0 Quantity A is greater.\nO Quantity B is greater.\nO The hvo quantities are equal\n10 The relationship cannot be detennined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "23",
+      "number": 2
+     },
+     "answer": "B",
+     "explanation": "110n<180*(n-2)<130n. 50n<360<70n. n is between 5 and 7. Draw a half-circle and half-hexagon connecting the center, Triangles are"
+    }
+   ]
+  },
+  {
+   "group": "24",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 71,
+     "type": "multiple_choice",
+     "stem": "A hexagon is inscribed in a circle with diameter d. Each of the six sides of the hexagon have the sa1ne length and each of the six angles of the hexagon have the same measure. What is the perimeter of the hexagon in t,e1n1s of d?",
+     "choices": [
+      "2y'2d 3d 3-;r 2"
+     ],
+     "raw_text": "A hexagon is inscribed in a circle with diameter d. Each of the six sides of the hexagon have the sa1ne length and each of the six angles\nof the hexagon have the same measure. What is the perimeter of the hexagon in t,e1n1s of d?\no 2y'2d\n3d\n3-;r\n2\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "24",
+      "number": 6
+     },
+     "answer": "B",
+     "explanation": "equilateral as all angles are 60 degrees. So each side is d/2. Total=d*6/2=3d."
+    }
+   ]
+  },
+  {
+   "group": "25",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 72,
+     "type": "quantitative_comparison",
+     "stem": "R r Line segment QT , not shown) bisects angle PQS and line segn1en QU (not shown bisects angle R.QS . I Quantify..A .Qua■ti!Y..J! The sum of the measures of angle PQT and angle 90 degrees RQU",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The h~to quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nR\nr\nLine segment QT , not shown) bisects angle PQS and line segn1en QU (not shown bisects angle R.QS .\nI\nQuantify..A .Qua■ti!Y..J!\nThe sum of the measures of angle PQT and angle 90 degrees\nRQU\nO Quantity A is greater.\nO Quantity B is greater.\nO The h~to quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "25",
+      "number": 2
+     },
+     "answer": "C",
+     "explanation": "½ * (PQS + RQS) = ½ * 180 = 90."
+    }
+   ]
+  },
+  {
+   "group": "35",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 73,
+     "type": "quantitative_comparison",
+     "stem": "QnantittA .Quanti!I B y 115",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot.be determined from the information given."
+     ],
+     "raw_text": "QnantittA .Quanti!I B\ny 115\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot.be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "35",
+      "number": 3
+     },
+     "answer": "A",
+     "explanation": "Polygon angle=>4*180/6=120. X is smaller than 120 so Y is bigger."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 74,
+     "type": "quantitative_comparison",
+     "stem": "In the xy-plane line segment RS is one of the sides of square RSTU (not sho¥ln). Qnaut.in,:A !JuanttfxB The area of square RSTU 13",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The t\\vo quantities are equal",
+      "The rela ion.ship cannot be determined from the inf onnation given. Select one· a nsw,er choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the xy-plane line segment RS is one of the sides of square RSTU (not sho¥ln).\nQnaut.in,:A !JuanttfxB\nThe area of square RSTU 13\nO Quantity A is greater.\nO Quantity B is greater.\nO The t\\vo quantities are equal\nO The rela ion.ship cannot be determined from the inf onnation given.\nSelect one· a nsw,er choice.",
+     "ocr_header": {
+      "group": "3.5",
+      "number": 4
+     },
+     "answer": "C",
+     "explanation": "The side length is root 13. So, Area=13. Notice how acre to yards is converted to sq units but not yards to feet."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 75,
+     "type": "numeric_entry",
+     "stem": "Evelyn owns two different prope11ies \\.Vith areas of 1.5 acres and 0.5 acre respectively. What is the total area, in square feet of the nvo properties combined? (1 acre= 4 840 square yards 1 yard = 3 feet) __ square feet I I Enter your answer as an integ.er or a deci ma 1 in the answer box. Backspa.ce to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nEvelyn owns two different prope11ies \\.Vith areas of 1.5 acres and 0.5 acre respectively. What is the total area, in square feet of\nthe nvo properties combined? (1 acre= 4 840 square yards 1 yard = 3 feet)\n__ square feet\nI I\nEnter your answer as an integ.er or a deci ma 1 in the answer box. Backspa.ce to erase.",
+     "ocr_header": {
+      "group": "35",
+      "number": 11
+     },
+     "answer": "87120",
+     "explanation": "2*4840*9 AB+BC>AC. AD+DC>AC. AB+AD>BD. CB+CD>BD."
+    }
+   ]
+  },
+  {
+   "group": "39",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 77,
+     "type": "quantitative_comparison",
+     "stem": "ABCD is a square.",
+     "quantity_a": "x+90",
+     "quantity_b": "u,-w",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two q·uantities are equal.",
+      "The relationship cannot be determined fron1 the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nABCD is a square.\nQuantity A .Quantity B\nx+90 u,-w\nO Quantity A is greater.\nO Quantity B is greater.\nO The two q·uantities are equal.\nO The relationship cannot be determined fron1 the information given.\nSelect one answer chai1ce.\n[page 78]\nSection 39 Medium I Question i...,; Of 12 © Shm;vTime\nCompiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the meaning oft 1e sentence as a\nwhole and produce completed sentences that are alike in meaning.\nPoints P, Q, R and Sare consecutive ve1tices of a s,quase in the· xy-plane,where the coordinates of P are(2 2).\nWhich of the foHowing statements indi idual.ly provide(s) sufficient additional info,rmation to determine the area of the :squarn?\nIndicate all such statements.\nD The coordinates of Qare (5, 6 .\nD The distance between P and R is 5/2.\nD The distance between Q and the origin is Jfil.\nSelect one or more answer ehoicas.\n[page 79]\nCompiled by Gremlin's GRE\nIf an equilateral triangle \\Vith sides of length 20 has an altitude of length 20x then x=?\nO l\nSer ect one a nsw,er choj ce.\n[page 80]\nCompiled by Gremlin's GRE\nQuantity A :Quantity B\nThe area of the region enclosed by the polygon 42x\nO Quantity A is greater.\nO QuantityB is greater.\nO The t\\Vo quantities are equal.\nO The relationship cannot be determined fro1n the infonnation given.\nSelect one answer ,choice.\n[page 81]\nCompiled by Gremlin's GRE\nSel,ect one or more answer choices that, when us,ed to comp~ete the sentence, fit the meaning of the sente:nce as a\nwhol,e )and produce completed sentences that ,are alike tn me,aning.\nMiguel drove a distance of 150 miles nonstop from his house to his brother1s house. Miguel drove the first half of the distance at an\naverage speed of 3 0 miles per hour and he drove the second half of the distance at an average spe,ed of 50 miles per hour. Which of the\nfollovving statements rnust be tn1e?\nIndicate aU such state1nents.\nD It took Miguel 1 hour less to drive the second half of the distance than the first half of the distance.\nD It took Miguel 3 .5 hot rs to drive the entire distance from his house to his brother1s house.\nD Miguel drove the en ire distance from his house to his brother1s house at an average speed of 40 tniles per hour.\nSelect ane or mof\",e answer cho]ces.\n[page 82]\nCompiled by Gremlin's GRE\nWhat is the ratio of the ar,ea of a square region with diagonal 10 to the area of a square region ¥writh diagonal 20?\nGive your answer as a fraction.\nI I\nI I\nEnter your answer as a fraction, with the numer,ator a11d denominator in their respective answer •boxes. Backspace to erase.\n[page 83]\nCompiled by Gremlin's GRE\nOn a scaled map, the point for the geographical center of City A is 4 inches from the point for the geographical center of City B, and\nthe point for the geographical center of City B is 2 inches from the point for the geographical center of City C. The actual distance\nfro1n the geographical center of City A to the geographical center of City B is 500 miles .. Which of the follo,ving vaJues could be the\nactual distance in miles from the geographical center of City A to the geographical center of City C?\nIndicate all such values.\nID 100\nID 200\nID 400\nID 500\nID\n100\nID soo\nSelect one or more answer choices.\n[page 84]\nCompiled by Gremlin's GRE\n'The area of square region ABIH equals th-e area of square region JDEF. 1Quadrilateral BJFI is a parallelogrru.n. The area of squared\nregion ACE,G js 9 times the area of square region ABIH.\nQuantifY- .A. Quanti:tY. B\nThe area of ABIH The area of BJFI\n· Quantity A is greater~\n,Q 'Quantity B js greater.\nO The two quantities are equal.\n,Q The relationship carmot be deten11.ined fron1 the information given.\nSelect one answer choice.\n[page 85]\nThe figure abov,e shows a ceramic tile in the shap,e of an ,equilateral triangle with sides of length 12 inches. P'arts of the tile are gray, as\nrepresented by the shaded regions, and the rest of the tile is white. The equilateral triangle in the middle of the tile has sides of length 9\ninches and consists of nine congruent equilateral triangles. What fraction of the area of the tile is gray?\n,o ~\n10\n0 3.·\n,_ B\n3\n0 -5\nSelect one a.nswer chojceL\n[page 86]\nCompiled by Gremlin's GRE\nThe figure consists of 14 identical equilateral triangular regions. If the area of the figure is 56../3 what is the perimeter of the\nfigure?\nEnter your answer as an integ,er or a decimal in the answer box. Backspace to erase.\n[page 87]\nSection 50 Hard II\nABCD is a square, as shown above.\nQ uantity_A .Quantity_B\n1\nBC+CD'\n2\nBD\nQuantity A is ,greater ..\n1\n. · Quantity B is greater .\n. · Tl1e tw-o qua11tities are equal.\nThe relationship cannot b,e d,etermined from the infonnation given.\nSelect one answer choice.\n[page 88]\nIf the sun1 of the degree 1neasures of the interior angles of regular polygon P is 360 degrees n1ore than that of regular polygon Q, then P\nhas how 1nany more sides than Q?\nO Two\nO Tbree\n,Q Four\nO Five\nSel,ect ene a swer choice.\n[page 89]\nCompiled by Gremlin's GRE\nIn the figure, the square ENFM is inscribed in the rectangle ABCD E and F are the ni-idpoints of side AB and DC. If the area ofENFM\nis 64 G and H are the midpoints of AD and BC, and GM NH=5 then what is the area of ABCD?\n0 128\n0 80 +64v'2\nO 4Q.y'2 + 128\no sov'2+12s\nSelect one answer choice ..\n[page 90]\nCompiled by Gremlin's GRE\nLine segment QT has length 28. Point Pis on QT. and line segment PT has length 15. Point Xis also on QT. and line segment XP has\nlength 3.\nQoantieyA Q,uantity:B\nThe length of line segment QX The length of line segment QP\nO Quantity A is greater.\nO Quantity B is greater.\n,Q The hvo quantities are equal\nO The .relationship cannot be determined frmn the infonnation given.\nSe:te t one answer 'Choice.\n[page 91]\nCompiled by Gremlin's GRE\nA simple sailboat often has two sails, the mainsail and the headsaH as shown in the figure above.A recreationa] sailor is building\na simp,le sailboat and is designing each sail to be in the shape of a right triangle. The mainsail \"ill have a height of 12 feet and a\nhypotenuse of length 15 feet.The heads.ail will have a height of 15 feet and a .hypotenuse of length 16.25 feet. Based on the\ndesign, the area of the mainsail will be ho1vv much greater than the ar,ea of the headsaH?\nGive your answer to the nearest sguare foot.\nEnter your answer as an i nteg,er or a deci ma I in the answer box. Backspace to ernse\n[page 92]\nCompiled by Gremlin's GRE\nThe perimeter of the rectangle in the figure above is 20 and its length and width are integers. Vlltich of the following could be the area\nof the shaded region?\n0 10\n0 12\n025\n0 _g\n0 50\nSelect one answer chotee~\n[page 93]\nJ:\nSquare GBDF is inscribed in the isosceles right triangle ACE.\n.Quauti!):.A, Quantin.J!\nThe area of triangular region ABG ¾ of the area_ of triangular region ACE\nO Quantity A is greater.\nO Quantity Bis greater.\nO The t\\vo quantities are equal.\nO The relaf onship cam1ot be detennined from the infonnation given.\nSelect one a inswer choice.\n[page 94]\nCompiled by Gremlin's GRE\nA rectangular floor will be completely covered with square tiles_. each ofwhicb has s,ides of length 6 i.ncbe.s. If tiles are ra·d side by side\nwith no space between them and no tiles are cut, then the number of tiles needed to cover the floor is 1,080. Which of the follov;; ing\ncould be the dimensions of the floor? ( ote12 inches=l foot. )\n·O 15 feet by 9 feet\nO 15 feet by 18 feet\nO 30 feet by 18 feet\nO 30 fee; by 36 feet\nO 45 fee;t by 36 feet\nSel,e·ct one answer choice.\n[page 95]\nII Compiled by Gremlin's GRE\nIn square 11NOP shown, the t\\vo shaded square regions have areas in the ratio 9 to 1. If square region NINOP has area 144, \\Vhat is the\narea of each of the two unshaded rectang 1lar regions?\n0 9\n01 6\n0 27\n0 36\n·048\nserect one answ,er choice,.\n[page 96]\nThe advertised size of a television is the le.ngtl1 of the diagonal of the rectangular viewing screen. For a tele ision advertised as 42-inc~\nif the ratio of the lengths of the sides of the viewing screen is 16 to 9. approximately what is the area in square inches . of the viewing\nscreen?\n0 144\n0 328\n,Q 406\n0 754\n0 933\nSelect one a swer choice.\n[page 97]\nCompiled by Gremlin's GRE\nConstruction workers measured the distance from t\\vo poles to a reference point A as 13 feet and 10 feet, as shown in the figure\nabove. Which of the follo,ving values could be the distance, in feet, between the two poles?\nIndicate all such values.\n0 13\n0 20\n0 24\nSelect ane or mof\",e answer cho]ces.\n[page 98]\nCompiled by Gremlin's GRE\nQuanti!,yA Quanti!y B\nThe length of the fourth side of a quadrilateral \"f the 3\nlength of each of the other three sides is 3\nO Quantity A is greater.\nO Quantity B is greater.\no , The nvo quantities are equal.\nO The relationship cannot be determined fron-1 the infonnation given.\nSel·ect one answer choice ..\n[page 99]\nCompiled by Gremlin's GRE\nThe law in a certain to,vnship specifies that a room for an indoor public event n11st have at least 40 square feet of floor space for each 5\npeople attending the event If a certain public event is to be held in a rectangular room whose iloor measures 40 feet by 50 feet _. then\naccording to to'wnship ]aw what is the 1naximum number of people pennitted to attend?\n·0 50\n0 160\n0 200\n0 250\n0 400\nSelect one answe.r cho·,ce.",
+     "ocr_header": {
+      "group": "39",
+      "number": 3
+     },
+     "answer": "C",
+     "explanation": "Form equations of w and y with x (find common angles) and solve.",
+     "continuation_pages": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+     ]
+    }
+   ]
+  }
+ ],
+ "formulas_and_techniques": "PLANE\nGEOMETRY\nBY GREMLIN’S GRE\n\nFORMULAS AND TECHNIQUES\n             🔺      triangles - key concepts\nSimilarity\nTwo triangles are similar when their corresponding angles are equal\nand the ratios of their sides match. One is just a bigger or smaller\ncopy of the other.\n                                          R n's\n                    Same shape, different size.\n                                  G l       i\n                                                   E\nSimilar Triangles                   m\n                           RE\nSimilar Triangles\n(Rotation doesn’t\nmatter)\nNot Similar Triangles\n(Angles are different)\n\nE\n                           B                         2\n                           2\n                                       D\n                                            1\n                    A 1        3\n                                   C\n                                                     3\n                                                         F\nRemember to select the sides opposite two equal corresponding\nangles in one fraction. For this figure:\n                                                    R n's\n                      BC               AC           AB\n                               =                =\n                      EF               DF           DE\n                                           G l        i\n                                                             E\n     Both are opposite to the angles ‘1’\n                                             m\n                               RE\nCongruency\nTwo triangles are congruent when their corresponding angles and\nsides are exactly equal. In congruent triangles, the corresponding\nsides are exactly equal — unlike similar triangles, where only the\nratios of the sides are equal.\nCongruent Triangles\nCongruent Triangles\n(Rotation doesn’t\nmatter)\n\nPower of the Isosceles\nWhenever you spot two equal sides in a triangle, immediately mark\nthe opposite angles as equal — and vice versa. This quick observation\nis the key to unlocking many triangle problems.\nExterior Angle Rule\nWhenever you spot two equal sides in a triangle, immediately mark\nthe opposite angles as equal—and vice versa. This quick observation\n                                            R n's\nis the key to unlocking many triangle problems.\n          2\n                                    G l       i\n                                                     E\n    1\n                  3\n                                      m\n                                 Here, exterior angle 3 = 1+ 2\n                            RE\nSide vs. Angle\nIn any triangle, the side opposite the larger angle is longer.\nPythagorean Triplets\nClassic right-triangle side lengths like (3,4,5), (5,12,13), and\n(8,15,17). If two sides fit one of these, the third is easy to guess.\nTry to spot these. When you are dealt with almost pythagorean\ntriplets like (6,8,11), assume it as a pythagorean triplet (6,8,10) and\nthen adjust later.\n\nangle types        📐\n                             G l     R n's\n                                       i\n                                              E\n                               m\n                      RE\nAlternate angles                    Corresponding Angles\nThe shortest distance between two parallel lines is always the\n            perpendicular drawn between them.\n\n▭ polygons\nSum of Interior Angles of any polygon: (n-2) x 180\n                                         (n-2) x 180\nAverage Interior Angle of any polygon:\n                                              n\nRegular Polygon      All sides and angles are equal.\n                                  R n's\nSum of Exterior Angles       Always 360°, no matter\n                             the number of sides.\n                          G l       i\n                                           E\n                            m\n                   RE\n          Only in square and rhombus do\n           diagonals intersect at right\n                      angles.\n\narea formulas\nRectangle                b x h\nParallelogram            b x h\n                                         1\nSquare                   l x l      OR       x d1 x d2\n                                         2\n                         1\nRhombus                      x d1 x d2\n                         2\n                                   R n's\nTriangle                 1\n                             x b   x h\n                         2\n                             G l     i\n                                         E\n                               m\n              For a fixed perimeter, the\n                    RE\n            rectangle with maximum area is\n                       a square.\n\nProblems",
+ "answer_key_entries_without_question_page": [
+  {
+   "group": "56",
+   "number": 2,
+   "answer": "A",
+   "explanation": "Exponential growth vs arithmetic growth"
+  }
+ ]
+}

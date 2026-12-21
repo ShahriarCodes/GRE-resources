@@ -1,0 +1,578 @@
+{
+ "title": "01 Number Properties",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+ "source_pdf_drive_id": "17v69vk4wtblZGiuucFQZzpokdqLoJTzW",
+ "source_pdf_url": "https://drive.google.com/file/d/17v69vk4wtblZGiuucFQZzpokdqLoJTzW/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "74",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 6,
+     "type": "multiple_choice",
+     "stem": "In the surn above, if X and Y each denote one of the digits from O to 9, inclusive, then X =?",
+     "choices": [
+      "9",
+      "6",
+      "3",
+      "1",
+      "o Select one answ,er choiice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn the surn above, if X and Y each denote one of the digits from O to 9, inclusive, then X =?\n0 9\n0 6\n0 3\n0 1\no o\nSelect one answ,er choiice.",
+     "ocr_header": {
+      "group": "74",
+      "number": 11
+     },
+     "answer": "E",
+     "explanation": "Carry 1"
+    }
+   ]
+  },
+  {
+   "group": "68",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 15,
+     "page": 7,
+     "type": "multiple_choice",
+     "stem": "(53)w + (52')x + 5y + z == 264 In the equation shown, w, x, Y' and z are integers that are non-negative integers and each is less than 5. What is the value of w+x+y+z?",
+     "choices": [
+      "5",
+      "6",
+      "10",
+      "12"
+     ],
+     "raw_text": "(53)w + (52')x + 5y + z == 264\nIn the equation shown, w, x, Y' and z are integers that are non-negative integers and each is less than 5. What is the value of\nw+x+y+z?\n0 5\n0 6\n0 10\n0 12\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "68",
+      "number": 15
+     },
+     "answer": "C",
+     "explanation": "Unit digit or z id definitely 4. Then consider cases. Non-negative can also mean 0. Small negative=bigger value. Avoid all values starting with K."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 8,
+     "type": "multiple_choice",
+     "stem": "If k and n are distinct digits and k > n, which of the following is the greatest?",
+     "choices": [
+      "1 - 0.kn",
+      "1 - O.nk",
+      "1 - O.kn.k",
+      "1 - 0.knn",
+      "1 - 0.nkn"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf k and n are distinct digits and k > n, which of the following is the greatest?\nO 1 - 0.kn\nO 1 - O.nk\nO 1 - O.kn.k\nO 1 - 0.knn\nO 1 - 0.nkn\nSelect ·one answer choi e.",
+     "ocr_header": {
+      "group": "68",
+      "number": 12
+     },
+     "answer": "E",
+     "explanation": "To compare easily, make sure the number of digits after decimal are same."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 27,
+     "type": "numeric_entry",
+     "stem": "What is the su1n of all the it tegers between 100 and 400 that have only three positive factors? I I Enter your answer as an integer or _a dedmal in the answer box. Bacl<space to erase.",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater",
+      "The two quantities are equal ·· The relationship cannot be determined frotn the infor111ation given"
+     ],
+     "raw_text": "What is the su1n of all the it tegers between 100 and 400 that have only three positive factors?\nI I\nEnter your answer as an integer or _a dedmal in the answer box. Bacl<space to erase.\n[page 28]\nSet T consists of the integers from 11 through 100, inclusive.\nQuantifY-A QuantitY-B\n4 ti1nes the number of integers in set T that are 5 times the number of integers in set T that are\n1nultiples of 4 multiples of 5\nO Quantity A is greater.\n,Q Quantity B is greater\n,o The two quantities are equal\n·· The relationship cannot be determined frotn the infor111ation given\nSelect one answer choice.\n[page 29]\nA certain list consists of 25 different positive integers ,vhere each of the integers 1s a multiple of the positive integer 111, The greatest\ninteger in the list is 250.\nQ oantity_A .Quantity~\nlll 5\n0 Quantity A is greater ..\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the infonnation given.\n[page 30]\nQuanti!Y_A Quaotityji\nThe sn1aHest integer n ,. n > 2, such that n - 2 is 362\ndivisible by 3 4, 5 and 6\nO Quantity A is greater.\nO Quantity Bis greater.\n,o The tvvo quantities are equal.\nO The relationship cannot be detennined fro1n the infonnation given.\nSelect one answer choice.\n[page 31]\ndis the gr,eatest con1111on divisor of 36 and 60 mis the least conm1011 multiple of36 and 60.\nQuanti!y_A Quantity__B\n36 TI'Z\n........ .........\nd 60\n,Q Quantity A is gi~,eater.\n,Q Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot b,e detemnned from the infom1ation given.\nSelect one a swer choice.\n[page 32]\nk and n are consecutive positive odd integers.\nQuantity..A Qnantity..J!\nThe least conunon multiple of k and n kn\nO Quantity A is greater.\nO Quantity Bis greater\nO The t\\vo quantities are equal.\nO The relafionship cannot be determined from the inf onnation given.\nSelect one a nsw,er choj ce.\n[page 33]\nWl . h 1 . . .· . fi . ·hi h n n n n n n d n . . 9\n1at 1st e east positive integer n or w c . 2 , 3, 4 , 5, 6 , 8 an 9 a1e integers.\nEnter your a1nswer as an integ,er or a decimal in the answ,er box. Backspace to erase.\n[page 34]\nwhole and produce completed senten,ces that ar-e alike, in roeanmg.\n1\nIfs and t are different positive integers, which of the following guarantees that is ai1 integer?\nIndicate all such state1nents.\ns < t\nO s==t2 +t\nD t (s + l)(s -1)\n==\nD s2 :is a factor of t2\nD (s+l)isafactorof(t+l)\nSelect one or more answer choices_\n[page 35]\nIn sequence S, a is an integer and u..n == 2an- l for aU integers n greater than 1. If llQ term of sequence S is a multiple of 100 ,vhich\n1\nof the following could be the value of a1?\nIndicate 5lll such values.\nD15\n0 10\n0 20\n0 30\n0 40\nSelect one or more answer choices.\n[page 36]\nk is randonlly selected from the se of integers from 1 to t 00 inclusive.\nQuanti!J:,A Quaotit):Jl\nThe probabihty that k)(k+l) k ' 2)(k+3) (k 4) is l\ndivisible by 20\nO ·Quantity A is greater .\nO ·Quantity B is greater.\nO The t\\vo quantities are equal.\nO The relationshi_p cannot be deternlined fron1 the information given.\nSel,ect one ..answer choice.\n[page 37]\nrn is positive integer that is divisible by 8. q is a positive integerthat is not divisible by 8 but is divisible by 4.\nQuanti!:yA Quanti!Y.B\nThe remainder when m+q is divided by 8 4\n,Q Quantity A is greater.\nO Quantity B is greater.\nO The t,vo quantities are equal.\n,Q The relationship cannot be detem1.ined fro1n the info1mation given.\nSelect one answer cho·ce.",
+     "ocr_header": {
+      "group": "68",
+      "number": 13
+     },
+     "answer": "940",
+     "explanation": "and 19.",
+     "continuation_pages": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ],
+     "quantity_a": "36 ........ d",
+     "quantity_b": "TI'Z ......... 60"
+    }
+   ]
+  },
+  {
+   "group": "72",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 11,
+     "page": 9,
+     "type": "numeric_entry",
+     "stem": "What is the sum of the repeating decunals of the fonn O.cd ·where c and d are digits such that c < d and c , d=5? Give your a11s,ver as a fraction. I I I I Enter your answer as a fracti:on, with the numerator and denomjnator ]n their respect[ve answer boxes. Backspace to erase.",
+     "choices": [],
+     "raw_text": "What is the sum of the repeating decunals of the fonn O.cd ·where c and d are digits such that c < d and c , d=5?\nGive your a11s,ver as a fraction.\nI I\nI I\nEnter your answer as a fracti:on, with the numerator and denomjnator ]n their respect[ve answer boxes. Backspace to erase.",
+     "ocr_header": {
+      "group": "72",
+      "number": 11
+     },
+     "answer": "14/33",
+     "explanation": "How to form fraction from recurring decimals."
+    }
+   ]
+  },
+  {
+   "group": "18",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 10,
+     "type": "numeric_entry",
+     "stem": "When an even integer k is rounded to the nearest 10:, the result is 530. What is the greatest possible value ofk? Ent-er your answ·er as an iriteger or a decimal in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "When an even integer k is rounded to the nearest 10:, the result is 530. What is the greatest possible value ofk?\nEnt-er your answ·er as an iriteger or a decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "18",
+      "number": 9
+     },
+     "answer": "534",
+     "explanation": "Greatest integer under 535."
+    }
+   ]
+  },
+  {
+   "group": "38",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 11,
+     "type": "quantitative_comparison",
+     "stem": "x and y are different positive integers. Quantity A .Qnanti!Y- B The greatest possible value of 5 5 r.r 'JI",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the :information given. Sele,ct one answer choice .."
+     ],
+     "raw_text": "x and y are different positive integers.\nQuantity A .Qnanti!Y- B\nThe greatest possible value of 5 5\nr.r 'JI\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the :information given.\nSele,ct one answer choice ..",
+     "ocr_header": {
+      "group": "38",
+      "number": 1
+     },
+     "answer": "C",
+     "explanation": "The denominator should be the smallest positive integer. 20 is multiplied by all the numbers except for the number it is added to. So, to maximize the product, it should"
+    }
+   ]
+  },
+  {
+   "group": "41",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 12,
+     "type": "multiple_choice",
+     "stem": "If 20 were to be added to only one of the five factors in the product (173 113) (131) (293) (239), to ,vhich factor must it to be added so that the resulting product is as great as possible?",
+     "choices": [
+      "113",
+      "123",
+      "135 0261 0293"
+     ],
+     "raw_text": "If 20 were to be added to only one of the five factors in the product (173 113) (131) (293) (239), to ,vhich factor must it to be added\nso that the resulting product is as great as possible?\nO 113\nO 123\nO 135\n0261\n0293\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "41",
+      "number": 5
+     },
+     "answer": "A",
+     "explanation": "be added to the lowest value."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 23,
+     "type": "quantitative_comparison",
+     "stem": "Quantity.A Quantify B The nu1nber of different prime factors of 500 The numnber of different prime factors of 3 60",
+     "choices": [
+      ",Quantity A is greater.",
+      "'Quantity B is greater.",
+      "The nvo quantities are equal.",
+      "The relationship cant1ot be detennined frotn the information given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nQuantity.A Quantify B\nThe nu1nber of different prime factors of 500 The numnber of different prime factors of 3 60\nO ,Quantity A is greater.\nO 'Quantity B is greater.\nO The nvo quantities are equal.\nO The relationship cant1ot be detennined frotn the information given.\nSelect one answer chofce.",
+     "ocr_header": {
+      "group": "41",
+      "number": 3
+     },
+     "answer": "B",
+     "explanation": "Remove similar values for easier calculation. 25 vs 18. 2 vs 1."
+    }
+   ]
+  },
+  {
+   "group": "61",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 13,
+     "type": "multiple_select",
+     "stem": "Section 61 Medium I Que-stion 12 Of 12 © Sho rv- Tirne Select one or more a1nswer choices that, when used to complete the s,entence, fit the meaning of the sentence as a whole ,and produce competed sentenoes that ,are aUke ]n meaning. O<a<b < c a. b~ and care positive integers and the average arithmetic tnean of a and c is 15. Which of the following could be the va]ue ofb? Indicate al] such valu.es.",
+     "choices": [
+      "2",
+      "15",
+      "28",
+      "29 Se]ect one or mor,e answer cho,ices."
+     ],
+     "raw_text": "Section 61 Medium I Que-stion 12 Of 12 © Sho rv- Tirne\nCompiled by Gremlin's GRE\nSelect one or more a1nswer choices that, when used to complete the s,entence, fit the meaning of the sentence as a\nwhole ,and produce competed sentenoes that ,are aUke ]n meaning.\nO<a<b < c\na. b~ and care positive integers and the average arithmetic tnean of a and c is 15. Which of the following could be the va]ue ofb?\nIndicate al] such valu.es.\n0 2\n0 15\n0 28\n0 29\nSe]ect one or mor,e answer cho,ices.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B, C, D",
+     "explanation": "More than 1 and less than 29. 3X + 5B =120. Consider values of x as multiples of 5 as 120 is divisible by 5."
+    }
+   ]
+  },
+  {
+   "group": "66",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 14,
+     "type": "multiple_select",
+     "stem": "Select one a,r more answer choices that, when us,e,d to complete the sentence, fit the meaning of the sentence as a whol,e and produce compl,eted sentenc,es that are aHke in meaning. Working continuously £or a total of 120 hours, a machine first assembled x units of product A and then asse1nbled y units of product B. where x and y are positive integers. It took the machine 3 hours to assemble each unit of product A and 5 hours to assetnble each unit of product B. Which of the following could be the total nurnber of units of product A and product B that the machine assen1bled in the 120 hours? Indicate all such numbers.",
+     "choices": [
+      "22",
+      "33",
+      "38 Select one or mor,e answer cho,ices."
+     ],
+     "raw_text": "Select one a,r more answer choices that, when us,e,d to complete the sentence, fit the meaning of the sentence as a\nwhol,e and produce compl,eted sentenc,es that are aHke in meaning.\nWorking continuously £or a total of 120 hours, a machine first assembled x units of product A and then asse1nbled y units of product B.\nwhere x and y are positive integers. It took the machine 3 hours to assemble each unit of product A and 5 hours to assetnble each unit of\nproduct B. Which of the following could be the total nurnber of units of product A and product B that the machine assen1bled in the 120\nhours?\nIndicate all such numbers.\n0 22\n0 33\n0 38\nSelect one or mor,e answer cho,ices.",
+     "ocr_header": {
+      "group": "66",
+      "number": 13
+     },
+     "answer": "C",
+     "explanation": "Easy checking method; remainder 3 when divided by 5 and 5(2) when divided by 3."
+    }
+   ]
+  },
+  {
+   "group": "8",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 15,
+     "type": "quantitative_comparison",
+     "stem": "For each positive integer n the function f(n) is defined by the equation f(n) == 2n(- 1t. Q11antity...A Quantity..Jl f(n + 1) - f(n) 0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity Bis greater.",
+      "The twu quan ities are equal.",
+      "The relationship cannot be determined from the infonnation given. Sel,ect one ,answer ,choice,."
+     ],
+     "raw_text": "For each positive integer n the function f(n) is defined by the equation f(n) == 2n(- 1t.\nQ11antity...A Quantity..Jl\nf(n + 1) - f(n) 0\nO Quantity A is greater.\nO Quantity Bis greater.\nO The twu quan ities are equal.\nO The relationship cannot be determined from the infonnation given.\nSel,ect one ,answer ,choice,.",
+     "ocr_header": {
+      "group": "8",
+      "number": 2
+     },
+     "answer": "D",
+     "explanation": "If n is odd, 2^-n if even, 2^n. Depends on n so inconclusive."
+    }
+   ]
+  },
+  {
+   "group": "43",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 16,
+     "type": "quantitative_comparison",
+     "stem": "1 2 3, . ..... m 1 2,3 m ...... ,n The first sequence consists of m consecutive integers, and the second sequence consists of n consecutive integers, where m is even and n is odd. Qua11ti!YA Quanti!Y. B The percent of integers in the first sequence that are The percent of integers in the second sequence that odd are even",
+     "choices": [
+      "Quantity A is greater..",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "1 2 3, . ..... m\n1 2,3 m ...... ,n\nThe first sequence consists of m consecutive integers, and the second sequence consists of n consecutive integers, where m is even\nand n is odd.\nQua11ti!YA Quanti!Y. B\nThe percent of integers in the first sequence that are The percent of integers in the second sequence that\nodd are even\nO Quantity A is greater..\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "43",
+      "number": 1
+     },
+     "answer": "A",
+     "explanation": "50% vs less than 50%. Starts with odd and ends with even."
+    }
+   ]
+  },
+  {
+   "group": "2",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 17,
+     "type": "multiple_choice",
+     "stem": "How many integers ben.veen 3 7 and 621 are squares of even integers?",
+     "choices": [
+      "me",
+      "Ten",
+      "Fifteen",
+      "Seventeen",
+      "Eighteen Sel,ect one answer choice.,"
+     ],
+     "raw_text": "How many integers ben.veen 3 7 and 621 are squares of even integers?\nO me\nO Ten\n0 Fifteen\nO Seventeen\nO Eighteen\nSel,ect one answer choice.,",
+     "ocr_header": {
+      "group": "2",
+      "number": 7
+     },
+     "answer": "A",
+     "explanation": "Do not count the square numbers, count their roots."
+    },
+    {
+     "difficulty": "Hard",
+     "number": 14,
+     "page": 22,
+     "type": "multiple_choice",
+     "stem": "The integer k is the product of four different prime numbers. If the result when k is divided by 10 is a multiple of 11 which of the following could be the result when k divided by 5?",
+     "choices": [
+      "50",
+      "55",
+      "66",
+      "121",
+      "198"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe integer k is the product of four different prime numbers. If the result when k is divided by 10 is a multiple of 11 which of the\nfollowing could be the result when k divided by 5?\n0 50\n0 55\n0 66\no , 121\nO 198\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 14
+     },
+     "answer": "C",
+     "explanation": "10=2*5. 11*2*5*another prime."
+    }
+   ]
+  },
+  {
+   "group": "70",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 18,
+     "type": "multiple_select",
+     "stem": "Sel,ect one or more answer choices that, whe.n used to oompJete the s,entence, fit the meaning of the sentence as a whole and produce co,mpreted sentences that are alike in mean]ng. Which of the follo,ving statements are tn1e for all integers a and b? Indicate an such statements.",
+     "choices": [
+      "If a+b is an odd, then ab 1nust be an even.",
+      "If a+b is an even, then ab 1nust be an odd.",
+      "If ab is an even, then a b 1nust be an even."
+     ],
+     "raw_text": "Sel,ect one or more answer choices that, whe.n used to oompJete the s,entence, fit the meaning of the sentence as a\nwhole and produce co,mpreted sentences that are alike in mean]ng.\nWhich of the follo,ving statements are tn1e for all integers a and b?\nIndicate an such statements.\nD If a+b is an odd, then ab 1nust be an even.\nD If a+b is an even, then ab 1nust be an odd.\nD If ab is an even, then a b 1nust be an even.\nSelect one or more answer choices.",
+     "ocr_header": {
+      "group": "70",
+      "number": 8
+     },
+     "answer": "A",
+     "explanation": "Write down the addition and multiplication rule of odd-even and then compare cases."
+    }
+   ]
+  },
+  {
+   "group": "9",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 19,
+     "type": "multiple_choice",
+     "stem": "If x is an integer \\Vhich of he following must be divisible by 2?",
+     "choices": [
+      ",x2 +1",
+      "x2 +4x+4",
+      "x2 +3x+2",
+      "4x2 +4~+1",
+      "x3 +1"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIf x is an integer \\Vhich of he following must be divisible by 2?\no ,x2 +1\no x2 +4x+4\no x2 +3x+2\n0 4x2 +4~+1\no x3 +1\nSelect one answer 1choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 9
+     },
+     "answer": "C",
+     "explanation": "Factorize and look for values that must be even."
+    }
+   ]
+  },
+  {
+   "group": "39",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 20,
+     "type": "multiple_choice",
+     "stem": "A nurnber is to be randomly selected from the set of prime numbers that are less than 50. '\\Vhat is the probability that the number selected will be greater than 29? 0- ! 5",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nA nurnber is to be randomly selected from the set of prime numbers that are less than 50. '\\Vhat is the probability that the number\nselected will be greater than 29?\n0- !\n5\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "39",
+      "number": 10
+     },
+     "answer": "A",
+     "explanation": "There are 15 primes under 50. 5 of them are greater than 29. 5/15=1/3"
+    }
+   ]
+  },
+  {
+   "group": "40",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 21,
+     "type": "multiple_choice",
+     "stem": "",
+     "choices": [
+      "If p and n are prime nmnbers, p - n == 4 and 2 what is the value of p? I I Enter your answer as an integer ·or a decima1 in the ans·wer box .. Backspace to erase."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\n< !: <\nIf p and n are prime nmnbers, p - n == 4 and 2 what is the value of p?\nI I\nEnter your answer as an integer ·or a decima1 in the ans·wer box .. Backspace to erase.",
+     "ocr_header": {
+      "group": "40",
+      "number": 12
+     },
+     "answer": "11",
+     "explanation": "Form equations for P and N and solve."
+    }
+   ]
+  },
+  {
+   "group": "34",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 24,
+     "type": "quantitative_comparison",
+     "stem": "p is a positive prilne number and a divisor of 40.",
+     "quantity_a": "p",
+     "quantity_b": "4",
+     "choices": [
+      "·Quantity A is greater.",
+      "Quantity B is greater.",
+      "The n.vo quantities are equal.",
+      "The relationship cannot be determined from the .infonna · ion given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\np is a positive prilne number and a divisor of 40.\nQuantity...A QuantityB\np 4\n0 ·Quantity A is greater.\nO Quantity B is greater.\nO The n.vo quantities are equal.\nO The relationship cannot be determined from the .infonna · ion given.\nSelect one answer chofce.",
+     "ocr_header": {
+      "group": "34",
+      "number": 1
+     },
+     "answer": "D",
+     "explanation": "Prime factorize 40=2^3*5. P could be either 2 or 5. QA: (1+1)(2+1)=6. QB: Both even numbers. So, they can be written as the product of at least 2 prime numbers."
+    }
+   ]
+  },
+  {
+   "group": "30",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 25,
+     "type": "quantitative_comparison",
+     "stem": "p and r are different prin1,e nun1bers greater than 3 Quantity...A Quanti!y_B The number of positiv,e factors of pr2 The number of positive factors of (p + 3) (r + 3)",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be detemnned fron1 the .information given."
+     ],
+     "raw_text": "p and r are different prin1,e nun1bers greater than 3\nQuantity...A Quanti!y_B\nThe number of positiv,e factors of pr2 The number of positive factors of (p + 3) (r + 3)\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\no The relationship cannot be detemnned fron1 the .information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B",
+     "explanation": "QB: at least (1+1)*(1+1)*(2+1)=12."
+    }
+   ]
+  },
+  {
+   "group": "64",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 6,
+     "page": 26,
+     "type": "multiple_choice",
+     "stem": "Which of the foUo,ving number has more even divisors l1an odd divisors?",
+     "choices": [
+      "2",
+      "6",
+      "10",
+      "20",
+      "30"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nWhich of the foUo,ving number has more even divisors l1an odd divisors?\n0 2\n0 6\n0 10\n0 20\n0 30\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "64",
+      "number": 6
+     },
+     "answer": "D",
+     "explanation": "Easy to find all the divisors. Concept: All values have one 2, 20 has two 2s. Important concept. Square values have odd-numbered factors and prime squares have only three. 11, 13, 17"
+    }
+   ]
+  }
+ ],
+ "formulas_and_techniques": "REmlin's\nGRE\n\nNUMBER PROPERTIES\nFormulas and Techniques\n               abcd-ab\n 1. a.bcd =\n                 990 One Zero for b\n                                        R n's\n              Two 9s for cd\n Recuring\n           full number - non recurring part of full number\n Decimal =\n                                          i\n Number    9s(one for each digit in recurring part) and 0s(one\n                                G l\n                                                E\n           for each digit in non recurring part)\n                                  m\n 2. Range = Greatest Value - Least Value\n                              RE\n 3. Number of numbers in a series =\n                             Greatest Value - Least Value\n                                    Difference\n The greatest and least values are respectively the greatest\n and least values that satisfy the condition\n Q. How many numbers between 167 and 493 are divisible by\n 3?\n find the greatest and least values that satisfy the condition\n (divisible by 3)\n  Greatest number = 492\n  Least number = 168\n                            492-168\n  So, Number of numbers =            +1\n                                3\n                          = 109\n\n4. If If series (of consecutive integers):\n Starts with                  Ends with                 Starts\n                                          }\n      O                            E\n                                                       n(O)=n(E)\n      E                            O\n      O                           O                    n(O)>n(E)\n      E                            E                   n(E)>n(O)\n5. O + O = E             If the adder is O, it changes the parity of\n   O + E = O\n                                              R n's\n                         the initial number.\n   E + E = E             IIf the adder is E, it keeps the parity of\n         Adder           the initial number intact.\n    Initial Number\n                                   G l          i\n  O x O = O\n                                                   E\n  O x E = E\n  E x E = E\n OxOxOxO..............xOxOxOxE=E\n                                     m\n                           RE\n In multiplication, if there is at least one even number, then\n the product is even, otherwise, the product is odd.\n 6. All Prime Numbers between 1 and 100. There are 15 primes\n between 1 and 50, whereas there are 25 primes between 1\n and 100.\n 7. To check if a number n is a prime number check if n is\n divisible by 1,2,3...up to up to √n\n\nQ. Is 53 a prime number?\n√53 = 7. something [since root 49 = 7]\nSo, we checked from 1 to 7.53 is not divisible by any other.\nHence, it is prime\n8. Do this to find all factors of a number or to find how many\nfactors does a number have?\n                          144 = 1 x 144\n                                          R n's\n                               = 2 x 72\n                              = 3 x 48\n                              = 4 x 36\n                                              8×2=16−1=15 factors\n                                            i\n                              = 6 x 24\n                                 G l\n                                                  E\n                              = 8 x 18\n                                   m\n                              = 9 x 16\n                              = 12 x 12\n                         RE\n                 We stop if the left number becomes\n                equal or greater than the right number\n      Do this to find the number of factors [easier way]\n                           144 = 2 x 72\n                               = 2 x 2 x 36\n                               = 2 x 2 x 2 x 18\n                               =2x2x2x2x9\n                                                      4   2\n                             = 2 x 2 x 2 x 2 x 3 x3 = 2 x 3\nTotal number of factors = product of one more than each\nexponent of the prime factors of the number = (4+1) x (2+1)\n                                            = 5 x 3 = 15 factors\n9. Product of two numbers = L.C.M × H.C.F.\n\nProblems"
+}

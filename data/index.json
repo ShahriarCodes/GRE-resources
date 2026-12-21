@@ -1,0 +1,250 @@
+{
+ "title": "GRE Materials (Gremlin's GRE), digitized",
+ "source_folder": "https://drive.google.com/drive/folders/1axuUsCLEjRp_ywrmwrktFOUYj3VeGgBn",
+ "excluded": [
+  {
+   "folder": "01. 60 Questions (Very Familiar Pattern)",
+   "reason": "Labelled as screenshots of live GRE tests; using leaked live test content risks ETS score cancellation."
+  },
+  {
+   "folder": "PP1 and PP2",
+   "reason": "Empty folders."
+  }
+ ],
+ "folders": [
+  {
+   "folder": "03. ETS Official Guides",
+   "files": [
+    {
+     "title": "Official Guide 4th Edition",
+     "file": "03_ETS_Official_Guides/Official_Guide_4th_Edition.json",
+     "questions": 391,
+     "chapters": 16,
+     "source_pdf_url": "https://drive.google.com/file/d/1yoOdg3xBrBFetqlFOQ7vOWWGhrMk3Jhr/view"
+    },
+    {
+     "title": "Math Review",
+     "file": "03_ETS_Official_Guides/Math_Review.json",
+     "questions": 0,
+     "chapters": 1,
+     "source_pdf_url": "https://drive.google.com/file/d/1QMmAf-bLAxFzMcAaKaac1mkfNvOv2rPP/view"
+    },
+    {
+     "title": "Official Guide 3rd Edition",
+     "file": "03_ETS_Official_Guides/Official_Guide_3rd_Edition.json",
+     "questions": 301,
+     "chapters": 14,
+     "source_pdf_url": "https://drive.google.com/file/d/1zZc116RO21_mA-Q0b-Sfr-zyNL_m2cdT/view"
+    },
+    {
+     "title": "Quantitative Reasoning Practice Questions",
+     "file": "03_ETS_Official_Guides/Quantitative_Reasoning_Practice_Questions.json",
+     "questions": 147,
+     "chapters": 13,
+     "source_pdf_url": "https://drive.google.com/file/d/10YwF4IR2cyW3waMiOXMSDgELVMusYiKG/view"
+    },
+    {
+     "title": "Verbal Reasoning Practice Questions",
+     "file": "03_ETS_Official_Guides/Verbal_Reasoning_Practice_Questions.json",
+     "questions": 150,
+     "chapters": 11,
+     "source_pdf_url": "https://drive.google.com/file/d/1GVXhqBrrV6TQYllT9d4LsCll_HJiUWey/view"
+    }
+   ]
+  },
+  {
+   "folder": "02. KMF Exclusive Files by Gremlin's GRE",
+   "files": [
+    {
+     "title": "Quantitative Comparison",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/Quantitative_Comparison.json",
+     "questions": 200,
+     "with_answer": 200,
+     "with_explanation": 0,
+     "groups": 20,
+     "source_pdf_url": "https://drive.google.com/file/d/10mbvw_ahec5QMmM3ryWoPkYQ5HOS5Hfe/view"
+    },
+    {
+     "title": "Quant Chart Questions",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/Quant_Chart_Questions.json",
+     "questions": 109,
+     "with_answer": 109,
+     "with_explanation": 0,
+     "groups": 7,
+     "source_pdf_url": "https://drive.google.com/file/d/1ufpdtZbQVTZk03LKU2moPyBpZ_zS23ll/view"
+    },
+    {
+     "title": "TC and SE 840",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/TC_and_SE_840.json",
+     "questions": 840,
+     "with_answer": 839,
+     "with_explanation": 0,
+     "groups": 121,
+     "source_pdf_url": "https://drive.google.com/file/d/1PX7T7YrNz11IQ9U2ApJZMJojHnELjgFB/view"
+    },
+    {
+     "title": "RC Three Questions Long 62",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/RC_Three_Questions_Long_62.json",
+     "questions": 184,
+     "with_answer": 183,
+     "with_explanation": 0,
+     "groups": 62,
+     "source_pdf_url": "https://drive.google.com/file/d/1w68z3phrT9U1VlWlpWv-zqb2qG5gQTxs/view"
+    },
+    {
+     "title": "RC Two Questions Short 135",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/RC_Two_Questions_Short_135.json",
+     "questions": 270,
+     "with_answer": 270,
+     "with_explanation": 0,
+     "groups": 135,
+     "source_pdf_url": "https://drive.google.com/file/d/1mKNCWwD165KZqoo2proPYBueTHGAhcno/view"
+    },
+    {
+     "title": "TC Triple Blank 180",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/TC_Triple_Blank_180.json",
+     "questions": 180,
+     "with_answer": 180,
+     "with_explanation": 0,
+     "groups": 36,
+     "source_pdf_url": "https://drive.google.com/file/d/177iO0Eey7l_LOkjoQlE24mwaqfacQAxJ/view"
+    },
+    {
+     "title": "TC Double Blank 240",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/TC_Double_Blank_240.json",
+     "questions": 240,
+     "with_answer": 240,
+     "with_explanation": 0,
+     "groups": 48,
+     "source_pdf_url": "https://drive.google.com/file/d/13hHs3xT9MdgwtEG8V8JpfBtFZyf9IAyU/view"
+    },
+    {
+     "title": "TC Single Blank 240",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/TC_Single_Blank_240.json",
+     "questions": 240,
+     "with_answer": 240,
+     "with_explanation": 0,
+     "groups": 24,
+     "source_pdf_url": "https://drive.google.com/file/d/1Mi7kahcTM9PuHHwEfPPSIMZV_oOwq3Ub/view"
+    },
+    {
+     "title": "Quant Base and Hard 74 Sections",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/Quant_Base_and_Hard_74_Sections.json",
+     "questions": 983,
+     "with_answer": 983,
+     "with_explanation": 977,
+     "groups": 74,
+     "source_pdf_url": "https://drive.google.com/file/d/12_2J0HylCaFekXYiLByfUx_1bfPFZ9C-/view"
+    },
+    {
+     "title": "SE 480",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/SE_480.json",
+     "questions": 479,
+     "with_answer": 479,
+     "with_explanation": 0,
+     "groups": 48,
+     "source_pdf_url": "https://drive.google.com/file/d/1TVHhxMdeVGz9nDciVlGsppgU-1HOWLZh/view"
+    }
+   ]
+  },
+  {
+   "folder": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+   "files": [
+    {
+     "title": "01 Number Properties",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/01_Number_Properties.json",
+     "questions": 22,
+     "with_answer": 22,
+     "with_explanation": 22,
+     "groups": 18,
+     "source_pdf_url": "https://drive.google.com/file/d/17v69vk4wtblZGiuucFQZzpokdqLoJTzW/view"
+    },
+    {
+     "title": "02 Arithmetic Operations",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/02_Arithmetic_Operations.json",
+     "questions": 28,
+     "with_answer": 27,
+     "with_explanation": 27,
+     "groups": 23,
+     "source_pdf_url": "https://drive.google.com/file/d/1DjyAhCKZsXZyvq1ftTAgFqLeEbrvbXiF/view"
+    },
+    {
+     "title": "03 Percentage Rates Ratios",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/03_Percentage_Rates_Ratios.json",
+     "questions": 50,
+     "with_answer": 50,
+     "with_explanation": 50,
+     "groups": 36,
+     "source_pdf_url": "https://drive.google.com/file/d/16V6r8uZsFLq502jfuVky2WWUXdwSbwL6/view"
+    },
+    {
+     "title": "04 Plane Geometry",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/04_Plane_Geometry.json",
+     "questions": 45,
+     "with_answer": 45,
+     "with_explanation": 42,
+     "groups": 34,
+     "source_pdf_url": "https://drive.google.com/file/d/1G78XVOP3KCTTWRyUojcx26lmdDFqV3z_/view"
+    },
+    {
+     "title": "05 Circles and Solid Geometry",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/05_Circles_and_Solid_Geometry.json",
+     "questions": 48,
+     "with_answer": 48,
+     "with_explanation": 48,
+     "groups": 38,
+     "source_pdf_url": "https://drive.google.com/file/d/1aaniphlb3V_cpFpZxWA-IxHc311jV2Xv/view"
+    },
+    {
+     "title": "06 Statistics",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/06_Statistics.json",
+     "questions": 21,
+     "with_answer": 21,
+     "with_explanation": 21,
+     "groups": 21,
+     "source_pdf_url": "https://drive.google.com/file/d/1pMnM7e2YczqQDGRwFG2YCYKvMyfw6mpK/view"
+    },
+    {
+     "title": "07 Coordinate Geometry",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/07_Coordinate_Geometry.json",
+     "questions": 47,
+     "with_answer": 47,
+     "with_explanation": 47,
+     "groups": 34,
+     "source_pdf_url": "https://drive.google.com/file/d/1RVb95QExa17E_Lxou0_A7VeOHkC9-egE/view"
+    },
+    {
+     "title": "08 Counting and Probability",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/08_Counting_and_Probability.json",
+     "questions": 25,
+     "with_answer": 25,
+     "with_explanation": 21,
+     "groups": 24,
+     "source_pdf_url": "https://drive.google.com/file/d/1mrXtfmX9w5fS524NUEWF7yI0ZdU1ixq5/view"
+    },
+    {
+     "title": "09 Data Interpretation",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/09_Data_Interpretation.json",
+     "questions": 22,
+     "with_answer": 22,
+     "with_explanation": 17,
+     "groups": 16,
+     "source_pdf_url": "https://drive.google.com/file/d/1n-kN2ZKAJHm6RbwuqL9yNpwEif22UTN7/view"
+    },
+    {
+     "title": "10 Algebra Fundamentals",
+     "file": "02_KMF_Exclusive_Files_by_Gremlin_s_GRE/KMF_Quant_Category_PDFs_GREmlin_s_GRE/10_Algebra_Fundamentals.json",
+     "questions": 51,
+     "with_answer": 51,
+     "with_explanation": 25,
+     "groups": 29,
+     "source_pdf_url": "https://drive.google.com/file/d/1C7bykPk-0u8VKrlngnhMshyVd1ufnM3g/view"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "files": 25,
+  "questions": 5073
+ }
+}

@@ -1,0 +1,670 @@
+{
+ "title": "08 Counting and Probability",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE/KMF Quant Category PDFs (GREmlin's GRE)",
+ "source_pdf_drive_id": "1mrXtfmX9w5fS524NUEWF7yI0ZdU1ixq5",
+ "source_pdf_url": "https://drive.google.com/file/d/1mrXtfmX9w5fS524NUEWF7yI0ZdU1ixq5/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "1",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 3,
+     "type": "multiple_choice",
+     "stem": "In a herd of 90 cows some are brov.rn s01ne are white , and the rest are both brown and white. In the herd, 55 cows are entirely or partially white, and 7 5 cows are entirely or partially brown. If the co,vs are randomly selected for inoculation what is the probability that the first co,N selected will be entirely w·hite?",
+     "choices": [
+      "i 11 4l",
+      "-9 Sel,ect one answer choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn a herd of 90 cows some are brov.rn s01ne are white , and the rest are both brown and white. In the herd, 55 cows are entirely or\npartially white, and 7 5 cows are entirely or partially brown. If the co,vs are randomly selected for inoculation what is the probability\nthat the first co,N selected will be entirely w·hite?\no i\n11\n4l\no -9\nSel,ect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 11
+     },
+     "answer": "A",
+     "explanation": "Set Formula or Venn diagram. Find the “both” cases."
+    }
+   ]
+  },
+  {
+   "group": "7",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 4,
+     "type": "multiple_choice",
+     "stem": "Of the 66 guests at a certain hotel 40 guests enjoy dancing and 25 guests enjoy s,vimming . If all but 6 of the guests enjoy dancing or swi1111ning or both bow many guests enjoy dancing but not swimming?",
+     "choices": [
+      "5",
+      "29",
+      "34",
+      "35",
+      "40"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nOf the 66 guests at a certain hotel 40 guests enjoy dancing and 25 guests enjoy s,vimming . If all but 6 of the guests enjoy dancing or\nswi1111ning or both bow many guests enjoy dancing but not swimming?\n0 5\n0 29\n0 34\n0 35\n0 40\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 12
+     },
+     "answer": "D",
+     "explanation": "Find the both case."
+    }
+   ]
+  },
+  {
+   "group": "56",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 5,
+     "type": "quantitative_comparison",
+     "stem": "An applicant for a certain job will take a skills test. An applicant who scores 80 percent",
+     "quantity_a": "The probability that an applicant who scores less than 80 percent on the test will be hired",
+     "quantity_b": "0.35",
+     "choices": [
+      ",Quantity A is greater.",
+      ",Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the infom1ation given. Sel,ect one ans·wer choice~"
+     ],
+     "raw_text": "An applicant for a certain job will take a skills test. An applicant who scores 80 percent\nQuanti!y...A Quanti:ty....B\nThe probability that an applicant who scores less than 0.35\n80 percent on the test will be hired\n,Q ,Quantity A is greater.\nO ,Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the infom1ation given.\nSel,ect one ans·wer choice~",
+     "ocr_header": {
+      "group": "6",
+      "number": 4
+     },
+     "answer": "Incomplete Question"
+    }
+   ]
+  },
+  {
+   "group": "19",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 12,
+     "page": 6,
+     "type": "multiple_choice",
+     "stem": "Of the 1,.200 seniors at a certain college, one-quarter live on campus and the rest live off catnpus. Three-quarters of the seniors at the college own a car. Which of the following statements must be true?",
+     "choices": [
+      "No seniors live on cru11pus and own a car. At least 300 seniors live on can1pus and own a car.",
+      "At 1nost 600 seniors live off campus and own a car. At least 600 seniors live off campus and owi1 a car.",
+      "At least 300 seniors live off campus and do not own a car."
+     ],
+     "raw_text": "Of the 1,.200 seniors at a certain college, one-quarter live on campus and the rest live off catnpus. Three-quarters of the seniors at the\ncollege own a car. Which of the following statements must be true?\nO No seniors live on cru11pus and own a car.\nAt least 300 seniors live on can1pus and own a car.\nO At 1nost 600 seniors live off campus and own a car.\nAt least 600 seniors live off campus and owi1 a car.\nO At least 300 seniors live off campus and do not own a car.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 12
+     },
+     "answer": "D",
+     "explanation": "Pair with Q2 and Q11."
+    },
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 12,
+     "type": "multiple_select",
+     "stem": "Se,lect one or more answer choices that, when used to complete the sentence, fit the me2rn1ng of the sentence as a whole and produce completed sentences that are alike in m,eanin,g. In a group of 150 people. 40 percent are older than 60 years and 80 percent are employed.Which of the following could be the nun1ber of people who are both employed and older than 60 years? Indicate fill such numbers. 1□22",
+     "choices": [
+      "28",
+      "32",
+      "45",
+      "56",
+      "64 Select one or morre answer ehoices."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSe,lect one or more answer choices that, when used to complete the sentence, fit the me2rn1ng of the sentence as a\nwhole and produce completed sentences that are alike in m,eanin,g.\nIn a group of 150 people. 40 percent are older than 60 years and 80 percent are employed.Which of the following could be the\nnun1ber of people who are both employed and older than 60 years?\nIndicate fill such numbers.\n1□22\n0 28\n0 32\n0 45\n0 56\n0 64\nSelect one or morre answer ehoices.",
+     "ocr_header": {
+      "group": "19",
+      "number": 11
+     },
+     "answer": "C, D, E",
+     "explanation": "60, 120. 120+60-150=30. So, 30≤ both cases ≤60. Pair with Q2."
+    }
+   ]
+  },
+  {
+   "group": "36",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 13,
+     "page": 7,
+     "type": "numeric_entry",
+     "stem": "A certain candle store has 1,,000 unscented candles, l _ 000 blue candles and 2,000 ,vhite candles in stock. ,Qf the blue candles 7 5 percent are scented, and of the white candles 85 percent are scented. If a customer buys all the unscented blue candles and all the unscented white candles, how many unscented candles will re1nain in stock? I I Enter your answer as an. integer or a. decimal in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nA certain candle store has 1,,000 unscented candles, l _ 000 blue candles and 2,000 ,vhite candles in stock. ,Qf the blue candles 7 5\npercent are scented, and of the white candles 85 percent are scented. If a customer buys all the unscented blue candles and all the\nunscented white candles, how many unscented candles will re1nain in stock?\nI I\nEnter your answer as an. integer or a. decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "3",
+      "number": 13
+     },
+     "answer": "450",
+     "explanation": "Blue unscented=250. White unscented=300. Rest→1000–(250+300)=450."
+    }
+   ]
+  },
+  {
+   "group": "20",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 15,
+     "page": 8,
+     "type": "multiple_choice",
+     "stem": "Of all the children living in Country Min 1989, 24 percent had access to a computer at home and 18 percent used a computer at hon1e. ·what percent of children who had access to a con1puter at home did not use a computer at home?",
+     "choices": [
+      "6%",
+      "25% 33%",
+      "38%",
+      "82%"
+     ],
+     "raw_text": "Of all the children living in Country Min 1989, 24 percent had access to a computer at home and 18 percent used a computer at hon1e.\n·what percent of children who had access to a con1puter at home did not use a computer at home?\n0 6%\n,Q 25%\n33%\n· - 38%\n0 82%\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 15
+     },
+     "answer": "B",
+     "explanation": "6/24 = 25%"
+    }
+   ]
+  },
+  {
+   "group": "28",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 9,
+     "type": "quantitative_comparison",
+     "stem": "Yesterday, 40 percent of the employees who were at work at Co1npany X left for the day before 5 P .. M and 70 percent of the remaining e1nployees left for the day before 6 P~M. Quantity~ Quantity_B The percent of the en1ployees at Company X 20% yesterday who did not leave for the day before 6 P.M",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined froln the info1niation giv,en."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nYesterday, 40 percent of the employees who were at work at Co1npany X left for the day before 5 P .. M and 70 percent of the\nremaining e1nployees left for the day before 6 P~M.\nQuantity~ Quantity_B\nThe percent of the en1ployees at Company X 20%\nyesterday who did not leave for the day before 6 P.M\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined froln the info1niation giv,en.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "28",
+      "number": 2
+     },
+     "answer": "B",
+     "explanation": "Quantity A→ 100–40=60. 100–70=30. 60%*30%=18%"
+    }
+   ]
+  },
+  {
+   "group": "33",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 10,
+     "type": "multiple_choice",
+     "stem": "The recreation director at a local youth club survey,ed the 1nembers to deter1nine interest in two activities-a hiking trip and a softbaU ga1ne. Of the 1nen1bers surveyed, 60 peroent were :interested in the hiking trip and 75 percent wer,e interested in the softball gan1e. Of those who were i11terested in the softbaU gan1e ; w,ere also inter,ested in the hiking trip .. What p,ercent of the n1,e1nbers surv,eyed were not interested in either of the hvo activities?",
+     "choices": [
+      "10%",
+      "15%",
+      "25%",
+      "35%",
+      "40% Select one answe.r choice."
+     ],
+     "raw_text": "The recreation director at a local youth club survey,ed the 1nembers to deter1nine interest in two activities-a hiking trip and a softbaU\nga1ne. Of the 1nen1bers surveyed, 60 peroent were :interested in the hiking trip and 75 percent wer,e interested in the softball gan1e. Of\nthose who were i11terested in the softbaU gan1e ; w,ere also inter,ested in the hiking trip .. What p,ercent of the n1,e1nbers surv,eyed were\nnot interested in either of the hvo activities?\n0 10%\n0 15%\n0 25%\n0 35%\n0 40%\nSelect one answe.r choice.",
+     "ocr_header": {
+      "group": "33",
+      "number": 11
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "group": "11",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 11,
+     "type": "numeric_entry",
+     "stem": "From a class of 8 students of \\Vhich 5 students are female a president and a vice president are to be chosen at random. If a student cannot be both the president and the vice president, what is the probability that the president and the vice president wiH both be female? Give your answer as a fraction. Enter your answer as. a fraction, with the numerator and denominator in their respective answer boxes . Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nFrom a class of 8 students of \\Vhich 5 students are female a president and a vice president are to be chosen at random. If a\nstudent cannot be both the president and the vice president, what is the probability that the president and the vice president wiH\nboth be female?\nGive your answer as a fraction.\nEnter your answer as. a fraction, with the numerator and denominator in their respective answer boxes . Backspace to erase.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "5/14",
+     "explanation": "First choice = 5 out of 8, Second choice = 4 out of 7 . 5/ 8 * 4/ 7 = 5/ 14."
+    }
+   ]
+  },
+  {
+   "group": "23",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 13,
+     "type": "multiple_choice",
+     "stem": "Committee A is composed of 14 people and com1nittee Bis composed of 10 people. At feast 6 people are members of both comn1ittees. Quanti!Y..A Quan tity_B, The greatest possible number of members present if 18 the two committees meet in a joint session ·O Quantity A is greater.",
+     "choices": [
+      "Quantity B is greater.",
+      "The hvo quantities are equal.",
+      "The relationship cannot be determined from the inf onnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nCommittee A is composed of 14 people and com1nittee Bis composed of 10 people. At feast 6 people are members of both\ncomn1ittees.\nQuanti!Y..A Quan tity_B,\nThe greatest possible number of members present if 18\nthe two committees meet in a joint session\n·O Quantity A is greater.\nO Quantity B is greater.\nO The hvo quantities are equal.\nO The relationship cannot be determined from the inf onnation given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "23",
+      "number": 1
+     },
+     "answer": "C",
+     "explanation": "14+10-6=18. If “both cases” or 6 increases then 18 will decrease."
+    }
+   ]
+  },
+  {
+   "group": "67",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 14,
+     "type": "multiple_select",
+     "stem": "whole and produce completed sentences that are arke in m.eaning. A box contains small toys and each oy is worth either · 3 or $6. If a toy .is selected at rando1n from the box the probability that the selected toy will be worth $6 is 0.25. Which of the following could be the total value of all the toys in the box? Indicate all such values. 15",
+     "choices": [
+      "18",
+      "30",
+      "36 Select one or more, answer chojces."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nSelect one or more answer choices that, when used to complete the sentence, fit the meaning of ttie sentence as a\nwhole and produce completed sentences that are arke in m.eaning.\nA box contains small toys and each oy is worth either · 3 or $6. If a toy .is selected at rando1n from the box the probability that the\nselected toy will be worth $6 is 0.25. Which of the following could be the total value of all the toys in the box?\nIndicate all such values.\n15\n0 18\n0 30\n0 36\nSelect one or more, answer chojces.",
+     "ocr_header": {
+      "group": "67",
+      "number": 10
+     },
+     "answer": "A, C",
+     "explanation": "9x+6x=15x. So, all multiples of 15."
+    }
+   ]
+  },
+  {
+   "group": "45",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 15,
+     "type": "multiple_choice",
+     "stem": "Each 1norning Betty wa ks frotn intersection P to intersection R a ways v.ralking along streets shown in the figure above and always going east or north. If she varies her \"Walks as much as possible:, taking every different path in rum before repeating the sequence of paths, on how nrnny 1nornings in 48 consecutive mornings \\Vill Betty \" ralk. through intersection Q?",
+     "choices": [
+      "12",
+      "16",
+      "24",
+      "32",
+      "36 Sel,ect one answer choi,ce."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nEach 1norning Betty wa ks frotn intersection P to intersection R a ways v.ralking along streets shown in the figure above and always\ngoing east or north. If she varies her \"Walks as much as possible:, taking every different path in rum before repeating the sequence of\npaths, on how nrnny 1nornings in 48 consecutive mornings \\Vill Betty \" ralk. through intersection Q?\n0 12\nQ 16\n0 24\n0 32\n0 36\nSel,ect one answer choi,ce.",
+     "ocr_header": {
+      "group": "45",
+      "number": 9
+     },
+     "answer": "D",
+     "explanation": "Total routes=6. With Q, 4. So, 4/6 * 48 = 32."
+    }
+   ]
+  },
+  {
+   "group": "14",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 16,
+     "type": "quantitative_comparison",
+     "stem": "A certain experiment bas exactly two 1nutuaUy exclusive outcomes with probabilities p and 2p . Qnanti!Y..A QuanUty.J! p 1-p",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship ca1mot be detennined from the infonnation given. Select one answet choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nA certain experiment bas exactly two 1nutuaUy exclusive outcomes with probabilities p and 2p .\nQnanti!Y..A QuanUty.J!\np 1-p\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship ca1mot be detennined from the infonnation given.\nSelect one answet choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 4
+     },
+     "answer": "B",
+     "explanation": "Mutually exclusive for P = 1-P = 2P which is greater than P. Independent. So, the probability will stay the same."
+    }
+   ]
+  },
+  {
+   "group": "68",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 17,
+     "type": "quantitative_comparison",
+     "stem": "In a probability experhnent R and S are independent events such that O < P(R) < ~ and O < P(S- < l. Qnanti!Y.A QuantityB The probability that S ,vill occur given that R bas P(R) occurred",
+     "choices": [
+      "Quantity Ais greater.",
+      "Quantity B is greater.",
+      "The n.vo quantities are equal.",
+      "The relationship cannot be determined from the i.nforma ion given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn a probability experhnent R and S are independent events such that O < P(R) < ~ and O < P(S- < l.\nQnanti!Y.A QuantityB\nThe probability that S ,vill occur given that R bas P(R)\noccurred\nO Quantity Ais greater.\nO Quantity B is greater.\nO The n.vo quantities are equal.\nO The relationship cannot be determined from the i.nforma ion given.\nSelect one answer choice .",
+     "ocr_header": {
+      "group": "68",
+      "number": 4
+     },
+     "answer": "D Important concept: Between 0 and 1 is not necessarily bigger than 0 and 0.5"
+    }
+   ]
+  },
+  {
+   "group": "70",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 18,
+     "type": "quantitative_comparison",
+     "stem": "In a probability experi1nent R, S and Tare events such that P(S)=P(T)=x~ P(R) kx. and P(R or S), < P(S or TL \\.Vhere k and x are positive numbers . Events R and S are rnutually exclusive, and events S and T are independent. QuantiJy A QoaotityB k 1-x",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater. ,O The t,vo quantities are equal.",
+      "The relationship cam1ot be determined fron1 die inf:onnation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn a probability experi1nent R, S and Tare events such that P(S)=P(T)=x~ P(R) kx. and P(R or S), < P(S or TL \\.Vhere k and x are\npositive numbers . Events R and S are rnutually exclusive, and events S and T are independent.\nQuantiJy A QoaotityB\nk 1-x\n,o Quantity A is greater.\nO Quantity B is greater.\n,O The t,vo quantities are equal.\nO The relationship cam1ot be determined fron1 die inf:onnation given.\nSelect one answer cha· ce.",
+     "ocr_header": {
+      "group": "70",
+      "number": 4
+     },
+     "answer": "B",
+     "explanation": "Best problem for probability concept. Will discuss in details"
+    }
+   ]
+  },
+  {
+   "group": "40",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 19,
+     "type": "multiple_choice",
+     "stem": "The possibility of Event A occurs is 0.75 while the possibility of Event B occurs is 0.58. What .is the 1naximum possibility that both events wiU occur?",
+     "choices": [
+      "0.75",
+      "0.58",
+      "0.75 1 0.58 (U. 75-t-0.58)",
+      "2",
+      "0.75 0.58-0.75*0.58"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nThe possibility of Event A occurs is 0.75 while the possibility of Event B occurs is 0.58. What .is the 1naximum possibility that both\nevents wiU occur?\nQ 0.75\n0 0.58\n0 0.75 1 0.58\n(U. 75-t-0.58)\n0 2\nO 0.75 0.58-0.75*0.58\nSelect one answer choke,.",
+     "ocr_header": {
+      "group": "40",
+      "number": 10
+     },
+     "answer": "B",
+     "explanation": "Maximum range of “both” cases = Probability of the smaller event."
+    }
+   ]
+  },
+  {
+   "group": "18",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 15,
+     "page": 20,
+     "type": "numeric_entry",
+     "stem": "The probability that each toss of a certain coin \\ViU result in heads is 0.5 . If the probability that n tosses of the coin ,,rill each resul in heads is greater than 0.0002, ,vhat is the greatest possible alue of n? Enter your answer as an integer or a decimal' in the answ•er box .. Backspace to erase.",
+     "choices": [],
+     "raw_text": "Compiled by Gremlin's GRE\nThe probability that each toss of a certain coin \\ViU result in heads is 0.5 . If the probability that n tosses of the coin ,,rill each\nresul in heads is greater than 0.0002, ,vhat is the greatest possible alue of n?\nEnter your answer as an integer or a decimal' in the answ•er box .. Backspace to erase.",
+     "ocr_header": {
+      "group": "18",
+      "number": 15
+     },
+     "answer": "12",
+     "explanation": "To find the max value of n such that (½)^n > 2/10000."
+    }
+   ]
+  },
+  {
+   "group": "16",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 21,
+     "type": "multiple_choice",
+     "stem": "A telephone systen1 has n telephone lines. For each of then lines, the event that the line will fail during a certain reliability test has probability 0.3, and these n events are independent. If the probability that at least one of the n lines will not fail during the reliability test :is greater than 0. 99 what is the minimum value of n?",
+     "choices": [
+      "2 3",
+      "4",
+      "5",
+      "6"
+     ],
+     "raw_text": "A telephone systen1 has n telephone lines. For each of then lines, the event that the line will fail during a certain reliability test has\nprobability 0.3, and these n events are independent. If the probability that at least one of the n lines will not fail during the reliability\ntest :is greater than 0. 99 what is the minimum value of n?\n0 2\n3\n0 4\n0 5\n0 6\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 10
+     },
+     "answer": "C",
+     "explanation": "At least one= one + more= 1-none. All of them will fail=(0.3)^n<0.01"
+    }
+   ]
+  },
+  {
+   "group": "13",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 22,
+     "type": "multiple_choice",
+     "stem": "In a certain apartment complex.,the probability that a household selected at random \\Nill be one that subscribes to newspaper Tis 0.5 and the probability tl at a household selected at random wiU be one that subscribes to ne\\vspaper Wis 0.3. If the probability that the selected household win be one that subscribes to both newspaper T and newspaper Wis 0.1, what is the probability that the selected household wiU be one that subscribes to neither newspaper T nor newspaper W?",
+     "choices": [
+      "0.7",
+      "0.6",
+      "0.5",
+      "0.3"
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nIn a certain apartment complex.,the probability that a household selected at random \\Nill be one that subscribes to newspaper Tis 0.5\nand the probability tl at a household selected at random wiU be one that subscribes to ne\\vspaper Wis 0.3. If the probability that the\nselected household win be one that subscribes to both newspaper T and newspaper Wis 0.1, what is the probability that the selected\nhousehold wiU be one that subscribes to neither newspaper T nor newspaper W?\n0 0.7\n0 0.6\n0 0.5\n0 0.3\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 10
+     },
+     "answer": "E",
+     "explanation": "1-(0.5+0.3-0.1)=0.3"
+    }
+   ]
+  },
+  {
+   "group": "26",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 12,
+     "page": 23,
+     "type": "multiple_choice",
+     "stem": "A cube has its faces nwnbered fron1 1 to 6. The cube is weighted in such a way that when it is rolled the probability that X will appear i on the top face is equal to where k is a constant. What is the value of k? 20 49 I",
+     "choices": [],
+     "raw_text": "A cube has its faces nwnbered fron1 1 to 6. The cube is weighted in such a way that when it is rolled the probability that X will appear\ni\non the top face is equal to where k is a constant. What is the value of k?\n20\n49\nI\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "26",
+      "number": 12
+     },
+     "answer": "B",
+     "explanation": "k/1 + k/2 + ……k/6=1. K=49/20"
+    }
+   ]
+  },
+  {
+   "group": "29",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 11,
+     "page": 24,
+     "type": "multiple_choice",
+     "stem": "Each titne a certain coin is tossed, it lands either heads up or tails up. The coin has the property that the _probability that it ¥.7i.ll land heads up when tossed 1 time is 0.6. If the coin is t:o be toss,ed 3 times ,vhat is the probability that it will land heads up at least 2 tunes? 81",
+     "choices": [
+      "m Se[ect one answer cho[ce .."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nEach titne a certain coin is tossed, it lands either heads up or tails up. The coin has the property that the _probability that it ¥.7i.ll land\nheads up when tossed 1 time is 0.6. If the coin is t:o be toss,ed 3 times ,vhat is the probability that it will land heads up at least 2 tunes?\n81\nO m\nSe[ect one answer cho[ce ..",
+     "ocr_header": {
+      "group": "29",
+      "number": 11
+     },
+     "answer": "E",
+     "explanation": "Figure out all the cases first then multiply by probability. Cases: All heads(1) → 1*(½)^4 = 1/16."
+    }
+   ]
+  },
+  {
+   "group": "34",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 25,
+     "type": "multiple_choice",
+     "stem": "For one toss of a certain coin the probability that the outco1ne wiH be heads is ½ . If this coin is tossed 4 times what is the probability that the outcome will be heads at least 3 tin1es?",
+     "choices": [
+      "(5)( ½ )4",
+      "(6)(~)4 ! )4",
+      "(11)("
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nFor one toss of a certain coin the probability that the outco1ne wiH be heads is ½ . If this coin is tossed 4 times what is the probability\nthat the outcome will be heads at least 3 tin1es?\n0 (5)( ½ )4\n0 (6)(~)4\n! )4\n0 (11)(\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "34",
+      "number": 7
+     },
+     "answer": "C Three heads(4) → 4*(½)^4 = 4/16. Total=5/16."
+    }
+   ]
+  },
+  {
+   "group": "32",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 15,
+     "page": 26,
+     "type": "multiple_choice",
+     "stem": "Fro1n a group of 100 people including Alice and Bob, 40 people are to be randon1ly selected at the same ti1ne to win movie tickets. What is the probability that bothAhce and Bob will be selected to ,vin n1ovie tickets? 1,560",
+     "choices": [
+      "10 000 1,&60",
+      "9.900 ' 2,400 0 10 ,, 000",
+      "2,40~ 9;000",
+      "3,,5,40 9,9100 Select one answet choice."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE\nFro1n a group of 100 people including Alice and Bob, 40 people are to be randon1ly selected at the same ti1ne to win movie tickets.\nWhat is the probability that bothAhce and Bob will be selected to ,vin n1ovie tickets?\n1,560\n0 ,,\n10 000\n1,&60\n0 9.900\n'\n2,400\n0\n10 ,, 000\nO 2,40~\n9;000\n0 3,,5,40\n9,9100\nSelect one answet choice.",
+     "ocr_header": {
+      "group": "32",
+      "number": 15
+     },
+     "answer": "B",
+     "explanation": "40/100 * 39/99."
+    }
+   ]
+  },
+  {
+   "group": "48",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 27,
+     "type": "quantitative_comparison",
+     "stem": "I The probability that a component fails during first use is 0.1. If the con1ponent doesn ~t fail during first use, then the probability that the co1nponent won t fail in the following six 1nonths is O. 8 Quanti!Y. A. Quanti!yB The probability that the con1ponent won't fail within 0.75 six n1onths",
+     "choices": [
+      "Quantity A is greater. Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be detennined fro1n the info11.nation given."
+     ],
+     "raw_text": "Compiled by Gremlin's GRE I\nThe probability that a component fails during first use is 0.1. If the con1ponent doesn ~t fail during first use, then the probability that\nthe co1nponent won t fail in the following six 1nonths is O. 8\nQuanti!Y. A. Quanti!yB\nThe probability that the con1ponent won't fail within 0.75\nsix n1onths\nO Quantity A is greater.\nQuantity B is greater.\n,o The two quantities are equal.\nO The relationship cannot be detennined fro1n the info11.nation given.\nSelect one answer choice.\n[page 28]\nCompiled by Gremlin's GRE\nAt a local 1novie theater, a family consisting of.~ adults and 4 children are going to sit in a row of 6 seats such that one person ,vill si in\neach seat. One adult will sit at each end of the ro,v with each child in a seat benveen the adults. How many different seating\narrangements are possible for the family?\n0 6\n0 24\n0 48\n0 720\nSelect one a nswet choice.\n[page 29]\nCompiled by Gremlin's GRE\nIn a local election there are 2 candidates for 111ayor 4 candidates for sberitI and 5 candidates for dogcatcher on the ballot. In each of\nthe three categories a voter n1ay vote for exactly one candidate or none. Ho\"\\-'\\1 many different ways can a vote fiH out the baHot?\n0 11\n0 14\n0 40\n0 80\n0 90\nSelect one answ,er choice·.\n[page 30]\nCompiled by Gremlin's GRE\nIf one letter will be randomly selected from the word UT AH and one letter will be rando1nly selected from the word MAINE what\nis the probability that the two letters sel,ected will not be the same?\n3\no-4\n4\n0 -5\n'\nSelect one answer choice.\n[page 31]\nCompiled by Gremlin's GRE\nA co1nbination lock is se to open when the correct direction sequence is selected, either left-right-left or right-left-right and when the\ncorrect three nun1bers fro1n 1 to 60, inclusive, are selected in the correct order. If each number can be used 01 ly once which of the\nfoil owing gives the nu1nber of different combinations that can be set to open the ]ock?\nO (60) (59) (58)\n2\nO (60)(60)(60)\n0 (60)(59)(58)\nO 2(60)(60)(60)\nO 2(60)(59)(58)\nSelect one answer choice,.\n[page 32]\nA certain restaurant offers each customer a combination dinner consisting of a choice of any entree, a choice of any beverage, and a\nchoice of any dessert The nw1.1ber of different combination dinners that are, possible is 90. Which of the following C O T be the\n1\nnumber of desserts available to be chosen for a combination dinner?\n0 2\n0 3\n0 4\n0 6\nSelect one answer choice.\n[page 33]\nCompiled by Gremlin's GRE\nOf the 5 8 people who \\Vere accepted in o a clinical trial to test the effectiveness of a new drug 17 people were over the age of 65 years.\nFrom the 58 people accepted, IO ,vill be selected to begin the first phase of the trial. Which of the follo,ving represents the nun1ber of\ncombinations of the l 0 people to be selected such that 3 of them are over the age of 65 years?\nO A\no c\nO D\nO E\nSelect one answer chofce.\n[page 34]\nCompiled by Gremlin's GRE\nIn a certain corporation,an employee council wiH consist of 3 employees who \"'rill be selected from 20 eligible employees. If each of\nthe 3 positions on the council has a different role on the council,then there are 6,840 possible 3-employee selections fron1 the 20\neligible employees. How many possible 3-einployee selections are there if the 3 positions all have the sa1ne role?\n0 (3)(6 840)\n0 (6)(6 840)\n0 20)(6,840)\n6 840\no T\n6 840\no -1-\n6\nSelect one answer choice.\n[page 35]\nAn artist has 3 hooks on the ,vall and 5 different pictures. How many different arrangements of 3 pictures can be fonned if the artist\nputs one of the 5 pictures on each hook?\n0 12\nO 15\n0 30\n0 60\n0 125\nSelect one answer choice.\n[page 36]\nThere are 6 colors available for painting a house. A combination for painting a house consists of one of the 6 colors for the triln of the\nhouse and one different color fro111 the 6 colors for the rest of the house. Ho,v n1any different combinations for painting a house are\navailable?\nO 11\n0 12\nQ 2.5\n0 30\n0 36\nSel,ect one ,answer ,choice,.\n[page 37]\nPat has tive n1atched pairs of socks and no two of tl1e pairs are the san1e color. If Pat selects hvo socks si1nultaneously and at\nrandom, what is tl1e probability that the two socks selected will he a matched pair?\n1\n-2\n1\n-\n- 4\n1\n5\n1\n-g\n1\n10\nSelect one ans,wer choice,.\n[page 38]\nCompiled by Gremlin's GRE\nA box contains 30 1narbles of which 6 are red, 7 are blue 8 are yellow, and the rest are green. MaJbles are selected randotnly fro1n the\nbox one at a time \\.Vithout replacernent. The selection process stops as soon ag, 2 marbles of different colors have been selected. What is\nthe greatest nurnber of selections that might be needed in order to stop the process?\n0 10\no 9\n0 8\n07\n0 6\nSel·ect one answer choice ..\n[page 39]\nCompiled by Gremlin's GRE\nThere are 5t, or 120, ways of arranging 5 different solid-colored flags side by side. If the colors of the flags are red, blue, yello,v,\ngreen and orange bow many of those arrangements have either the red flag or the blue fla1g in the middle position?\nI I\nEnter your answer as an integer or a decimal in the answer box .. Backspace to erase.\n[page 40]\nCompiled by Gremlin's GRE\nT,vo bags., A and B, each contain marb es some of vvh1ch are green. If one ntarble is selected at random fron1 each bag the\nii\nprobability is that both of he marbles. selected wiU be green. If one rnarble is selected at random fron1 bag A only., the\nft\nprobability is that the tnarble selected \\Vill be green. If one tnarb e is selected at rando1n frotn bag B only, \\Vhat is the\nprobability that the marble selected will be green?\nGive your answer as a fraction.\nI I\nEnter your answer as a fraction, with the numerator and denominator ·n their respect\"ve answer boxes. Bacl<:space to eras,e.\n[page 41]\nCompiled by Gremlin's GRE\nIf an ir teger is cl osen at randon1 from bet\\veen 3,000 and 3 799 inclusive what :is the probability that the chosen inte,ger \\\\ ill begin\nwith the digits 3 3 or 34 and end with the digit 0 or 1?\n0 0.03\n0 0.04\n0 0.05\n0 0.06\nQ 0.07\nSelect one a nswet choice.\n[page 42]\nCompiled by Gremlin's GRE\nFour slips of paper are nun1bered 1, 2 3, and 4, respectively and put into an e1npty box. If two of these slips of paper vvill be drawn out\nof the box at random and without replace1nent what is the probability that the sum of the two numbers written on the slips of paper \\Vill\nbe 3?\n0 1\n6\n0 1\n5\nO l\nSelect one answ,er choice.\n[page 43]\nCompiled by Gremlin's GRE\nIf a four-digit nlllnber is to be fonned from the digits l. 2~ 3 and 4 by selecting each digit at random and using each digit only once.\n,:vhat is the probability that the number formed will be greater than 3 000?\n- 1\no -4\nSel,e,ct one answer choice.",
+     "ocr_header": {
+      "group": "48",
+      "number": 1
+     },
+     "answer": "B",
+     "explanation": "0.9*0.8=0.72<0.75",
+     "continuation_pages": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  }
+ ],
+ "formulas_and_techniques": "REmlin's\nGRE\n\nProblems"
+}

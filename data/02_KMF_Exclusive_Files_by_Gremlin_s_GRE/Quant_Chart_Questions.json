@@ -1,0 +1,2277 @@
+{
+ "title": "Quant Chart Questions",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE",
+ "source_pdf_drive_id": "1ufpdtZbQVTZk03LKU2moPyBpZ_zS23ll",
+ "source_pdf_url": "https://drive.google.com/file/d/1ufpdtZbQVTZk03LKU2moPyBpZ_zS23ll/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "5.1.1",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 1,
+     "page": 2,
+     "type": "multiple_choice",
+     "stem": "❑Optimal Experience: For Maximum Benefit, Download the File to your Device and Open it with a standard PDF reader. ❑Selectable Text: Easily Copy/Paste, Search on Google, or Use with AI tools. ❑Interactive Answers: Click the ' Answer' button for instant verification and seamless two-way navigation between questions and answers. ❑Instant Back-Navigation: Easily Click on the Answer Section to return right back to where you were in the Question Section. ❑Bookmarked Sections: Quickly Jump between Different Parts of the Document.",
+     "choices": [],
+     "raw_text": "❑Optimal\nExperience: For Maximum Benefit, Download the File to\nyour Device and Open it with a standard PDF reader.\n❑Selectable\nText: Easily Copy/Paste, Search on Google, or Use with\nAI tools.\n❑Interactive\nAnswers: Click the 'Check Answer' button for instant\nverification and seamless two-way navigation between questions\nand answers.\n❑Instant\nBack-Navigation: Easily Click on the Answer Section to\nreturn right back to where you were in the Question Section.\n❑Bookmarked\nSections: Quickly Jump between Different Parts of\nthe Document.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 8,
+     "type": "multiple_choice",
+     "stem": "Select the two answer choices that, when used to complete A survey of 550 male managers and 650 female managers was the sentence, fit the meaning of the sentence as a whole conducted. All 1,200 managers identified whether, for each of six and produce completed sentences that are alike in meaning. characteristics, the characteristic is important to consider when hiring a new employee. For each of the six characteristics, the percent of managers surveyed who identified that characteristic as Which of the following statements about the managers surveyed important to consider is given in the following table. must be true? SURVEY RE SUL TS D Less than 55 percent were male managers. Characteristic Percent Work experience 72% D Proficiency in English 68% Of the male managers, more identified work experience Ability to follo\\v directions 65% as an important characteristic to consider than identified Specific occupational skill 60% proficiency in English. Computer expertise 58% Appropriate attire and behavior 55% D Less than 60 percent of the male managers identified specific occupational skill as important to consider.",
+     "choices": [],
+     "raw_text": "Select the two answer choices that, when used to complete\nA survey of 550 male managers and 650 female managers was\nthe sentence, fit the meaning of the sentence as a whole\nconducted. All 1,200 managers identified whether, for each of six\nand produce completed sentences that are alike in meaning.\ncharacteristics, the characteristic is important to consider when\nhiring a new employee. For each of the six characteristics, the\npercent of managers surveyed who identified that characteristic as Which of the following statements about the managers surveyed\nimportant to consider is given in the following table. must be true?\nSURVEY RE SUL TS\nD\nLess than 55 percent were male managers.\nCharacteristic Percent\nWork experience 72%\nD\nProficiency in English 68% Of the male managers, more identified work experience\nAbility to follo\\v directions 65% as an important characteristic to consider than identified\nSpecific occupational skill 60%\nproficiency in English.\nComputer expertise 58%\nAppropriate attire and behavior 55%\nD\nLess than 60 percent of the male managers identified\nspecific occupational skill as important to consider.\nSelect one or more answer choices.\nCheck Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 9,
+     "type": "multiple_choice",
+     "stem": "The number of managers surveyed who identified work experience A survey of 550 male managers and 650 female managers was as an important characteristic to consider was approximately what conducted. All 1,200 managers identified whether, for each of six percent greater than the number who identified appropriate attire characteristics, the characteristic is important to consider when and behavior as an important characteristic to consider? hiring a new employee. For each of the six characteristics, the percent of managers surveyed who identified that characteristic as",
+     "choices": [
+      "l5o/o important to consider is given in the following table. SURVEY RESULTS",
+      "20o/o Characteristic Percent \\Vork experience 72%",
+      "25o/o Proficiency in English 68% Ability to f ollo\\v directions 65%",
+      "30o/o Specific occupational skill 60% Computer expertise 58%",
+      "35o/o Appropriate attire and behavior 55%"
+     ],
+     "raw_text": "The number of managers surveyed who identified work experience\nA survey of 550 male managers and 650 female managers was\nas an important characteristic to consider was approximately what\nconducted. All 1,200 managers identified whether, for each of six\npercent greater than the number who identified appropriate attire\ncharacteristics, the characteristic is important to consider when\nand behavior as an important characteristic to consider?\nhiring a new employee. For each of the six characteristics, the\npercent of managers surveyed who identified that characteristic as\n0 l5o/o\nimportant to consider is given in the following table.\nSURVEY RESULTS\n0 20o/o\nCharacteristic Percent\n\\Vork experience 72%\n0 25o/o\nProficiency in English 68%\nAbility to f ollo\\v directions 65%\n0 30o/o\nSpecific occupational skill 60%\nComputer expertise 58%\n0 35o/o\nAppropriate attire and behavior 55%\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 4,
+     "page": 10,
+     "type": "multiple_choice",
+     "stem": "If 48 percent of the managers surveyed identified both ability to A survey of 550 male managers and 650 female managers was follow directions and computer expertise as an important conducted. All 1,200 managers identified whether, for each of six characteristics to consider, what percent of the managers surveyed characteristics, the characteristic is important to consider when identified neither of these characteristics as important to consider? hiring a new employee. For each of the six characteristics, the percent of managers surveyed who identified that characteristic as",
+     "choices": [
+      "l5o/o important to consider is given in the following table. SURVEY RESULTS",
+      "18o/o Characteristic Percent \\Vork experience 72%",
+      "23o/o Proficiency in English 68% Ability to f ollo\\v directions 65%",
+      "25o/o Specific occupational skill 60% Computer expertise 58%",
+      "28o/o Appropriate attire and behavior 55%"
+     ],
+     "raw_text": "If 48 percent of the managers surveyed identified both ability to\nA survey of 550 male managers and 650 female managers was\nfollow directions and computer expertise as an important\nconducted. All 1,200 managers identified whether, for each of six\ncharacteristics to consider, what percent of the managers surveyed\ncharacteristics, the characteristic is important to consider when\nidentified neither of these characteristics as important to consider?\nhiring a new employee. For each of the six characteristics, the\npercent of managers surveyed who identified that characteristic as\n0 l5o/o\nimportant to consider is given in the following table.\nSURVEY RESULTS\n0 18o/o\nCharacteristic Percent\n\\Vork experience 72%\n0 23o/o\nProficiency in English 68%\nAbility to f ollo\\v directions 65%\n0 25o/o\nSpecific occupational skill 60%\nComputer expertise 58%\n0 28o/o\nAppropriate attire and behavior 55%\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 5,
+     "page": 11,
+     "type": "multiple_choice",
+     "stem": "or lligb School. an~ Dtp1r1mrntal U~ of E.duc11jonal Sofhfan P aCUJ:CS 2.ao l~n~~ from dcpJnn1cnt' ~ Pcr'Cl\"'llt of Ty~ of Eduwt1orul CA.,,.mrn~nl' l ',1ng Pacltgc ft,, ~ • E.-J h pc <lf T~ PJllig~ DnJI m<l Pract1 ~ ~ 60 • • .",
+     "choices": [
+      "\\ploratory ~ •Cl \" 40nG Gr.iph1ng --. '1 '\\~ D Sutt al 1(JD 0 rread.~h~• Symbolic 15°. ~fa n1rulatrlln If the responses summarized in the table represent an 80 percent return from the total number of departments receiving the survey questionnaire, how many departments received the survey questionnaire?",
+      "192",
+      "248",
+      "260",
+      "288",
+      "300"
+     ],
+     "raw_text": "or\nlligb School. an~\nDtp1r1mrntal U~ of E.duc11jonal\nSofhfan P aCUJ:CS\n2.ao\nl~n~~ from dcpJnn1cnt' ~\nPcr'Cl\"'llt of\nTy~ of Eduwt1orul\nCA.,,.mrn~nl' l ',1ng\nPacltgc\nft,, ~\n•\nE.-J h pc <lf\nT~ PJllig~\nDnJI m<l Pract1 ~ ~ 60 •\n•\n.\n· \\ploratory ~ •Cl\n\"\n40nG\nGr.iph1ng\n--.\n'1 '\\~ D\nSutt al\n1(JD 0\nrread.~h~•\nSymbolic 15°.\n~fa n1rulatrlln\nIf the responses summarized in the table represent an 80 percent return from the total number of departments receiving the survey\nquestionnaire, how many departments received the survey questionnaire?\n0 192\n0 248\n0 260\n0 288\n0 300\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 6,
+     "page": 12,
+     "type": "multiple_choice",
+     "stem": "or lligb School . an ~ Dtp1r1mrntal U~ of E.duc11jonal Sofhfan P aCUJ:CS 2.ao l~n~~ from dcpJnn1cnt'~ Pcr'Cl\"'llt of Ty~ of Eduwt1orul CA.,,.mrn~nl' l ',1ng Pacltgc ft,,~ • E.-J h pc <lf T~ PJllig~ DnJI m<l Pract1 ~ ~ 60 • • .",
+     "choices": [
+      "\\ploratory ~ •Cl \" 40nG Gr.iph1ng --. '1 '\\~D Sutt al 1(JD 0 rread.~h~• Symbolic 15°. ~fan1rulatrlln If a department uses exactly 2 of the types of software, how many different pairs are possible?",
+      "12",
+      "15",
+      "18",
+      "30",
+      "36"
+     ],
+     "raw_text": "or\nlligb School . an ~\nDtp1r1mrntal U~ of E.duc11jonal\nSofhfan P aCUJ:CS\n2.ao\nl~n~~ from dcpJnn1cnt'~\nPcr'Cl\"'llt of\nTy~ of Eduwt1orul\nCA.,,.mrn~nl' l ',1ng\nPacltgc\nft,,~\n•\nE.-J h pc <lf\nT~ PJllig~\nDnJI m<l Pract1 ~ ~ 60 •\n•\n.\n· \\ploratory ~ •Cl\n\"\n40nG\nGr.iph1ng\n--.\n'1 '\\~D\nSutt al\n1(JD 0\nrread.~h~•\nSymbolic 15°.\n~fan1rulatrlln\nIf a department uses exactly 2 of the types of software, how many different pairs are possible?\n0 12\n0 15\n0 18\n0 30\n0 36\nSelect one answer choice.\nCheck Check Answer Answer\n[page 13]\nor\nlligb School . an ~\nDtp1r1mrntal U~ of E.duc11jonal\nSofhfan P aCUJ:CS\n2.ao\nl~n~~ from dcpJnn1cnt'~\nPcr'Cl\"'llt of\nTy~ of Eduwt1orul\nCA.,,.mrn~nl' l ',1ng\nPacltgc\nft,,~\n•\nE.-J h pc <lf\nT~ PJllig~\nDnJI m<l Pract1 ~ ~ 60 •\n•\n.\n· \\ploratory ~ •Cl\n\"\n40nG\nGr.iph1ng\n--.\n'1 '\\~D\nSutt al\n1(JD 0\nrread.~h~•\nSymbolic 15°.\n~fan1rulatrlln\nWhat is the greatest possible number of responding departments that could be using both exploratory and symbolic manipulation\nsoftware packages?\n0 17\n0 36\n0 79\n0 115\n0 151\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B",
+     "continuation_pages": [
+      13
+     ]
+    },
+    {
+     "difficulty": null,
+     "number": 7,
+     "page": 14,
+     "type": "multiple_choice",
+     "stem": "PRICE OF WOODE BOARDS~ BY BOARD \" 'ID IH ,..\\ND TYPE OF \\VOOD in dollars per linear foot Board Width Type of Wood (in inches) Maple Oak Poplar 4 $1.50 Sl .70 Sl.00 6 $2.25 S2.65 Sl.60 8 $2.90 S3.20 S2.20 10 $3.75 S4.25 S2.75 12 $4.25 SS.SS S3.45 Note: All types of boards listed are 1 incl1 tl1ick. The top surface of a certain 1-inch-thick oak board is 8 inches wide and has an area of 960 square inches. What is the price of this board? (1 foot=12 inches)",
+     "choices": [
+      "$26.40",
+      "$29.00",
+      "$32.00",
+      "$34.80",
+      "$40.00"
+     ],
+     "raw_text": "PRICE OF WOODE BOARDS~ BY BOARD \" 'ID IH ,..\\ND TYPE OF \\VOOD\nin dollars per linear foot\nBoard Width Type of Wood\n(in inches) Maple Oak Poplar\n4 $1.50 Sl .70 Sl.00\n6 $2.25 S2.65 Sl.60\n8 $2.90 S3.20 S2.20\n10 $3.75 S4.25 S2.75\n12 $4.25 SS.SS S3.45\nNote: All types of boards listed are 1 incl1 tl1ick.\nThe top surface of a certain 1-inch-thick oak board is 8 inches wide and has an area of 960 square inches. What is the price of this\nboard? (1 foot=12 inches)\n0 $26.40\n0 $29.00\n0 $32.00\n0 $34.80\n0 $40.00\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 15,
+     "type": "multiple_choice",
+     "stem": "PRICE OF WOODE BOARDS~ BY BOARD \" 'ID IH ,..\\ND TYPE OF \\VOOD in dollars per linear foot Board Width Type of Wood (in inches) Maple Oak Poplar 4 $1.50 Sl .70 Sl.00 6 $2.25 S2.65 Sl.60 8 $2.90 S3.20 S2.20 10 $3.75 S4.25 S2.75 12 $4.25 SS.SS S3.45 Note: All types of boards listed are 1 incl1 tl1ick. For the 6-inch-wide boards listed, which of the following is closest to the ratio of the price per linear foot of the least expensive type of board to the price per linear foot of the most expensive type of board?",
+     "choices": [
+      "1 to2",
+      "1 to3",
+      "3 to4",
+      "3 to5",
+      "3 to6"
+     ],
+     "raw_text": "PRICE OF WOODE BOARDS~ BY BOARD \" 'ID IH ,..\\ND TYPE OF \\VOOD\nin dollars per linear foot\nBoard Width Type of Wood\n(in inches) Maple Oak Poplar\n4 $1.50 Sl .70 Sl.00\n6 $2.25 S2.65 Sl.60\n8 $2.90 S3.20 S2.20\n10 $3.75 S4.25 S2.75\n12 $4.25 SS.SS S3.45\nNote: All types of boards listed are 1 incl1 tl1ick.\nFor the 6-inch-wide boards listed, which of the following is closest to the ratio of the price per linear foot of the least expensive type of\nboard to the price per linear foot of the most expensive type of board?\nO 1 to2\nO 1 to3\n0 3 to4\n0 3 to5\n0 3 to6\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 16,
+     "type": "multiple_choice",
+     "stem": "PRICE OF WOODE BOARDS~ BY BOARD \" 'ID IH ,..\\ND TYPE OF \\VOOD in dollars per linear foot Board Width Type of Wood (in inches) Maple Oak Poplar 4 $1.50 Sl .70 Sl.00 6 $2.25 S2.65 Sl.60 8 $2.90 S3.20 S2.20 10 $3.75 S4.25 S2.75 12 $4.25 SS.SS S3.45 Note: All types of boards listed are 1 incl1 tl1ick. The price of one maple board that is 8 inches wide and n feet long is $1.50 less than the price of 2 maple boards that are each 4 inches wide and n feet long. What is the value of n?",
+     "choices": [
+      "8",
+      "10",
+      "12",
+      "15",
+      "20"
+     ],
+     "raw_text": "PRICE OF WOODE BOARDS~ BY BOARD \" 'ID IH ,..\\ND TYPE OF \\VOOD\nin dollars per linear foot\nBoard Width Type of Wood\n(in inches) Maple Oak Poplar\n4 $1.50 Sl .70 Sl.00\n6 $2.25 S2.65 Sl.60\n8 $2.90 S3.20 S2.20\n10 $3.75 S4.25 S2.75\n12 $4.25 SS.SS S3.45\nNote: All types of boards listed are 1 incl1 tl1ick.\nThe price of one maple board that is 8 inches wide and n feet long is $1.50 less than the price of 2 maple boards that are each 4 inches\nwide and n feet long. What is the value of n?\n0 8\n0 10\n0 12\n0 15\n0 20\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 10,
+     "page": 17,
+     "type": "multiple_choice",
+     "stem": "If the results of this survey accurately reflect the distribution of car un1ber of l\\11<>tor Vehicles O\\vned b,· • ownership in a population of 1.2 million families, approximately a Randon1 an1ple of 900 a111ilie .~ how many of the families would most likely have exactly 3 motor r lllllhcr () vehicles? u111l1 r of (ltc>r cl1 iclcs Ft1111ilic -- ()\\\\. Jl~cl",
+     "choices": [
+      "233,000 1 9()() l l~ast At ICtlSt 2 610 0 245,000 At lea\\l 3 250",
+      "333,000 More than 3 75",
+      "360,000",
+      "480,000"
+     ],
+     "raw_text": "If the results of this survey accurately reflect the distribution of car\nun1ber of l\\11<>tor Vehicles O\\vned b,·\n•\nownership in a population of 1.2 million families, approximately\na Randon1 an1ple of 900 a111ilie\n.~\nhow many of the families would most likely have exactly 3 motor\nr\nlllllhcr ()\nvehicles?\nu111l1 r of\n(ltc>r cl1 iclcs\nFt1111ilic --\n()\\\\. Jl~cl\n0 233,000\n1 9()()\nl l~ast\nAt ICtlSt 2 610 0 245,000\nAt lea\\l 3 250\n0 333,000\nMore than 3 75\n0 360,000\n0 480,000\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 11,
+     "page": 18,
+     "type": "multiple_choice",
+     "stem": "How many of the families own exactly 2 motor vehicles? un1ber of l\\11<>tor Vehicles O\\vned b,· • a Randon1 an1ple of 900 a111ilie .~",
+     "choices": [
+      "610 r lllllhcr () u111l1 r of (ltc>r cl1 iclcs",
+      "360 Ft1111ilic -- ()\\\\. Jl~cl",
+      "285 1 9()() l l~ast At ICtlSt 2 610",
+      "250 At lea\\l 3 250 More than 3 75",
+      "175"
+     ],
+     "raw_text": "How many of the families own exactly 2 motor vehicles?\nun1ber of l\\11<>tor Vehicles O\\vned b,·\n•\na Randon1 an1ple of 900 a111ilie\n.~\n0 610\nr\nlllllhcr ()\nu111l1 r of\n(ltc>r cl1 iclcs\n0 360\nFt1111ilic --\n()\\\\. Jl~cl\n0 285\n1 9()()\nl l~ast\nAt ICtlSt 2 610\n0 250\nAt lea\\l 3 250\nMore than 3 75\n0 175\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 19,
+     "type": "multiple_choice",
+     "stem": "If a family were selected at random from the survey sample, what un1ber of l\\11<>tor Vehicles O\\vned b,· • is the probability that the family would own more than 2 motor a Randon1 an1ple of 900 a111ilie .~ vehicles? r lllllhcr () u111l1 r of (ltc>r cl1 iclcs 5 Ft1111ilic -- 0 18 ()\\\\. Jl~cl 9()() n. l l~ast 1 0 36 At ICtlSt 2 610",
+     "choices": [
+      "1 At lea\\l 3 250 5 More than 3 75",
+      "l 5 61",
+      "90"
+     ],
+     "raw_text": "If a family were selected at random from the survey sample, what\nun1ber of l\\11<>tor Vehicles O\\vned b,·\n•\nis the probability that the family would own more than 2 motor\na Randon1 an1ple of 900 a111ilie\n.~\nvehicles?\nr\nlllllhcr ()\nu111l1 r of\n(ltc>r cl1 iclcs 5\nFt1111ilic -- 0 18\n()\\\\. Jl~cl\n9()() n.\nl l~ast 1 0\n36\nAt ICtlSt 2 610\n0 1\nAt lea\\l 3 250\n5\nMore than 3 75\n0 l\n5\n61\n0 90\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 13,
+     "page": 20,
+     "type": "multiple_choice",
+     "stem": "\\'.Weof .t f~y 15 .a 16 IS I • 17 10 I 18 8 19 6 20 ' - , 21 • For the frequency distribution of the variable x shown in the table above, what is the median value of x?",
+     "choices": [
+      "16",
+      "16.5",
+      "17",
+      "17.5",
+      "18"
+     ],
+     "raw_text": "\\'.Weof\n.t f~y\n15 .a\n16 IS\nI\n•\n17 10\nI\n18 8\n19 6\n20\n' -\n,\n21\n•\nFor the frequency distribution of the variable x shown in the table above, what is the median value of x?\n0 16\n0 16.5\n0 17\n0 17.5\n0 18\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 14,
+     "page": 21,
+     "type": "multiple_choice",
+     "stem": "Cumulati,re F1·equency Dist1·ibution of N umbe1·s of E1·1·01·s umber of people who x made at most x errors",
+     "choices": [
+      "5 1 16 2 24 3 41 4 57 5 87 A typing test was given to 87 people. The table shows the cumulative frequency distribution for the numbers of errors made by this group of people on the test. How many of the 87 people made exactly 3 errors on the test? Enter your answer as an integer or a decimal in the answer box. Backspace to erase."
+     ],
+     "raw_text": "Cumulati,re F1·equency Dist1·ibution of N umbe1·s of E1·1·01·s\number of people who\nx\nmade at most x errors\n0 5\n1 16\n2 24\n3 41\n4 57\n5 87\nA typing test was given to 87 people. The table shows the cumulative frequency distribution for the numbers of errors made by\nthis group of people on the test. How many of the 87 people made exactly 3 errors on the test?\nEnter your answer as an integer or a decimal in the answer box. Backspace to erase.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "17"
+    },
+    {
+     "difficulty": null,
+     "number": 15,
+     "page": 22,
+     "type": "quantitative_comparison",
+     "stem": "Prob hilif\\' Di trihution. of th • 1-tandom 'ariabl ,, and }' }' I'( )",
+     "choices": [
+      "0.0 I",
+      "l . 1 -",
+      "2 - o. QuantitY. A QuantitY. B The expected value of X The expected value of Y",
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Prob hilif\\' Di trihution. of th\n•\n1-tandom 'ariabl ,, and }'\n}' I'( ) )\n0 0.0 I\n0. l .\n1 -\n0 .. 2\n-\no.\nQuantitY. A QuantitY. B\nThe expected value of X The expected value of Y\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "group": "5.1.2",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 1,
+     "page": 23,
+     "type": "multiple_choice",
+     "stem": "From 1989 to 1992, there was a 10 percent increase in the percent t>crc nt of · tnit d t t f amili <h' ning lectcd \\ set in 1992 ~ of families that owned directly held stocks. Which of the following 1-------------------Ji \\..n~t!'Ckin :l coun1 Horn 63. is closest to the percent of families who owned directly held stocks R1.:tircm nt int 9. ti 11 1 in 1989? 0 ash-\\ Jue life insuran e -------~35.) \"j bend .__ ___ _..22.i i11 ... _o.o In tm nl propcrt)' 0 1.8% ci l k (di l'C(;t I}' Ile Id} 17. , ... · vr- B u ine~ 14. o",
+     "choices": [
+      "15.0% I fund ~ l ulu 0th r oond {dirt~tl}' h ·Id) .__4. 7~.",
+      "15.8%",
+      "16.2%",
+      "19.6% Select one answer choice."
+     ],
+     "raw_text": "From 1989 to 1992, there was a 10 percent increase in the percent\nt>crc nt of · tnit d t t f amili <h' ning lectcd \\ set in 1992\n~\nof families that owned directly held stocks. Which of the following\n1-------------------Ji\n\\..n~t!'Ckin :l coun1\nHorn 63. is closest to the percent of families who owned directly held stocks\nR1.:tircm nt int 9.\nti 11\n1 in 1989?\n0\nash-\\ Jue life insuran e -------~35.)\n\"j\nbend .__ ___ _..22.i\ni11 ...\n_o.o\nIn tm nl propcrt)' 0 1.8%\nci\nl k (di l'C(;t I}' Ile Id} 17. , ... ·\nvr-\nB u ine~ 14.\no\n0 15.0%\nI fund\n~ l ulu\n0th r oond {dirt~tl}' h ·Id) .__4. 7~.\n0 15.8%\n0 16.2%\n0 19.6%\nCheck Check Answer Answer Select one answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 24,
+     "type": "multiple_choice",
+     "stem": "If 38 .7 percent of the families who owned a home owed money on t>crc nt of · tnit d t t f amili <h' ning lectcd \\ set in 1992 ~ a home mortgage loan or home equity loan, or both, approximately 1-------------------Ji \\..n~t!'Ckin :l coun1 Horn 63. what percent of United States families owned homes free of both R1.:tircm nt int 9. ti 11 1 home mortgage and home equity loans? 0 ash-\\ Jue life insuran e -------~35.) \"j bend .__ ___ _..22.i i11 ... _o.o In tm nl propcrt)' 0 65o/o ci l k (di l'C(;t I}' Ile Id} 17. , ... · vr- B u ine~ 14. o",
+     "choices": [
+      "40o/o I fund ~ l ulu 0th r oond {dirt~tl}' h ·Id) .__4. 7~.",
+      "30o/o",
+      "25o/o",
+      "18o/o Select one answer choice."
+     ],
+     "raw_text": "If 38 .7 percent of the families who owned a home owed money on\nt>crc nt of · tnit d t t f amili <h' ning lectcd \\ set in 1992\n~\na home mortgage loan or home equity loan, or both, approximately\n1-------------------Ji\n\\..n~t!'Ckin :l coun1\nHorn 63. what percent of United States families owned homes free of both\nR1.:tircm nt int 9.\nti 11\n1 home mortgage and home equity loans?\n0\nash-\\ Jue life insuran e -------~35.)\n\"j\nbend .__ ___ _..22.i\ni11 ...\n_o.o\nIn tm nl propcrt)' 0 65o/o\nci\nl k (di l'C(;t I}' Ile Id} 17. , ... ·\nvr-\nB u ine~ 14.\no\n0 40o/o\nI fund\n~ l ulu\n0th r oond {dirt~tl}' h ·Id) .__4. 7~.\n0 30o/o\n0 25o/o\n0 18o/o\nCheck Check Answer Answer Select one answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 25,
+     "type": "multiple_choice",
+     "stem": "In 1992, if 7 .9 percent of the families in the survey owned both t>crc nt of · tnit d t t f amili <h' ning lectcd \\ set in 1992 ~ savings bonds and mutual funds, what percent owned neither 1-------------------Ji \\..n~t!'Ckin :l coun1 Horn 63. savings bonds nor mutual funds? R1.:tircm nt int 9. ti 11 1 0 ash-\\ Jue life insuran e -------~35.) \"j 0 41.8% bend .__ ___ _..22.i i11 ... _o.o In tm nl propcrt)' ci l k (di l'C(;t I}' Ile Id} 17. , ... · vr- 0 58.2% B u ine~ 14. o I fund ~ l ulu",
+     "choices": [
+      "74.0% 0th r oond {dirt~tl}' h ·Id) .__4. 7~.",
+      "78.3%",
+      "92.1% Select one answer choice."
+     ],
+     "raw_text": "In 1992, if 7 .9 percent of the families in the survey owned both\nt>crc nt of · tnit d t t f amili <h' ning lectcd \\ set in 1992\n~\nsavings bonds and mutual funds, what percent owned neither\n1-------------------Ji\n\\..n~t!'Ckin :l coun1\nHorn 63. savings bonds nor mutual funds?\nR1.:tircm nt int 9.\nti 11\n1\n0\nash-\\ Jue life insuran e -------~35.)\n\"j 0 41.8%\nbend .__ ___ _..22.i\ni11 ...\n_o.o\nIn tm nl propcrt)'\nci\nl k (di l'C(;t I}' Ile Id} 17. , ... ·\nvr- 0 58.2%\nB u ine~ 14.\no\nI fund\n~ l ulu\n0 74.0%\n0th r oond {dirt~tl}' h ·Id) .__4. 7~.\n0 78.3%\n0 92.1%\nCheck Check Answer Answer Select one answer choice.",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 4,
+     "page": 26,
+     "type": "multiple_choice",
+     "stem": "Percent of T' 200 I \\\\'orkfor c* 'omp1111~· nirtd in Euch lhl' from ()f ,.l'Ur~ 1994 ft) 2000** , i lJ _... Cl ~()O\" ·- I ,_ \"J I • (lU 0 0 ~ ~ -- ,c - - I \" • \"J ~ - C) ·~ .J - ... ... 1 ·~ ' 1·= . . ,_ . ~ .,,,,., 11 - _., () ~ ·- - 1- .. = - 1- . ... ,., 4°0 • I= = = I ·~ = ,_, I< ' . • • 0°u I <JlJ4 I lJ95 19 (l I Qt)7 19 , I 99<J 2(ll)f) 't. \\:t.lf H u ~<1 Tl1tal 2( 0 I \\\\ r1rkftlfCl': J ~ '0 'I l I \\\\ llrkl'C.trcc 1 1 1~ t ,Lal 11u111b ·r t>f ll• i:.-.; of c·uu1pu1l)' 7 U!) uf Dec .. l l, 2 U .",
+     "choices": [
+      "111plo~· \\;c ** llercents ltlr) pritlr I 9'J n<1t ~Jr' ttl 111cludccl 111 (!111 pl1. Of the employees in the 2001 workforce who were hired in 1997, 40 percent were hired to fill positions in a new subdivision of Company I. Approximately how many of the employees in the 2001 workforce were hired in 1997 to fill positions in the new subdivision?",
+      "130",
+      "125",
+      "120",
+      "115",
+      "100"
+     ],
+     "raw_text": "Percent of T' 200 I \\\\'orkfor c*\n'omp1111~·\nnirtd in Euch lhl' from\n()f ,.l'Ur~\n1994 ft) 2000**\n, i lJ\n_... Cl\n~()O\" ·- I\n,_\n\"J I •\n(lU 0\n0\n~\n~ -- ,c\n- -\nI \" •\n\"J ~ - C) ·~\n.J - ...\n... 1 ·~ ' 1·=\n. .\n,_ .\n~ .,,,,., 11 -\n_., ()\n~\n·- -\n1- .. = - 1-\n.\n... ,.,\n4°0 • I= = = I ·~ =\n,_,\nI< ' . • •\n0°u\nI <JlJ4 I lJ95 19 (l I Qt)7 19 , I 99<J 2(ll)f)\n't. \\:t.lf H u ~<1\nTl1tal 2( 0 I \\\\ r1rkftlfCl': J ~ '0\n'I l I \\\\ llrkl'C.trcc 1 1 1~ t ,Lal 11u111b ·r t>f\nll• i:.-.;\nof c·uu1pu1l)' 7 U!) uf Dec .. l l, 2 U .\nc 111plo~· \\;c\n** llercents ltlr) pritlr I 9'J n<1t\n~Jr' ttl 111cludccl\n111 (!111 pl1.\nOf the employees in the 2001 workforce who were hired in 1997, 40 percent were hired to fill positions in a new subdivision of\nCompany I. Approximately how many of the employees in the 2001 workforce were hired in 1997 to fill positions in the new\nsubdivision?\n0 130\n0 125\n0 120\n0 115\n0 100\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 5,
+     "page": 27,
+     "type": "multiple_choice",
+     "stem": "Percent of T' 200 I \\\\'orkfor c* 'omp1111~· nirtd in Euch lhl' from ()f ,.l'Ur~ 1994 ft) 2000** , i lJ _... Cl ~()O\" ·- I ,_ \"J I • (lU 0 0 ~ ~ -- ,c - - I \" • \"J ~ - C) ·~ .J - ... ... 1 ·~ ' 1·= . . ,_ . ~ .,,,,., 11 - _., () ~ ·- - 1- .. = - 1- . ... ,., 4°0 • I= = = I ·~ = ,_, I< ' . • • 0°u I <JlJ4 I lJ95 19 (l I Qt)7 19 , I 99<J 2(ll)f) 't. \\:t.lf H u ~<1 Tl1tal 2( 0 I \\\\ r1rkftlfCl': J ~ '0 'I l I \\\\ llrkl'C.trcc 1 1 1~ t ,Lal 11u111b ·r t>f ll• i:.-.; of c·uu1pu1l)' 7 U!) uf Dec .. l l, 2 U .",
+     "choices": [
+      "111plo~· \\;c ** llercents ltlr) pritlr I 9'J n<1t ~Jr' ttl 111cludccl 111 (!111 pl1. If the ratio of the number of employees in the 2001 workforce who were hired in 1996 to the total number of employees hired in 1996 was 2 to 3, approximately what was the total number of employees hired in 1996?",
+      "120",
+      "130",
+      "140",
+      "150",
+      "160"
+     ],
+     "raw_text": "Percent of T' 200 I \\\\'orkfor c*\n'omp1111~·\nnirtd in Euch lhl' from\n()f ,.l'Ur~\n1994 ft) 2000**\n, i lJ\n_... Cl\n~()O\" ·- I\n,_\n\"J I •\n(lU 0\n0\n~\n~ -- ,c\n- -\nI \" •\n\"J ~ - C) ·~\n.J - ...\n... 1 ·~ ' 1·=\n. .\n,_ .\n~ .,,,,., 11 -\n_., ()\n~\n·- -\n1- .. = - 1-\n.\n... ,.,\n4°0 • I= = = I ·~ =\n,_,\nI< ' . • •\n0°u\nI <JlJ4 I lJ95 19 (l I Qt)7 19 , I 99<J 2(ll)f)\n't. \\:t.lf H u ~<1\nTl1tal 2( 0 I \\\\ r1rkftlfCl': J ~ '0\n'I l I \\\\ llrkl'C.trcc 1 1 1~ t ,Lal 11u111b ·r t>f\nll• i:.-.;\nof c·uu1pu1l)' 7 U!) uf Dec .. l l, 2 U .\nc 111plo~· \\;c\n** llercents ltlr) pritlr I 9'J n<1t\n~Jr' ttl 111cludccl\n111 (!111 pl1.\nIf the ratio of the number of employees in the 2001 workforce who were hired in 1996 to the total number of employees hired in 1996\nwas 2 to 3, approximately what was the total number of employees hired in 1996?\n0 120\n0 130\n0 140\n0 150\n0 160\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 6,
+     "page": 28,
+     "type": "multiple_choice",
+     "stem": "Percent of T' 200 I \\\\'orkfor c* 'omp1111~· nirtd in Euch lhl' from ()f ,.l'Ur~ 1994 ft) 2000** , i lJ _... Cl ~()O\" ·- I ,_ \"J I • (lU 0 0 ~ ~ -- ,c - - I \" • \"J ~ - C) ·~ .J - ... ... 1 ·~ ' 1·= . . ,_ . ~ .,,,,., 11 - _., () ~ ·- - 1- .. = - 1- . ... ,., 4°0 • I= = = I ·~ = ,_, I< ' . • • 0°u I <JlJ4 I lJ95 19 (l I Qt)7 19 , I 99<J 2(ll)f) 't. \\:t.lf H u ~<1 Tl1tal 2( 0 I \\\\ r1rkftlfCl': J ~ '0 'I l I \\\\ llrkl'C.trcc 1 1 1~ t ,Lal 11u111b ·r t>f ll• i:.-.; of c·uu1pu1l)' 7 U!) uf Dec .. l l, 2 U .",
+     "choices": [
+      "111plo~· \\;c ** llercents ltlr) pritlr I 9'J n<1t ~Jr' ttl 111cludccl 111 (!111 pl1. In the 2001 workforce, the average (arithmetic mean) salary of the employees hired prior to 1999 was $39 ,900, and the average salary of the employees hired in 1999 and 2000 was $30,100. Which of the following is closest to the average salary of all employees in the 2001 workforce?",
+      "$30,500",
+      "$32,500",
+      "$35,000",
+      "$37,500",
+      "$39,000"
+     ],
+     "raw_text": "Percent of T' 200 I \\\\'orkfor c*\n'omp1111~·\nnirtd in Euch lhl' from\n()f ,.l'Ur~\n1994 ft) 2000**\n, i lJ\n_... Cl\n~()O\" ·- I\n,_\n\"J I •\n(lU 0\n0\n~\n~ -- ,c\n- -\nI \" •\n\"J ~ - C) ·~\n.J - ...\n... 1 ·~ ' 1·=\n. .\n,_ .\n~ .,,,,., 11 -\n_., ()\n~\n·- -\n1- .. = - 1-\n.\n... ,.,\n4°0 • I= = = I ·~ =\n,_,\nI< ' . • •\n0°u\nI <JlJ4 I lJ95 19 (l I Qt)7 19 , I 99<J 2(ll)f)\n't. \\:t.lf H u ~<1\nTl1tal 2( 0 I \\\\ r1rkftlfCl': J ~ '0\n'I l I \\\\ llrkl'C.trcc 1 1 1~ t ,Lal 11u111b ·r t>f\nll• i:.-.;\nof c·uu1pu1l)' 7 U!) uf Dec .. l l, 2 U .\nc 111plo~· \\;c\n** llercents ltlr) pritlr I 9'J n<1t\n~Jr' ttl 111cludccl\n111 (!111 pl1.\nIn the 2001 workforce, the average (arithmetic mean) salary of the employees hired prior to 1999 was $39 ,900, and the average salary\nof the employees hired in 1999 and 2000 was $30,100. Which of the following is closest to the average salary of all employees in the\n2001 workforce?\n0 $30,500\n0 $32,500\n0 $35,000\n0 $37,500\n0 $39,000\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 7,
+     "page": 29,
+     "type": "multiple_choice",
+     "stem": "Ruin full in Thrc- itic ' The total annual rainfall during year X in Nairobi was 29 .9 inches. ~1onthl\\ • for e lo nth , ear ,\"( •~ i, Approximately what percent of the total annual rainfall occurred 7.0-------------~ during April? 6.0 ...,_ ________ _",
+     "choices": [
+      "45o/o \"';;' 5. 0 o:.> ·---- ..t:: c.> c:: . 0 ·- 4. +----",
+      "40o/o = ·--- - ~ 3.0 - c ·- 0 30o/o CIJ ~",
+      "25o/o",
+      "20o/o Feb ~t ar Apr ~1onth",
+      "Quito. Ecuador • nirobi. Kcn}'a",
+      "c·11ristchurch. Zcala11d C\\\\"
+     ],
+     "raw_text": "Ruin full in Thrc- itic ' The total annual rainfall during year X in Nairobi was 29 .9 inches.\n~1onthl\\\n•\nfor e lo nth , ear ,\"(\n•~ i,\nApproximately what percent of the total annual rainfall occurred\n7.0-------------~\nduring April?\n6.0 ...,_ ________ _\n0 45o/o\n\"';;' 5. 0\no:.> ·----\n..t::\nc.>\nc:: . 0\n·- 4. +----\n0 40o/o\n=\n·---\n-\n~ 3.0 -\nc\n·- 0 30o/o\nCIJ\n~\n0 25o/o\n0 20o/o\nFeb ~t ar Apr\n~1onth\nD Quito. Ecuador • nirobi. Kcn}'a\nD c·11ristchurch. Zcala11d\nC\\\\\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 30,
+     "type": "multiple_choice",
+     "stem": "Ruin full in Thrc- itic ' For the five months, the median of the values shown for monthly ~1onthl\\ • for e lo nth , ear ,\"( •~ i, rainfall, in inches, for Quito was which of the following? 7.0-------------~ 6.0 ...,_ ________ _",
+     "choices": [
+      "4.3 \"';;' 5. 0 o:.> ·---- ..t:: 0 4.8 c.> c:: . 0 ·- 4. +---- = ·--- -",
+      "5.1 ~ 3.0 - c ·- CIJ ~",
+      "5.3",
+      "5.8 Feb ~t ar Apr ~1onth",
+      "Quito. Ecuador • nirobi. Kcn}'a",
+      "c·11ristchurch. Zcala11d C\\\\"
+     ],
+     "raw_text": "Ruin full in Thrc- itic ' For the five months, the median of the values shown for monthly\n~1onthl\\\n•\nfor e lo nth , ear ,\"(\n•~ i,\nrainfall, in inches, for Quito was which of the following?\n7.0-------------~\n6.0 ...,_ ________ _\n0 4.3\n\"';;' 5. 0\no:.> ·----\n..t:: 0 4.8\nc.>\nc:: . 0\n·- 4. +----\n=\n·---\n-\n0 5.1\n~ 3.0 -\nc\n·-\nCIJ\n~\n0 5.3\n0 5.8\nFeb ~t ar Apr\n~1onth\nD Quito. Ecuador • nirobi. Kcn}'a\nD c·11ristchurch. Zcala11d\nC\\\\\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 31,
+     "type": "multiple_choice",
+     "stem": "Ruin full in Thrc- itic ' In Christchurch, the ratio of the number of inches of rainfall during ~1onthl\\ • for e lo nth , ear ,\"( •~ i, May to the number of inches of rainfall during February was 7.0-------------~ closest to which of the following? 6.0 ...,_ ________ _",
+     "choices": [
+      "2.3 to 1 \"';;' 5. 0 o:.> ·---- ..t:: c.> c:: . 0 ·- 4. +----",
+      "1.8 to 1 = ·--- - ~ 3.0 - c",
+      "1.5 to 1 ·- CIJ ~",
+      "1.3 to 1 Feb Apr O 0.7 to 1 ~t ar ~1onth",
+      "Quito. Ecuador • nirobi. Kcn}'a",
+      "c·11ristchurch. Zcala11d C\\\\"
+     ],
+     "raw_text": "Ruin full in Thrc- itic ' In Christchurch, the ratio of the number of inches of rainfall during\n~1onthl\\\n•\nfor e lo nth , ear ,\"(\n•~ i,\nMay to the number of inches of rainfall during February was\n7.0-------------~\nclosest to which of the following?\n6.0 ...,_ ________ _\nO 2.3 to 1\n\"';;' 5. 0\no:.> ·----\n..t::\nc.>\nc:: . 0\n·- 4. +----\nO 1.8 to 1\n=\n·---\n-\n~ 3.0 -\nc\nO 1.5 to 1\n·-\nCIJ\n~\nO 1.3 to 1\nFeb Apr O 0.7 to 1\n~t ar\n~1onth\nD Quito. Ecuador • nirobi. Kcn}'a\nD c·11ristchurch. Zcala11d\nC\\\\\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 10,
+     "page": 32,
+     "type": "multiple_choice",
+     "stem": "For people surveyed who are in the age-group 25-34 years, which JlnJ · c·crn,1111•ntlD oCJ::.c til' •fU \\'~~tlRb1t.' 1 ht.: tJf·•rt\"' f\\c lO\\\\ •he I ,<MIO rni:n 1,000 'll11111\\.lrt l C f.:~uh' of.& ... Uf\\C,> tjl\\CM h) .u1J of the following is closest to the ratio of the number of people who '' ll lH~ ll .al>oul 1h1; 11111111'.;r ol 'c;f' 1tl ., u l lru11, .ua~ '~i:1;1 .1hh.\" c.ill:n pi;:r ti.s). have 5 or more servings of fruits and vegetables per day to the \"llun1t.l'r or S..r' I n~' F.-11ll'r. p<'r r>\"~· h) C.t'ndl'r -1()(1 ~ ()C) •.; 0 number of people who have 4 or fewer servings of fruits and \\f ~n -t",
+     "choices": [
+      "\\\\0111cn J()() lOO c... vegetables per day? '-",
+      "2CMI ~(I() .l § 100 100 z O 2to3",
+      "n I or 2 ~ ~ ' 'r ~IOr'7 ' llf Nu111bcr of Sl:f' '\"~'",
+      "1 to2 Ohitributlon of Proplt' \\\\lthln ,\\ ~<\"-GA>UJ>'\\, h) ~urnb4:'rof~l'nin~'\\ l-:atC'n fl\"'r 11..1) 100\":. XO\"• .'. \" -= Af)ll. !.I k:: ... c... -'00 • 20\". ...... ~ I X 24 ;? 4i - J I \\ $ +I \"' ~ ~4 !>$ !tt h$ 1\\~C C.lf'• )",
+      "-.,c.,-, '\"ii' 5 or rmvc",
+      "'\"'f 1 ..$ Cr\\ I 11~''",
+      "I '-' ' :! ... erv1ng ...",
+      "(l ~f\\111 ... ---"
+     ],
+     "raw_text": "~ •\nFor people surveyed who are in the age-group 25-34 years, which\nJlnJ · c·crn,1111•ntlD oCJ::.c til' •fU\n\\'~~tlRb1t.'\n1 ht.: tJf·•rt\"' f\\c lO\\\\ •he I ,<MIO rni:n 1,000\n'll11111\\.lrt l C f.:~uh' of.& ... Uf\\C,> tjl\\CM h) .u1J\nof the following is closest to the ratio of the number of people who\n'' ll lH~ ll .al>oul 1h1; 11111111'.;r ol 'c;f' 1tl ., u l lru11, .ua~ '~i:1;1 .1hh.\" c.ill:n pi;:r ti.s).\nhave 5 or more servings of fruits and vegetables per day to the\n\"llun1t.l'r or S..r' I n~' F.-11ll'r. p<'r r>\"~· h) C.t'ndl'r\n-1()(1 ~ ()C)\n•.; 0 number of people who have 4 or fewer servings of fruits and\n\\f ~n\n-t\n• \\\\0111cn\nJ()() lOO\nc...\nvegetables per day?\n'-\n0 ..\n2CMI ~(I()\n.l\n§ 100 100\nz O 2to3\n0 ()\nn I or 2\n~ ~ ' 'r ~IOr'7\n' llf\nNu111bcr of Sl:f' '\"~'\nO 1 to2\nOhitributlon of Proplt' \\\\lthln ,\\ ~<\"-GA>UJ>'\\,\nh) ~urnb4:'rof~l'nin~'\\ l-:atC'n fl\"'r 11..1)\n100\":.\nXO\"• .'. \"\n-=\nAf)ll.\n!.I\nk::\n...\nc... -'00 •\n20\".\n......\n~\nI X 24 ;? 4i - J I \\ $ +I \"' ~ ~4 !>$ !tt h$\n1\\~C ( ) C.lf'• )\nC -.,c.,-, '\"ii'\n5 or rmvc\n0 '\"'f\n1 ..$ Cr\\ I 11~''\n0 I '-' ' :! ... erv1ng ...\n• (l ~f\\111 ...\n---\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 11,
+     "page": 33,
+     "type": "multiple_choice",
+     "stem": "If there are 200 people in the age-group 18- 24 years, JlnJ · c·crn,1111•ntlD oCJ::.c til' • fU \\'~~tlRb1 t.' 1 ht.: tJf·•rt\"' f\\c lO\\\\ •he I ,<MIO rni:n 1,000 ' ll11111\\.JrtlC f.:~u h' of.& ... Uf\\C,> tjl\\CM h .u1J approximately what percent of the people surveyed who eat 5 or 1h1; ol ' c;'\"' ''ll lH~ll .al>oul 11111111'.;r 1tl ., u l lru11, .ua~ '~i:1;1 .1hh.\" c.ill:n pi;:r ti.s). more servings of fruits and vegetables per day are in the age-group \"llun1t.l'r or S..r' I n~' ~llll'r. p<'r r>\" ~· h) C.t'ndl'r -1()(1 ~ ()C) •.; 0 18-24 years? \\f ~n -t",
+     "choices": [
+      "\\\\0 111c n J()() lOO c... '-",
+      "2CMI ~(I()",
+      "2% .l § 100 100 z",
+      "n I or 2 ~ ~ ''r ~I Or'7 ' llf 0 5% Nu111bcr of Sl:f' 1n~ ... Ohitributlon of Proplt' \\\\l thln ,\\ ~<\"-GA>UJ>'\\, h) ~urnb4:'rof~l'nin~'\\ l-:atC'n Jl'l'r 11..1) 0 9% 100\":. 100•:. XO\"• .'. \" J\\O\". -= Af)ll. Af)•. l2o/o 0 !.I k:: ... .;o-. c... -'00 • 20\". 20'\".",
+      "l5 o/o ...... ~ o• • IX 24 ;?4i - J I \\$ +I \"' ~ ~4 !>$ !tt h$ 1\\~C () C.lf'•)",
+      "'\"ii' 5 or rmvc ~r'\\",
+      "'\"'f 1 ..$ Cf' I 11~''",
+      "l'' I :! ... erv1ng ...",
+      "Cl ~f\"'1n ... ---"
+     ],
+     "raw_text": "If there are 200 people in the age-group 18- 24 years,\nJlnJ · c·crn,1111•ntlD oCJ::.c til' • fU\n\\'~~tlRb1 t.'\n1 ht.: tJf·•rt\"' f\\c lO\\\\ •he I ,<MIO rni:n 1,000\n' ll11111\\.JrtlC f.:~u h' of.& ... Uf\\C,> tjl\\CM h ) .u1J\napproximately what percent of the people surveyed who eat 5 or\n1h1; ol ' c;'\"'\n''ll lH~ll .al>oul 11111111'.;r 1tl ., u l lru11, .ua~ '~i:1;1 .1hh.\" c.ill:n pi;:r ti.s).\nmore servings of fruits and vegetables per day are in the age-group\n\"llun1t.l'r or S..r' I n~' ~llll'r. p<'r r>\" ~· h) C.t'ndl'r\n-1()(1 ~ ()C)\n•.; 0 18-24 years?\n\\f ~n\n-t\n• \\\\0 111c n\nJ()() lOO\nc...\n'-\n0 ..\n2CMI ~(I()\n0 2%\n.l\n§ 100 100\nz\n0 ()\nn I or 2\n~ ~ ''r ~I Or'7\n' llf 0 5%\nNu111bcr of Sl:f' 1n~ ...\nOhitributlon of Proplt' \\\\l thln ,\\ ~<\"-GA>UJ>'\\,\nh) ~urnb4:'rof~l'nin~'\\ l-:atC'n Jl'l'r 11..1) 0 9%\n100\":. 100•:.\nXO\"• .'. \" J\\O\".\n-=\nAf)ll. Af)•. l2o/o\n0\n!.I\nk::\n...\n.;o-.\nc... -'00 •\n20\". 20'\".\n0 l5 o/o\n......\n~ o• •\nIX 24 ;?4i - J I \\$ +I \"' ~ ~4 !>$ !tt h$\n1\\~C () C.lf'•)\nC '\"ii'\n5 or rmvc ~r'\\\n0 '\"'f\n1 ..$ Cf' I 11~''\n0 l''\nI :! ... erv1ng ...\n• Cl ~f\"'1n ...\n---\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 34,
+     "type": "multiple_choice",
+     "stem": "Among the people surveyed who eat 1 or 2 servings of fruits and JlnJ · c·crn,1111•ntlD oCJ::.c til' •fU \\'~~tlRb1t.' tJf·•rt\"' t t 1 ht.: f\\c lO\\\\ 'll11111\\.lrt l C •he f.:~uh' of.& ... Uf\\C,> tjl\\CM h) I ,<MIO rni:n .u1J 1,000 vegetables per day. of the men and of the women are in the '' ll lH~ ll .al>oul 1h1; 11111111'.;r ol 'c;f' 1tl ., u l lru11, .ua~ '~i:1;1 .1hh.\" c.ill:n pi;:r ti.s). \"llun1t.l'r S..r' F..11ll'n age- group 45-54 years. Which of the following is closest to the or I n~' p<'r r>\"~· h) C.t'ndl'r -1()(1 ~ ()C) •.; 0 \\f ~n total number of people in the age-group 45-54 years? -t",
+     "choices": [
+      "\\\\0111cn J()() lOO c... '-",
+      "2CMI ~(I() .l 0 625 § 100 100 z",
+      "n I or 2 ~ ~ ' 'r ~IOr'7 ' llf",
+      "500 Nu111bcr of Sl:f' 1 n~ ... Ohitributlon of Proplt' \\\\lthln ,\\ ~<\"-GA>UJ>'\\, h) ~urnb4:'rof~l'nin~'\\ l-:atC'n Jl'l'r 11..1) 375 0 100\":. 100•:. XO\"• .'. \" J\\O\". -= Af)ll. Af)• . 250 !.I 0 k:: ... .;o-. c... -'00 • 20\". 20'\". 125 0 ...... ~ o• • I X 24 ;?4i - J I \\ $ +I \"' ~ ~4 !>$ !tt h$ 1\\~C C.lf'• )",
+      "-.,c.,-, '\"ii' 5 or rmvc",
+      "'\"'f 1 ..$ Cr\\ I 11~''",
+      "l'' I :! -..erv1ng ...",
+      "(I ~f'\\ 1n ' ---"
+     ],
+     "raw_text": "~\nAmong the people surveyed who eat 1 or 2 servings of fruits and\nJlnJ · c·crn,1111•ntlD oCJ::.c til' •fU\n\\'~~tlRb1t.'\ntJf·•rt\"' t t\n1 ht.: f\\c lO\\\\ 'll11111\\.lrt l C •he f.:~uh' of.& ... Uf\\C,> tjl\\CM h) I ,<MIO rni:n .u1J 1,000\nvegetables per day. of the men and of the women are in the\n'' ll lH~ ll .al>oul 1h1; 11111111'.;r ol 'c;f' 1tl ., u l lru11, .ua~ '~i:1;1 .1hh.\" c.ill:n pi;:r ti.s).\n\"llun1t.l'r S..r' F..11ll'n age- group 45-54 years. Which of the following is closest to the\nor I n~' p<'r r>\"~· h) C.t'ndl'r\n-1()(1 ~ ()C)\n•.; 0\n\\f ~n total number of people in the age-group 45-54 years?\n-t\n• \\\\0111cn\nJ()() lOO\nc...\n'-\n0 ..\n2CMI ~(I()\n.l 0 625\n§ 100 100\nz\n0 ()\nn I or 2\n~ ~ ' 'r ~IOr'7\n' llf\n0 500\nNu111bcr of Sl:f' 1 n~ ...\nOhitributlon of Proplt' \\\\lthln ,\\ ~<\"-GA>UJ>'\\,\nh) ~urnb4:'rof~l'nin~'\\ l-:atC'n Jl'l'r 11..1)\n375\n0\n100\":. 100•:.\nXO\"• .'. \" J\\O\".\n-=\nAf)ll. Af)• .\n250\n!.I 0\nk::\n...\n.;o-.\nc... -'00 •\n20\". 20'\".\n125\n0\n......\n~ o• •\nI X 24 ;?4i - J I \\ $ +I \"' ~ ~4 !>$ !tt h$\n1\\~C ( ) C.lf'• )\nC -.,c.,-, '\"ii'\n5 or rmvc\n0 '\"'f\n1 ..$ Cr\\ I 11~''\n0 l''\nI :! -..erv1ng ...\n• (I ~f'\\ 1n '\n---\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 13,
+     "page": 35,
+     "type": "multiple_choice",
+     "stem": "",
+     "choices": [
+      "40 ,_ l\" ,_ J5 • '= -c.. ~ -c. ~",
+      "0 ... I• '- - ,_ ...",
+      "0 ... •",
+      ",_ !J ti 25 • ,_ ... ·- 1- ·- e.. I• ,_ c. I• 1- ' ~ 1- ,_ - - • • ,_ ··= 1 ~ I·= ' ~",
+      "1- ·-= = 1= -... .., f\" ,_ c ... .. 0 ,_ ,_ -",
+      "~o - ... - - - \\.. • ,_ 1 ~ 1- -",
+      "1- ·- - ,_ ~ ] . I ~ I= .~ ·- '- - I • .c. ,_ ·- 15 - - s: I,• ,_ 1- 1- - ,_ - -.. - - ~ ,_ 1-",
+      ",_ I• ,_ 1- '- ... '- '- :: .. -",
+      "1~ -~ -- z 10 • ,_ , 10 - ,=, ·= 1- = I ·- ,_ - '= ·~ I• ,_ 1- ' ~ '- ·- ·-",
+      "1- - ... '- - - ,_ = ·~ ·- ... • 1- ,_ • .... ,_ • -",
+      "5",
+      "1- ' ,_ - ,_ 1- ,,_ I• ,_ 1- I·• 1 ~ '= ·- 1- 1-",
+      "I 1 ~ 1~ '= =",
+      "0 'umb..\"'f n ~1 ' \" \"~n 1.: In a survey, 130 people were asked how many movies they had seen in the preceding year. Their responses varied from 0 to 30 movies. The graphs above show two different summaries of the same survey results. How many people responded that they had seen 11or12 movies?",
+      "10",
+      "12",
+      "15",
+      "20",
+      "23"
+     ],
+     "raw_text": "0 40\n,_\nl\" ,_\nJ5\n•\n'=\n-c.. ~ -c. ~\n0 0\n... I• '- -\n,_\n...\nc 0\n... •\n• ,_\n!J ti 25 • ,_\n... ·-\n1- ·-\ne.. I• ,_ c.\nI• 1- ' ~ 1-\n,_ -\n- • • ,_ ··= 1 ~ I·= ' ~\n• 1- ·-= = 1=\n-...\n.., f\" ,_ c ...\n.. 0 ,_ ,_ -\n• ~o\n- ... - - -\n\\.. • ,_ 1 ~ 1- -\n• 1- ·-\n- ,_ ~\n] . I ~ I= .~ ·- '- -\nI • .c.\n,_ ·-\n15 - -\ns: I,• ,_ 1- 1-\n- ,_ - -.. -\n- ~ ,_ 1-\n• ,_\nI• ,_ 1- '- ... '- '-\n:: .. -\n• 1~ -~ --\nz 10 • ,_\n, 10 - ,=,\n·= 1- = I ·-\n,_ - '=\n·~\nI• ,_ 1- ' ~ '-\n·- ·-\n• 1- - ... '- - -\n,_ = ·~ ·-\n... • 1- ,_ • ....\n,_ • -\n• - - - -\n5\n• '- • •• - 1-\n' ,_ -\n,_ 1- ,,_ I• ,_ 1- I·•\n1 ~ '=\n·- 1- 1-\n• '-\n-\nI 1 ~ 1~ '= =\n0 0\n'umb..\"'f n ~1 ' \" \"~n\n1.:\nIn a survey, 130 people were asked how many movies they had seen in the preceding year. Their responses varied from 0 to 30 movies.\nThe graphs above show two different summaries of the same survey results. How many people responded that they had seen 11or12\nmovies?\n0 10\n0 12\n0 15\n0 20\n0 23\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 14,
+     "page": 36,
+     "type": "multiple_choice",
+     "stem": "Rctati\\ Frtqucnc)' Relari, c Frcc1uenc)' Distribution of Data et 1J Di5tribution of Dara t B 40'Yo 40%------- - 20%-r---.---f ~lo 0% ----~--~---- '",
+     "choices": [
+      "10 20 30 40 o 10 20 30 40 \\'alu \\'alue The relative frequency distributions of the values in data set A and the values in data set B are shown in the two histograms, respectively, where each interval contains values that are greater than or equal to the left endpoint and less than the right endpoint. The number of values in A is ~ of the number of values in B. If data set C consists of the values in A and the values in B, which of the following histograms shows the relative frequency distribution of the values in C? 0 4()G,' ')J\\G I 2001. ... v - • ' 0 I• ' ,. - - - 00'. 00 0 ~·",
+      "_o 10 30 40 0 10 20 30 40 0 10 20 30 40 \\'3Juc \\ luc Valu -tm. 0 ~~ .",
+      "2~'o • - 00'. ~I ' '",
+      "_o 10 30 .io 0 10 20 30 -10 \\'aluc \\11lue",
+      "A",
+      "B",
+      "c",
+      "D",
+      "E"
+     ],
+     "raw_text": "~\nRctati\\ Frtqucnc)' Relari, c Frcc1uenc)'\nDistribution of Data et 1J Di5tribution of Dara t B\n40'Yo 40%-------\n- 20%-r---.---f\n~lo 0% ----~--~----\n'\n0 10 20 30 40 o 10 20 30 40\n\\'alu \\'alue\nThe relative frequency distributions of the values in data set A and the values in data set B are shown in the two histograms,\nrespectively, where each interval contains values that are greater than or equal to the left endpoint and less than the right endpoint. The\nnumber of values in A is ~ of the number of values in B. If data set C consists of the values in A and the values in B, which of the\nfollowing histograms shows the relative frequency distribution of the values in C?\n0\n4()G,'\n')J\\G I\n2001. ... v - • '\n0\nI•\n'\n,. - - -\n00'. 00\n0\n~·\no _o\n10 30 40 0 10 20 30 40 0 10 20 30 40\n\\'3Juc \\ luc Valu\n-tm. 0\n~~\n.\n• 2~'o •\n-\n00'. ~I '\n'\no _o\n10 30 .io 0 10 20 30 -10\n\\'aluc \\11lue\nO A\nO B\no c\nO D\nO E\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 15,
+     "page": 37,
+     "type": "multiple_choice",
+     "stem": "Di tribution of Prot in mount JO..,....-~~~~~~~~~~~~~- 6-+-~~~~~~~~ 4-- ::::: 7 ....... o..._~..._~-+-~---~ ~-+~--+~----4",
+     "choices": [
+      "5 10 15 20 25 30 35 t11nbcr of Gran1 Protein per Bar ot~ For each of 20 brands of protein bars, the number of grams of protein per bar was rounded to the nearest gram and recorded. The histogram shows the frequency distribution of the recorded numbers of grams of protein per bar for the 20 brands, where each interval shown includes its left endpoint and excludes its right endpoint. Based on the histogram, which of the following could be the average (arithmetic mean) and the median, respectively, of the recorded numbers of grams of protein per bar for the 20 brands?",
+      "16 and 21",
+      "18 and 17",
+      "19 and 19",
+      "21 and22",
+      "23and21"
+     ],
+     "raw_text": "Di tribution of Prot in mount\nJO..,....-~~~~~~~~~~~~~-\n6-+-~~~~~~~~\n4--\n:::::\n7\n.......\no..._~..._~-+-~---~ ~-+~--+~----4\n0 5 10 15 20 25 30 35\nt11nbcr of Gran1 Protein per Bar\not~\nFor each of 20 brands of protein bars, the number of grams of protein per bar was rounded to the nearest gram and recorded. The\nhistogram shows the frequency distribution of the recorded numbers of grams of protein per bar for the 20 brands, where each interval\nshown includes its left endpoint and excludes its right endpoint. Based on the histogram, which of the following could be the average\n(arithmetic mean) and the median, respectively, of the recorded numbers of grams of protein per bar for the 20 brands?\nO 16 and 21\nO 18 and 17\nO 19 and 19\n0 21 and22\n0 23and21\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "group": "5.1.3",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 1,
+     "page": 38,
+     "type": "multiple_choice",
+     "stem": "If 75 percent of the United States foreign aid to the Middle East in 1994 was spent for economic aid and 25 percent was spent for military aid, approximately how many billion dollars was spent for United . · pendi1 ror",
+     "choices": [
+      "lat~ economic aid to the Middle East that year?",
+      "i ~ id b~· RtgiOO. 1994 11",
+      "1.5 L· ·in 1\\ ia • m nca",
+      "2.0",
+      "3.6",
+      "4.6 .;\\frica",
+      "6.1 Ru: ia and -iilllip f. em Eur, ·r; t I: Sl3billi n I ·11 I Ct illO"
+     ],
+     "raw_text": "If 75 percent of the United States foreign aid to the Middle East in\n1994 was spent for economic aid and 25 percent was spent for\nmilitary aid, approximately how many billion dollars was spent for\nUnited . · pendi1 ror\n· lat~\neconomic aid to the Middle East that year?\no i ~ id b~· RtgiOO. 1994\n11\n0 1.5\nL· ·in\n1\\ ia\n•\nm nca\n0 2.0\n0 3.6\n0 4.6\n.;\\frica\n0 6.1\nRu: ia and\n-iilllip\nf. em Eur,\n·r; t I: Sl3billi n\n( I ·11 I Ct\nillO\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 39,
+     "type": "multiple_choice",
+     "stem": "The ratio of the amount of foreign aid spent in Africa to the amount spent in Russia and Eastern Europe was closest to United • · pendi1 ror",
+     "choices": [
+      "lat~",
+      "1 to2",
+      "i RtgiOO. 1994 11 ~ id b~·",
+      "2to3 L· ·in 1\\ ia • m nca",
+      "2to5",
+      "3 to4",
+      "3 to 10 .;\\frica __ ..___ l ~ 0 Ru: ia and .. -; f. em Eur, ·r; t I: Sl3billi n I ·11 I Ct illO"
+     ],
+     "raw_text": "The ratio of the amount of foreign aid spent in Africa to the\namount spent in Russia and Eastern Europe was closest to\nUnited • · pendi1 ror\n· lat~\nO 1 to2\no i RtgiOO. 1994\n11 ~ id b~·\nO 2to3\nL· ·in\n1\\ ia\n•\nm nca\nO 2to5\nO 3 to4\nO 3 to 10\n.;\\frica\n__\n..___ l ~\n0\nRu: ia and ..\n-;\nf. em Eur,\n·r; t I: Sl3billi n\n( I ·11 I Ct\nillO\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 40,
+     "type": "multiple_choice",
+     "stem": "-fa If United States foreign aid was approximately of 1 percent of the federal budget for 1994, then the federal budget was approximately how many billion dollars? United . · pendi1 ror",
+     "choices": [
+      "lat~",
+      "i ~id b~· RtgiOO. 1994 11",
+      "140 L· ·in 1\\ ia",
+      "1,170 • m nca",
+      "1,310",
+      "1,370 .;\\frica __",
+      "1,440 ..___ l~ 0 Ru: ia and .. -; f. em Eur, ·r; t I: Sl3billi n I ·11 I Ct illO"
+     ],
+     "raw_text": "-fa\nIf United States foreign aid was approximately of 1 percent of\nthe federal budget for 1994, then the federal budget was\napproximately how many billion dollars?\nUnited . · pendi1 ror\n· lat~\no i ~id b~· RtgiOO. 1994\n11\n0 140\nL· ·in 1\\ ia\n0 1,170\n•\nm nca\n0 1,310\n0 1,370\n.;\\frica\n__\n0 1,440\n..___ l~\n0\nRu: ia and ..\n-;\nf. em Eur,\n·r; t I: Sl3billi n\n( I ·11 I Ct\nillO\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 4,
+     "page": 41,
+     "type": "multiple_choice",
+     "stem": "If the annual commercial energy usage for lighting is w units of nnuAI R • idcntilll aod c•m1n r i I energy, which of the following is closest to the annual commercial in .ii,. al or\\.' Et1erg~· ou11tr~ b~ • energy usage for refrigeration, in the same units of energy? R ~id •oti I Co l111g 5°~ 01npl1t r-; I~~ 0.03w 0 l1• 1l1t;n • <> Vo Other .., I Refiigcration o.1 - .1 0 0.14w 0 p coo Jin I O~• 0.26w 0 \\ 'rtter h n•ing .3 ~~ •",
+     "choices": [
+      "h tang p",
+      "0.35w iul um1ne~",
+      "0.42w ~l. i l1tin \\\\'ater hc:1ti11g ri •er; ti n ~R p.lL~ hc.ltin ' __......_ ...___L...,...-'-- p.. c lin , t:"
+     ],
+     "raw_text": "If the annual commercial energy usage for lighting is w units of\nnnuAI R • idcntilll aod c•m1n r i I\nenergy, which of the following is closest to the annual commercial\nin .ii,. al or\\.'\nEt1erg~· ou11tr~ b~\n•\nenergy usage for refrigeration, in the same units of energy?\nR ~id •oti I\nCo l111g 5°~\n( 01npl1t r-; I~~\n0.03w\n0\nl1• 1l1t;n • <> Vo\nOther\n.., I Refiigcration\no.1\n- .1 0\n0.14w\n0\np coo Jin\nI O~•\n0.26w\n0\n\\ 'rtter h n•ing\n.3 ~~\n•\n• h tang\np\n0 0.35w\niul\num1ne~\n0 0.42w\n~l. i l1tin\n\\\\'ater hc:1ti11g\nri •er; ti n\n~R\np.lL~ hc.ltin ' __......_ ...___L...,...-'-- p.. c lin ,\nt:\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 5,
+     "page": 42,
+     "type": "multiple_choice",
+     "stem": "The ratio of the total annual residential energy usage to the total nnuAI R • idcntilll aod c•m1n r i I annual commercial energy usage is x to y. Which of the following in .ii,. al or\\.' Et1erg~· ou11tr~ b~ • represents the fraction of the total annual energy usage, both R •oti I ~id residential and commercial, that is for lighting? 01npl1t r-; I~~ Co l111g 5°~ -1n-'\"\".,......,,_~ l l1 t; n • <> Vo 1•1 x+y Other:_,, 0 .., I o\" Refiigcration 6x+29y - .1 0 x+y 0 (100)(6x+29y) 6x+29y 0 (35)(x+y) iul um1ne~ 6x+29y 0 (lOO)(x+y) (100)(6x+29y) ~l.i l1tin 0 x+y \\\\'ater hc:1ti11g ri •er; ti n ~R p.lL~ hc.ltin ' __......_ ...___L...,...-'-- p.. c lin , t:",
+     "choices": [],
+     "raw_text": "The ratio of the total annual residential energy usage to the total\nnnuAI R • idcntilll aod c•m1n r i I\nannual commercial energy usage is x to y. Which of the following\nin .ii,. al or\\.'\nEt1erg~· ou11tr~ b~\n•\nrepresents the fraction of the total annual energy usage, both\nR •oti I\n~id\nresidential and commercial, that is for lighting?\n( 01npl1t r-; I~~ Co l111g 5°~\n-1n-'\"\".,......,,_~ l l1 t; n • <> Vo\n1•1\nx+y\nOther:_,, 0\n.., I o\" Refiigcration 6x+29y\n- .1 0\nx+y\n0\n(100)(6x+29y)\n6x+29y\n0\n(35)(x+y)\niul\num1ne~\n6x+29y\n0\n(lOO)(x+y)\n(100)(6x+29y)\n~l.i l1tin\n0\nx+y\n\\\\'ater hc:1ti11g\nri •er; ti n\n~R\np.lL~ hc.ltin ' __......_ ...___L...,...-'-- p.. c lin ,\nt:\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 6,
+     "page": 43,
+     "type": "multiple_choice",
+     "stem": "The annual commercial energy usage for space cooling is nnuAI R • idcntilll aod c•m1n r i I approximately what percent less than the annual commercial in .ii,. al or\\.' Et1erg~· ou11tr~ b~ • energy usage for space heating? R •oti I ~id 01npl1t r-; I~~ Co l111g 5°~",
+     "choices": [
+      "6% -1n-'\"\".,......,,_~ l l1 t; n • <> Vo 1•1 Other:_,, .., I o\" Refiigcration - .1 0",
+      "22o/o",
+      "32o/o",
+      "39o/o iul um1ne~",
+      "46o/o ~l.i l1tin \\\\'ater hc:1ti11g ri •er; ti n ~R p.lL~ hc.ltin ' __......_ ...___L...,...-'-- p.. c lin , t:"
+     ],
+     "raw_text": "The annual commercial energy usage for space cooling is\nnnuAI R • idcntilll aod c•m1n r i I\napproximately what percent less than the annual commercial\nin .ii,. al or\\.'\nEt1erg~· ou11tr~ b~\n•\nenergy usage for space heating?\nR •oti I\n~id\n( 01npl1t r-; I~~ Co l111g 5°~\n0 6%\n-1n-'\"\".,......,,_~ l l1 t; n • <> Vo\n1•1\nOther:_,,\n.., I o\" Refiigcration\n- .1 0\n0 22o/o\n0 32o/o\n0 39o/o\niul\num1ne~\n0 46o/o\n~l.i l1tin\n\\\\'ater hc:1ti11g\nri •er; ti n\n~R\np.lL~ hc.ltin ' __......_ ...___L...,...-'-- p.. c lin ,\nt:\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 7,
+     "page": 44,
+     "type": "multiple_choice",
+     "stem": "If.!. of the revenue from the sale of jazz recordings was from the 2 Music Store M's Revenue from the sale of vocal jazz recordings, then revenue from vocal jazz Sale of Musical Rttordin~ 1994 recordings was approximately what fraction of revenue from all vocal recordings? 01hcr Classical Vocal 1 14%",
+     "choices": [
+      "-5 39°/o 32°/o Jazz 1 16% -4 0 Instrumental 1 Rock -3 0 61o/o 30o/o Country 2 -5 0",
+      "Total Revenue: $930 .. 000 2"
+     ],
+     "raw_text": "If.!. of the revenue from the sale of jazz recordings was from the\n2\nMusic Store M's Revenue from the\nsale of vocal jazz recordings, then revenue from vocal jazz\nSale of Musical Rttordin~ 1994\nrecordings was approximately what fraction of revenue from all\nvocal recordings?\n01hcr\nClassical Vocal\n1\n14%\n0 -5\n39°/o\n32°/o\nJazz\n1\n16% -4\n0\nInstrumental\n1\nRock -3\n0\n61o/o\n30o/o\nCountry\n2\n-5\n0\n0 .!.\nTotal Revenue: $930 .. 000\n2\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 45,
+     "type": "multiple_choice",
+     "stem": "The graphs shown are drawn to scale. Which of the following is Music Store M's Revenue from the closest to the degree measure of the central angle of the sector that Sale of Musical Rttordin~ 1994 represents the category labeled \"Other\"? 40 01hcr 0 Classical Vocal 14% 39°/o 32°/o 45 0 Jazz 16% 50 0 Instrumental Rock 61o/o 55 0 30o/o Country 60 0 Total Revenue: $930 .. 000",
+     "choices": [],
+     "raw_text": "The graphs shown are drawn to scale. Which of the following is\nMusic Store M's Revenue from the\nclosest to the degree measure of the central angle of the sector that\nSale of Musical Rttordin~ 1994\nrepresents the category labeled \"Other\"?\n40\n01hcr 0\nClassical Vocal\n14%\n39°/o\n32°/o 45\n0\nJazz\n16%\n50\n0\nInstrumental\nRock\n61o/o\n55\n0\n30o/o\nCountry\n60\n0\nTotal Revenue: $930 .. 000\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 46,
+     "type": "multiple_choice",
+     "stem": "If in 1995 revenue from the sale of classical music recordings was Music Store M's Revenue from the .!. of its 1994 value while revenue from the sale of all other 2 Sale of Musical Rttordin~ 1994 recordings shown was the same as in 1994, approximately what percent of the total 1995 revenue was from the sale of classical 01hcr music recordings? Classical Vocal 14% 39°/o 32°/o Jazz 12% 0 16% 16% 0 Instrumental Rock 61o/o 30o/o 19% 0 Country 24% 0 Total Revenue: $930 .. 000",
+     "choices": [
+      "28%"
+     ],
+     "raw_text": "If in 1995 revenue from the sale of classical music recordings was\nMusic Store M's Revenue from the\n.!. of its 1994 value while revenue from the sale of all other\n2\nSale of Musical Rttordin~ 1994\nrecordings shown was the same as in 1994, approximately what\npercent of the total 1995 revenue was from the sale of classical\n01hcr\nmusic recordings?\nClassical Vocal\n14%\n39°/o\n32°/o\nJazz 12%\n0\n16%\n16%\n0\nInstrumental\nRock\n61o/o\n30o/o 19%\n0\nCountry\n24%\n0\nTotal Revenue: $930 .. 000\n0 28%\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 10,
+     "page": 47,
+     "type": "multiple_choice",
+     "stem": "If 250 employees in administration were transferred from Site II to > .. DIS I RIBUTION OF 0.fPLOYEE:S OF CO~tPANY Site I and no other changes in employment occurred, approximately what percent of the employees at Site I would work Site I in administration? Resc::.t.rch Production S°/o 7S9A",
+     "choices": [
+      "26o/o Adminisa3tion",
+      "33o/o Total: 760 Empl~·ccs",
+      "40o/o",
+      "49o/o Site II Adm ini.str:Jrlon",
+      "53o/o Tomi: 1.530 Emplo)r·ccs Note; Each a11pl~·cc ofComp:1fl}~ y,,-orb atone of the sites in one ofthe dace depa••1••c1••Ssb0\\\\U. t\\\\-O"
+     ],
+     "raw_text": "~ •\nIf 250 employees in administration were transferred from Site II to\n> ..\nDIS I RIBUTION OF 0.fPLOYEE:S OF CO~tPANY\nSite I and no other changes in employment occurred,\napproximately what percent of the employees at Site I would work\nSite I\nin administration?\nResc::.t.rch Production\nS°/o 7S9A\n0 26o/o\nAdminisa3tion\n0 33o/o\nTotal: 760 Empl~·ccs\n0 40o/o\n0 49o/o\nSite II\nAdm ini.str:Jrlon\n0 53o/o\nTomi: 1.530 Emplo)r·ccs\nNote; Each a11pl~·cc ofComp:1fl}~ y,,-orb atone of the\nsites in one ofthe dace depa••1••c1••Ssb0\\\\U.\nt\\\\-O\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 11,
+     "page": 48,
+     "type": "multiple_choice",
+     "stem": "The ratio of the number of production workers at Site I to the > .. DIS I RIBUTION OF 0.fPLOYEE:S OF CO~tPANY number of production workers at Site II is mostly equal to Site I O 2to5 Resc::.t.rch Production",
+     "choices": [
+      "4to5 S°/o 7S9A Adminisa3tion O 5to2 Total: 760 Empl~·ccs",
+      "5to3",
+      "5to4 Site II Adm ini.str:Jrlon Tomi: 1.530 Emplo)r·ccs Note; Each a11pl~·cc ofComp:1fl}~ y,,-orb atone of the sites in one ofthe dace depa••1••c1••Ssb0\\\\'IL t\\\\-O"
+     ],
+     "raw_text": "The ratio of the number of production workers at Site I to the\n> ..\nDIS I RIBUTION OF 0.fPLOYEE:S OF CO~tPANY\nnumber of production workers at Site II is mostly equal to\nSite I O 2to5\nResc::.t.rch Production\nO 4to5\nS°/o 7S9A\nAdminisa3tion O 5to2\nTotal: 760 Empl~·ccs\nO 5to3\nO 5to4\nSite II\nAdm ini.str:Jrlon\nTomi: 1.530 Emplo)r·ccs\nNote; Each a11pl~·cc ofComp:1fl}~ y,,-orb atone of the\nsites in one ofthe dace depa••1••c1••Ssb0\\\\'IL\nt\\\\-O\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 49,
+     "type": "multiple_choice",
+     "stem": "At Site II, if the average (arithmetic mean) salaries in production, > .. DIS I RIBUTION OF 0.fPLOYEE:S OF CO~tPANY administration, and research are x, y, and z dollars, respectively, what is the average salary, in dollars, of all employees at Site II? Site I",
+     "choices": [
+      "(x+y+z) Resc::.t.rch Production 3 S°/o 7S9A",
+      "0.3x + 0.3y + 0.4z Adminisa3tion",
+      "(0.3x+0.3y+0.4z) Total: 760 Empl~·ccs 3",
+      "(0.3x+0.3y+0.4z) 1530 Site II Adm ini.str:Jrlon",
+      "(0.3)(1530)x + (0.3)(1530)y + (0.4)(1530)z Tomi: 1.530 Emplo)r·ccs Note; Each a11pl~·cc ofComp:1fl}~ y,,-orb atone of the sites in one ofthe dace depa••1••c1••Ssb0\\\\'IL t\\\\-O"
+     ],
+     "raw_text": "At Site II, if the average (arithmetic mean) salaries in production,\n> ..\nDIS I RIBUTION OF 0.fPLOYEE:S OF CO~tPANY\nadministration, and research are x, y, and z dollars, respectively,\nwhat is the average salary, in dollars, of all employees at Site II?\nSite I\nO (x+y+z)\nResc::.t.rch Production\n3\nS°/o 7S9A\nO 0.3x + 0.3y + 0.4z\nAdminisa3tion\nO (0.3x+0.3y+0.4z)\nTotal: 760 Empl~·ccs\n3\nO (0.3x+0.3y+0.4z)\n1530\nSite II\nAdm ini.str:Jrlon\no (0.3)(1530)x + (0.3)(1530)y + (0.4)(1530)z\nTomi: 1.530 Emplo)r·ccs\nNote; Each a11pl~·cc ofComp:1fl}~ y,,-orb atone of the\nsites in one ofthe dace depa••1••c1••Ssb0\\\\'IL\nt\\\\-O\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 13,
+     "page": 50,
+     "type": "multiple_choice",
+     "stem": "For how many of the types of transportation in the graphs was the ...",
+     "choices": [
+      "·~4' number of ton-miles transported in 1991 more than 4 times the '\"' number transported in 1941? r11 hue 2~ . • ... lru",
+      "One 2<,v• R.D1'\" It 11\" II) fM•• \" 7",
+      "Two J ,,, I: 11 h11lu\"n tc•n 11111 • J ,,, I : 2. r. h1ll14 n t• n mil •",
+      "hln•n11lc 1 \\lllC I• n llf flc asrhl 111•1\\.Cd •141 nulc.",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "raw_text": "For how many of the types of transportation in the graphs was the\n...\n· ·~4' number of ton-miles transported in 1991 more than 4 times the\n'\"'\n)\nnumber transported in 1941?\nr11 hue\n2~ .\n•\n...\nlru\nO One\n2<,v•\nR.D1'\" It\n11\" II)\nfM••\n\" 7\nO Two\nJ ,,, I: 11 h11lu\"n tc•n 11111 • J ,,, I : 2. r. h1ll14 n t• n mil •\n• hln•n11lc 1 \\lllC I• n llf flc asrhl 111•1\\.Cd •141 nulc.\n0 Three\nO Four\nO Five\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 14,
+     "page": 51,
+     "type": "multiple_choice",
+     "stem": "If the total number of ton-miles that were transported increased at ...",
+     "choices": [
+      "·~4 ' a constant rate from 1941 to 1991 approximately what was the '\"' total number of ton-miles that were transported in 1986? r11 hue 2~ . • ... lru",
+      "1,870 billion 2<,v• R.D1'\" It 11\" II) fM•• \" 7",
+      "2,080 billion J ,,, I: 11 h11lu\"n tc•n 11111 • J ,,, I : 2. r. h1ll14 n t• n mil •",
+      "hln•n11lc 1 \\lllC I• n llf flc asrhl 111•1\\.Cd •141 nulc.",
+      "2,470 billion",
+      "2 ,680 billion",
+      "2,850billion"
+     ],
+     "raw_text": "~\nIf the total number of ton-miles that were transported increased at\n...\n· ·~4 ' a constant rate from 1941 to 1991 approximately what was the\n'\"'\n)\ntotal number of ton-miles that were transported in 1986?\nr11 hue\n2~ .\n•\n...\nlru\nO 1,870 billion\n2<,v•\nR.D1'\" It\n11\" II)\nfM••\n\" 7\nO 2,080 billion\nJ ,,, I: 11 h11lu\"n tc•n 11111 • J ,,, I : 2. r. h1ll14 n t• n mil •\n• hln•n11lc 1 \\lllC I• n llf flc asrhl 111•1\\.Cd •141 nulc.\nO 2,470 billion\nO 2 ,680 billion\nO 2,850billion\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 15,
+     "page": 52,
+     "type": "multiple_choice",
+     "stem": "From 1941 to 1991, approximately what was the percent increase ...",
+     "choices": [
+      "·~4' in the number of ton-miles transported by railway? '\"' r11 hue 2~ .",
+      "25o/o • ... lru 2<,v• R.D1'\" It 11\" II) fM•• \" 7 0 50o/o J ,,, I: 11 h11lu\"n tc•n 11111 • J ,,, I : 2. r. h1ll14 n t• n mil •",
+      "hln•n11lc 1 \\lllC I• n llf flc asrhl 111•1\\.Cd •141 nulc.",
+      "lOOo/o",
+      "200o/o",
+      "250o/o"
+     ],
+     "raw_text": "From 1941 to 1991, approximately what was the percent increase\n...\n· ·~4' in the number of ton-miles transported by railway?\n'\"'\n)\nr11 hue\n2~ .\n0 25o/o\n•\n...\nlru\n2<,v•\nR.D1'\" It\n11\" II)\nfM••\n\" 7 0 50o/o\nJ ,,, I: 11 h11lu\"n tc•n 11111 • J ,,, I : 2. r. h1ll14 n t• n mil •\n• hln•n11lc 1 \\lllC I• n llf flc asrhl 111•1\\.Cd •141 nulc.\n0 lOOo/o\n0 200o/o\n0 250o/o\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "5.1.4",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 1,
+     "page": 53,
+     "type": "multiple_choice",
+     "stem": "For which of the first five years shown was the total annual per 1\\ nn uul Per 'u1>llu C.011,ufll(lllon uf f.i\\l' l'ooJ, In th l lnilcd ~tutc' f11r ~ t•ll 1 C'll'c1 ' cur' capita consumption of coffee and ice cream combined closest to 120 120 the annual per capita consumption of poultry? ... 11 fl 11 fl ,_ / • ' 0 1920 I (lf> ..,;:::::: I O<l / - / ~ l)() - -",
+     "choices": [
+      "1930 (I -, ,_ 1- ,_ F re.,\":'\\ 11 ' r.:gc1 b I '~ .1 . \"\"'.:) l.,llUhl)' () 7ll ~",
+      "0 1940 I ·~ - ~ 1- c otlce g_ 1- - ~ - - ~ I 1.: t: c re.un l>{I ,_ --",
+      "l hi:csc .t:: / :u 1- • ·- = 0 1950 -- - - - -- - - ---- 'J (I ' ::; - / I · = / -u 40 40",
+      "1960 / 1() Jll • = ... - = ~ - ---,g--:;.... ~ ---g- n - -... --o = & - - ,. -~ - - -- -- I ·~ ..._\" - - 1 Cl - - 10 ,._o:.-·-",
+      "(I 0",
+      "1920 19 Cl 1940 1 I I ''7<> 1 <> 'l'(l <J ,() '(I J 9<>0 '\\: 1r"
+     ],
+     "raw_text": "For which of the first five years shown was the total annual per\n1\\ nn uul Per ( 'u1>llu C.011,ufll(lllon uf f.i\\l' l'ooJ,\nIn th l lnilcd ~tutc' f11r ~ t•ll 1 C'll'c1 ' cur'\ncapita consumption of coffee and ice cream combined closest to\n120 120\nthe annual per capita consumption of poultry?\n...\n11 fl 11 fl\n,_\n/\n•\n' 0 1920\nI (lf> ..,;:::::: I O<l\n/ - /\n~\nl)()\n- -\n0 1930\n(I\n-, ,_ 1-\n,_ F re.,\":'\\ 11 ' r.:gc1 b I '~\n.1 .\n\"\"'.:) l.,llUhl)' ()\n7ll ~\nc 0 1940\nI ·~\n-\n~ 1- c\notlce\ng_ 1- -\n~ - - ~\nI 1.: t: c re.un\nl>{I ,_\n--\n• l hi:csc\n.t:: /\n:u 1- •\n·- = 0 1950\n-- - - - -- - - ----\n'J (I\n'\n::; -\n/\nI · =\n/\n-u\n40 40\n0 1960\n/\n1() Jll\n•\n=\n... - =\n~\n- ---,g--:;....\n~ ---g-\nn - -... --o = &\n- -\n,. -~ -\n- -- --\nI ·~ ..._\" - -\n1 Cl - -\n10\n,._o:.-·-\n• • • • • • • •\n(I 0\n• • • • •\n' ' '\n1920 19 Cl 1940 1 I I ''7<> 1 <>\n'l'(l <J ,() '(I J 9<>0\n'\\: 1r\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 54,
+     "type": "multiple_choice",
+     "stem": "The population of the United States was approximately 106 1\\ nn uul Per 'u1>llu C.011,ufll(lllon uf f.i\\l' l'ooJ, In th l lnilcd ~tutc' f11r ~ t•ll 1 C'll'c1 ' cur' million in 1920 and approximately 249 million in 1990. Based on 120 120 these population estimates, approximately how many million ... 11 fl 11 fl ,_ pounds greater was the total annual consumption of cheese in 1990 / • ' I (lf> ..,;:::::: I O<l than in 1920? / - / ~ l)() - -",
+     "choices": [
+      "1,000 (I -, ,_ 1- ,_ F re.,\":'\\ 11 ' r.:gc1 b I '~ .1 . \"\"'.:) l.,llUhl)' () 7ll ~ c I ·~ - 0 2,000 ~ 1- c otlce g_ 1- - ~ - - ~ I 1.: t: c re.un l>{I ,_ --",
+      "l hi:csc .t:: / :u 1- • ·- -- - - - -- - - ---- =",
+      "4,000 'J (I ' ::; - / I · = / -u 40 40 / 0 6,000 1() Jll • = ... - = ~ - ---,g--:;.... 0 8,000 ~ ---g- n - -... --o = & - - ,. -~ - - -- -- I ·~ ..._\" - - 1 Cl - - 10 ,._o:.-·-",
+      "(I 0",
+      "1920 19 Cl 1940 1 I I ''7<> 1 <> 'l'(l <J ,() '(I J 9<>0 '\\: 1r"
+     ],
+     "raw_text": "The population of the United States was approximately 106\n1\\ nn uul Per ( 'u1>llu C.011,ufll(lllon uf f.i\\l' l'ooJ,\nIn th l lnilcd ~tutc' f11r ~ t•ll 1 C'll'c1 ' cur'\nmillion in 1920 and approximately 249 million in 1990. Based on\n120 120\nthese population estimates, approximately how many million\n...\n11 fl 11 fl\n,_ pounds greater was the total annual consumption of cheese in 1990\n/\n•\n'\nI (lf> ..,;:::::: I O<l\nthan in 1920?\n/ - /\n~\nl)()\n- -\n0 1,000\n(I\n-, ,_ 1-\n,_ F re.,\":'\\ 11 ' r.:gc1 b I '~\n.1 .\n\"\"'.:) l.,llUhl)' ()\n7ll ~\nc\nI ·~\n- 0 2,000\n~ 1- c\notlce\ng_ 1- -\n~ - - ~\nI 1.: t: c re.un\nl>{I ,_\n--\n• l hi:csc\n.t:: /\n:u 1- •\n·- -- - - - -- - - ---- =\n0 4,000\n'J (I\n'\n::; -\n/\nI · =\n/\n-u\n40 40\n/ 0 6,000\n1() Jll\n•\n=\n... - =\n~\n- ---,g--:;.... 0 8,000\n~ ---g-\nn - -... --o = &\n- -\n,. -~ -\n- -- --\nI ·~ ..._\" - -\n1 Cl - -\n10\n,._o:.-·-\n• • • • • • • •\n(I 0\n• • • • •\n' ' '\n1920 19 Cl 1940 1 I I ''7<> 1 <>\n'l'(l <J ,() '(I J 9<>0\n'\\: 1r\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 55,
+     "type": "multiple_choice",
+     "stem": "Let a, b , and c represent the ranges of the annual per capita 1\\ nnuul Per 'u1>llu C.011,ufll(lllon uf f.i\\l' l'ooJ, In th l lnilcd ~tutc' f11r ~ t•ll 1 C'lt.<c1 ' cur' consumption of fresh vegetables, poultry, and ice cream, 120 120 respectively, for the eight years shown. Which of the following ... 11 fl 11 fl ,_ statements is true? / • ' I (lf> ..,;:::::: I O<l / - / ~ O a>b>c l)() - - (I -, ,_ 1- O a>c>b ,_ F re.,\":'\\ 11 ' r.:gc1 b I '~ .1 . \"\"'.:) l.,llUhl)' () 7ll ~ c I ·~ - ~ 1- c otlce g_ 1- - ~ - - ~ I 1.: t: c re.un l>{I ,_ O b>a>c --",
+     "choices": [
+      "l hi:csc .t:: / :u 1- • ·- -- - - - -- - - ---- = 'J (I ' ::; - / I · = / O b>c>a -u 40 40 / 1() Jll",
+      "O c>a>b = ... - = ~ - ---,g--:;.... ~ --- g- n - -... --o = & - - ,. -~ - - -- -- I ·~ ..._\" - - 1 Cl - - 10 ,._o:.-·-",
+      "(I 0",
+      "1920 19 Cl 1940 1 I I ''7<> 1 <> 'l'(l <J ,() '(I J 9<>0 '\\: 1r"
+     ],
+     "raw_text": "Let a, b , and c represent the ranges of the annual per capita\n1\\ nnuul Per ( 'u1>llu C.011,ufll(lllon uf f.i\\l' l'ooJ,\nIn th l lnilcd ~tutc' f11r ~ t•ll 1 C'lt.<c1 ' cur'\nconsumption of fresh vegetables, poultry, and ice cream,\n120 120\nrespectively, for the eight years shown. Which of the following\n...\n11 fl 11 fl\n,_ statements is true?\n/\n•\n'\nI (lf> ..,;:::::: I O<l\n/ - /\n~ O a>b>c\nl)()\n- -\n(I\n-, ,_ 1- O a>c>b\n,_ F re.,\":'\\ 11 ' r.:gc1 b I '~\n.1 .\n\"\"'.:) l.,llUhl)' ()\n7ll ~\nc\nI ·~\n-\n~ 1- c\notlce\ng_ 1- -\n~ - - ~\nI 1.: t: c re.un\nl>{I ,_ O b>a>c\n--\n• l hi:csc\n.t:: /\n:u 1- •\n·- -- - - - -- - - ---- =\n'J (I\n'\n::; -\n/\nI · =\n/ O b>c>a\n-u\n40 40\n/\n1() Jll\n• O c>a>b\n=\n... - =\n~\n- ---,g--:;....\n~ --- g-\nn - -... --o = &\n- -\n,. -~ -\n- -- --\nI ·~ ..._\" - -\n1 Cl - -\n10\n,._o:.-·-\n• • • • • • • •\n(I 0\n• • • • •\n' ' '\n1920 19 Cl 1940 1 I I ''7<> 1 <>\n'l'(l <J ,() '(I J 9<>0\n'\\: 1r\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 4,
+     "page": 56,
+     "type": "multiple_choice",
+     "stem": "In 1985 the median income of families headed by people with high Jediian Incomes of Families HeBd ~d by People '~Ith Different Levels of Education school diplomas as a fraction of the median income of families •H-f·t--t-+·H-t-+~ -t+ • - - headed by people with graduate degrees was closest to which of ..... ...._.._.__-t.. _ .. sso.ooo sso.ooo-.,_.~ -±.. r; 1: - -,:f ·~ ... the following? :l: '- 1-·· 70.000·.. ... '-t-++ 70.000 -t-: '· -~ L j~ I /~_.... v I ,...._.... ..... -,_, 0 l t\"'\\. 'L ...... , ,,,,' I 3 60.000 : 1,_ r· . ....,. . .. 60.000 1",
+     "choices": [
+      "I ' ,,- • , •· .. . .. y .: .... ·~t-l• !e '\" - I- i• 50.000 S0,000 0 l 1o 1- ,_,. •• i• 1• I• f• • ·• I -- ~· ! • 7 1 . .. '- . I t . -t. . • .._ ............",
+      "f · ..... ~..... 0 000 ••I • .- • • 40,000 - • 1--. I - .. 4 . I I • ••• •• ~ ILi •• -, ± .. . r. • • • • 0 . -+-1-,t·-+·t·........... •• •• L- t--.. • •• ·~,,,· 7",
+      "0 l ' 1970 1975 1980 1985 1990 1995 3 Vc;ir Gr.iduah: D<gr~e",
+      "2 --- Bachelor's 0¢g~e 7 ... .... 11 igh School Dip IOMQ"
+     ],
+     "raw_text": "In 1985 the median income of families headed by people with high\nJediian Incomes of Families HeBd ~d by\nPeople '~Ith Different Levels of Education school diplomas as a fraction of the median income of families\n•H-f·t--t-+·H-t-+~ -t+ • - - headed by people with graduate degrees was closest to which of\n..... ...._.._.__-t.. _ .. sso.ooo\nsso.ooo-.,_.~\n-±.. r;\n1: - -,:f ·~ ...\nthe following?\n:l: )\n'- 1-··\n70.000·.. ... '-t-++ 70.000\n-t-: '·\n-~ L j~ I /~_....\nv I ,...._.... ..... -,_, 0 l\nt\"'\\.\n'L\n...... , ,,,,'\nI 3\n60.000 : 1,_ r· . ....,. . .. 60.000\n1\n• I ' ,,- • , •· ..\n. .. y .: ....\n·~t-l• !e '\" - I- i•\n50.000 S0,000 0 l\n1o 1- ,_,.\n•• i• 1• I• f• • ·•\nI -- ~· ! • 7\n1\n.\n.. '- . I\nt . -t. . • .._ ............\n• •· f · ..... ~..... 0 000\n••I • .- • •\n40,000 - • 1--. I - .. 4 .\nI I • ••• ••\n~ ILi •• -, ±\n.. . r. • • • • 0\n. -+-1-,t·-+·t·........... •• •• L- t--.. • •• ·~,,,·\n7\n• • 0 l\n'\n1970 1975 1980 1985 1990 1995\n3\nVc;ir\nGr.iduah: D<gr~e\n0 2\n--- Bachelor's 0¢g~e 7\n... .... 11 igh School Dip IOMQ\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 5,
+     "page": 57,
+     "type": "multiple_choice",
+     "stem": "For families headed by people with graduate degrees, which of the Jediian Incomes of Families HeBd ~d by People '~Ith Different Levels of Education following time periods had the greatest range in median income? •H-f·t--t-+·H-t-+~ -t+ • - - $80,000 sso.ooo -1.. _ .. -±.. r; 1: - -,:f ·~ ...",
+     "choices": [
+      "1970-1975 :l: '- 1-·· 70.000·.. .. _.... ~ 70.000 I/ -r: '· -~ L j~",
+      "1975-1980 v I ,...._.... ..... -,_, t\"'\\. 'L ...... , ,,,,' I 60.000 : 1,_ r· . ....,. . .. 60.000 1",
+      "I ' ,,- • , •· .. . .. y .: .... ·~t-l• !e '\" - I- i• 0 1980-1985 50.000 S0,000 1o 1- ,_,. •• i• 1• I• f• • ·• I -- ~· ! • 1 . .. '- . I t . -t. . • .._ ............",
+      "f · ..... ~..... 0 000 ••I • .- • • 40,000 - • 1--. I - .. 4 . I I • ••• •• 0 1985-1990 ~ ILi •• -, .. . r. • • • • . -+-1-,t·-+·t·........... •• •• L- t--.. • •• ·~,,,·",
+      "1990-1995",
+      "1970 1975 1980 1985 1990 1995 Vc;ir Gr.iduah: D<gr~e --- Bachelor's 0¢g~e ... .... 11 igh School Dip IOMQ"
+     ],
+     "raw_text": "For families headed by people with graduate degrees, which of the\nJediian Incomes of Families HeBd ~d by\nPeople '~Ith Different Levels of Education following time periods had the greatest range in median income?\n•H-f·t--t-+·H-t-+~ -t+ • - -\n$80,000 sso.ooo\n-1.. _ ..\n-±.. r;\n1: - -,:f ·~ ...\n0 1970-1975\n:l: )\n'- 1-··\n70.000·.. .. _.... ~ 70.000\nI/ -r: '·\n-~ L j~\n0 1975-1980\nv I ,...._.... ..... -,_,\nt\"'\\.\n'L\n...... , ,,,,'\nI\n60.000 : 1,_ r· . ....,. . .. 60.000\n1\n• I ' ,,- • , •· ..\n. .. y .: ....\n·~t-l• !e '\" - I- i• 0 1980-1985\n50.000 S0,000\n1o 1- ,_,.\n•• i• 1• I• f• • ·•\nI -- ~· ! •\n1\n.\n.. '- . I\nt . -t. . • .._ ............\n• •· f · ..... ~..... 0 000\n••I • .- • •\n40,000 - • 1--. I - .. 4 .\nI I • ••• •• 0 1985-1990\n~ ILi •• -,\n.. . r. • • • •\n. -+-1-,t·-+·t·........... •• •• L- t--.. • •• ·~,,,·\n0 1990-1995\n• •\n'\n1970 1975 1980 1985 1990 1995\nVc;ir\nGr.iduah: D<gr~e\n--- Bachelor's 0¢g~e\n... .... 11 igh School Dip IOMQ\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 6,
+     "page": 58,
+     "type": "multiple_choice",
+     "stem": "For how many of the years shown were both the median income of Jediian Incomes of Families HeBd ~d by People '~Ith Different Levels of Education families headed by people with graduate degrees and the median •H-f·t--t-+·H-t-+~ -t+ • - - income of families headed by people with bachelor's degrees ..... ...._.._.__-t.. _ .. sso.ooo sso.ooo-.,_.~ -±.. r; 1: - -,:f ·~ ... between $60,000 and $70,000? :l: '- 1-·· 70.000·.. ... '-t-++ 70.000 -t-: '· -~ L j~ I /~_.... v I ,...._.... ..... -,_, t\"'\\. O Two 'L ...... , ,,,,' I 60.000 : 1,_ r· . ....,. . .. 60.000 1",
+     "choices": [
+      "I ' ,,- • , •· .. . .. y .: .... ·~t-l• !e '\" - I- i• 50.000 S0,000 O Four 1o 1- ,_,. •• i• 1• I• f• • ·• I -- ~· ! • 1 . .. '- . I t . -t. . • .._ ............",
+      "f · ..... ~..... 0 000 ••I • .- • • 40,000 - • 1--. I - .. 4 . I I • ••• •• ~ ILi •• -, O Six .. . r. • • • • . -+-1-,t·-+·t·........... •• •• L- t--.. • •• ·~,,,·",
+      "Eight",
+      "1970 1975 1980 1985 1990 1995 Vc;ir Gr.iduah: O Ten D<gr~e --- Bachelor's 0¢g~e ... .... 11 igh School Dip IOMQ"
+     ],
+     "raw_text": "For how many of the years shown were both the median income of\nJediian Incomes of Families HeBd ~d by\nPeople '~Ith Different Levels of Education families headed by people with graduate degrees and the median\n•H-f·t--t-+·H-t-+~ -t+ • - - income of families headed by people with bachelor's degrees\n..... ...._.._.__-t.. _ .. sso.ooo\nsso.ooo-.,_.~\n-±.. r;\n1: - -,:f ·~ ...\nbetween $60,000 and $70,000?\n:l: )\n'- 1-··\n70.000·.. ... '-t-++ 70.000\n-t-: '·\n-~ L j~ I /~_....\nv I ,...._.... ..... -,_,\nt\"'\\. O Two\n'L\n...... , ,,,,'\nI\n60.000 : 1,_ r· . ....,. . .. 60.000\n1\n• I ' ,,- • , •· ..\n. .. y .: ....\n·~t-l• !e '\" - I- i•\n50.000 S0,000 O Four\n1o 1- ,_,.\n•• i• 1• I• f• • ·•\nI -- ~· ! •\n1\n.\n.. '- . I\nt . -t. . • .._ ............\n• •· f · ..... ~..... 0 000\n••I • .- • •\n40,000 - • 1--. I - .. 4 .\nI I • ••• ••\n~ ILi •• -, O Six\n.. . r. • • • •\n. -+-1-,t·-+·t·........... •• •• L- t--.. • •• ·~,,,·\n0 Eight\n• •\n'\n1970 1975 1980 1985 1990 1995\nVc;ir\nGr.iduah: O Ten\nD<gr~e\n--- Bachelor's 0¢g~e\n... .... 11 igh School Dip IOMQ\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 7,
+     "page": 59,
+     "type": "multiple_choice",
+     "stem": "If Transit Company Twill run 60 trains per day, then the projected Ptojt'ct~J ,\\nnu•l Rf' rnut •nd o\"' fo .. lran•dr omran.y Ta-. a f-UD('floa annual revenue is approximately what percent greater than the or·a of tht .'.\\umb<>r r•ID'> f~un f'fr l>a~- •00------------.... projected annual cost? - RC'\\ ~n.1.:- :so ____ t· .. ,,. , ,,,' !! ' ... 0 1% ,/ , ~ I $0+---__.__ /;",
+     "choices": [
+      "5% ~ 100 ---,,, ~o •",
+      "lOo/o",
+      "~-'---'-__._.__-1--+--4-..___._~ -'ti -.o II ~o t14 J 1110 ~~ nf Tr.\\1n-. Run pi;T 0;1~",
+      "l5o/o",
+      "30o/o"
+     ],
+     "raw_text": "If Transit Company Twill run 60 trains per day, then the projected\nPtojt'ct~J ,\\nnu•l Rf' rnut •nd ( o\"'\nfo .. lran•dr ( omran.y Ta-. a f-UD('floa annual revenue is approximately what percent greater than the\nor·a\nof tht .'.\\umb<>r r•ID'> f~un f'fr l>a~-\n•00------------.... projected annual cost?\n- RC'\\ ~n.1.:-\n:so ____ t· .. ,,. ,\n,,,'\n!! ' ... 0 1%\n,/\n,\n~ I $0+---__.__\n/;\n0 5%\n~ 100\n---,,,\n~o •\nO lOo/o\n0 ~-'---'-__._.__-1--+--4-..___._~\n-'ti -.o\nII ~o t14 J 1110\n~~ nf Tr.\\1n-. Run pi;T 0;1~\n0 l5o/o\n0 30o/o\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 60,
+     "type": "multiple_choice",
+     "stem": "If Transit Company Twill run 40 trains per day for a year, Ptojt'ct~J ,\\nnu•l Rf' rnut •nd o\"' fo .. lran•dr omran.y Ta-. a f-UD('floa approximately what is the projected average revenue per day? or·a of tht .'.\\umb<>r r•ID'> f~un f'fr l>a~- •00------------....",
+     "choices": [
+      "$310,000 - RC'\\ ~n.1.:- :so ____ t· .. ,,. , ,,,' !! ' ... ,/ , 0 $360,000 ~ I $0+---__.__ /; ~ 100 ---,,,",
+      "$410,000 ~o •",
+      "~-'---'-__._.__-1--+--4-..___._~ -'ti -.o II ~o t14 J 1110 $460,000 0 ~~ nf Tr.\\1n-. Run pi;T 0;1~",
+      "$510,000"
+     ],
+     "raw_text": "If Transit Company Twill run 40 trains per day for a year,\nPtojt'ct~J ,\\nnu•l Rf' rnut •nd ( o\"'\nfo .. lran•dr ( omran.y Ta-. a f-UD('floa approximately what is the projected average revenue per day?\nor·a\nof tht .'.\\umb<>r r•ID'> f~un f'fr l>a~-\n•00------------....\n0 $310,000\n- RC'\\ ~n.1.:-\n:so ____ t· .. ,,. ,\n,,,'\n!! ' ...\n,/\n, 0 $360,000\n~ I $0+---__.__\n/;\n~ 100\n---,,,\n0 $410,000\n~o •\n0 ~-'---'-__._.__-1--+--4-..___._~\n-'ti -.o\nII ~o t14 J 1110 $460,000\n0\n~~ nf Tr.\\1n-. Run pi;T 0;1~\n0 $510,000\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 61,
+     "type": "multiple_choice",
+     "stem": "Transit Company T's projected annual cost consists of staffing Ptojt'ct~J ,\\nnu•l Rf' rnut •nd o\"' fo .. lran•dr omran.y Ta-. a f-UD('floa costs, fuel costs, and equipment costs in the ratio of 1 to 2 to 5. If or·a of tht .'.\\umb<>r r•ID'> f~un f'fr l>a~- •00------------.... the company will run 50 trains per day, approximately what is the - RC'\\ ~n.1.:- projected annual cost for fuel? :so ____ t· .. ,,. , ,,,' !! ' ... ,/ ,",
+     "choices": [
+      "$12 million ~ I $0+---__.__ /; ~ 100 ---,,,",
+      "$17 million ~o •",
+      "~-'---'-__._.__-1--+--4-..___._~ -'ti -.o II ~o t14 J 1110",
+      "$22 million ~~ nf Tr.\\1n-. Run pi;T 0;1~",
+      "$27 million",
+      "$32 million"
+     ],
+     "raw_text": "Transit Company T's projected annual cost consists of staffing\nPtojt'ct~J ,\\nnu•l Rf' rnut •nd ( o\"'\nfo .. lran•dr ( omran.y Ta-. a f-UD('floa costs, fuel costs, and equipment costs in the ratio of 1 to 2 to 5. If\nor·a\nof tht .'.\\umb<>r r•ID'> f~un f'fr l>a~-\n•00------------.... the company will run 50 trains per day, approximately what is the\n- RC'\\ ~n.1.:- projected annual cost for fuel?\n:so ____ t· .. ,,. ,\n,,,'\n!! ' ...\n,/\n,\nO $12 million\n~ I $0+---__.__\n/;\n~ 100\n---,,,\nO $17 million\n~o •\n0 ~-'---'-__._.__-1--+--4-..___._~\n-'ti -.o\nII ~o t14 J 1110\nO $22 million\n~~ nf Tr.\\1n-. Run pi;T 0;1~\nO $27 million\nO $32 million\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 10,
+     "page": 62,
+     "type": "multiple_choice",
+     "stem": "By approximately what percent did the stock price per share of tock Prict per ban!* forT,,·o Brand of Cofl'l.t by ~fonlh. 2UU4 60-r-::==========:-------------------= Brand S coffee increase from January to December? SI -o--o- Brand a . Brand D_ 1 .~ ... 50 c:.. 0 25o/o ~ 0 g 40+----- tl)",
+     "choices": [
+      "40o/o 1 30 >+-----------------------~ o~+--+---1---+--+--+--4---+---+---+---+---4--l Jon 1-cb Mar Apr X.tay .Jun Jul Aug Oct IJcc O\\'",
+      "65o/o •3\\crugc price per sh11re for lhe 1nonlh",
+      "l50o/o",
+      "250o/o"
+     ],
+     "raw_text": "By approximately what percent did the stock price per share of\ntock Prict per ban!* forT,,·o Brand of Cofl'l.t by ~fonlh. 2UU4\n60-r-::==========:-------------------=\nBrand S coffee increase from January to December?\nSI\n-o--o- Brand\na . Brand D_\n1\n.~ ... 50\nc:.. 0 25o/o\n~\n0\ng 40+-----\ntl)\n0 40o/o\n1\n30 >+-----------------------~\no~+--+---1---+--+--+--4---+---+---+---+---4--l\nJon 1-cb Mar Apr X.tay .Jun Jul Aug Oct IJcc\nO\\'\n0 65o/o\n•3\\crugc price per sh11re for lhe 1nonlh\n0 l50o/o\n0 250o/o\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 11,
+     "page": 63,
+     "type": "multiple_choice",
+     "stem": "From the graph, Joe read the stock prices for three consecutive tock Prict per ban!* forT,,·o Brand of Cofl'l.t by ~fonlh. 2UU4 60-r-::==========~~~~~~~~~~~~~~~~~ months for Brand D coffee. Which of the following is closest to SI -o--o- Brand D_ the maximum possible range of the three stock prices that Joe a . Brand 1 .~ ... 50 c:.. read? ~ 0 g 40+----- tl)",
+     "choices": [
+      "$12 301>+-~~~~~~~~~~~~~~~~~~~~~~- o~+-~f.--~J--~l--~l--~~--f~-4~-.f.~-.f.~-+~-+~ Jon 1-cb Mar Apr X.tay .Jun Jul Aug cp Oct IJcc O\\'",
+      "$15 •3\\crugc price per sh11re for lhe 1nonlh",
+      "$19",
+      "$22",
+      "$25"
+     ],
+     "raw_text": "From the graph, Joe read the stock prices for three consecutive\ntock Prict per ban!* forT,,·o Brand of Cofl'l.t by ~fonlh. 2UU4\n60-r-::==========~~~~~~~~~~~~~~~~~ months for Brand D coffee. Which of the following is closest to\nSI\n-o--o- Brand\nD_ the maximum possible range of the three stock prices that Joe\na . Brand\n1\n.~ ... 50\nc:..\nread?\n~\n0\ng 40+-----\ntl)\n0 $12\n301>+-~~~~~~~~~~~~~~~~~~~~~~-\no~+-~f.--~J--~l--~l--~~--f~-4~-.f.~-.f.~-+~-+~\nJon 1-cb Mar Apr X.tay .Jun Jul Aug cp Oct IJcc\nO\\'\n0 $15\n•3\\crugc price per sh11re for lhe 1nonlh\n0 $19\n0 $22\n0 $25\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 64,
+     "type": "multiple_choice",
+     "stem": "For each of the 5 months July through November, the stock price tock Prict per ban!* forT,,·o Brand of Cofl'l.t by ~fonlh. 2UU4 60-r-::==========~~~~~~~~~~~~~~~~~ per share of Brand D coffee decreased from the price for the SI -o--o- Brand D_ preceding month. Which of the following is closest to the average a . Brand 1 .~ ... 50 c:.. (arithmetic mean) of the 5 decreases in price per share? ~ 0 g 40+----- tl)",
+     "choices": [
+      "$1 301>+-~~~~~~~~~~~~~~~~~~~~~~- o~+-~f.--~J--~l--~l--~~--f~-4~-.f.~-.f.~-+~-+~ Jon 1-cb Mar Apr X.tay .Jun Jul Aug cp Oct IJcc O\\'",
+      "$2 •3\\crugc price per sh11re for lhe 1nonlh",
+      "$3",
+      "$4",
+      "$5"
+     ],
+     "raw_text": "For each of the 5 months July through November, the stock price\ntock Prict per ban!* forT,,·o Brand of Cofl'l.t by ~fonlh. 2UU4\n60-r-::==========~~~~~~~~~~~~~~~~~ per share of Brand D coffee decreased from the price for the\nSI\n-o--o- Brand\nD_ preceding month. Which of the following is closest to the average\na . Brand\n1\n.~ ... 50\nc:..\n(arithmetic mean) of the 5 decreases in price per share?\n~\n0\ng 40+-----\ntl)\n0 $1\n301>+-~~~~~~~~~~~~~~~~~~~~~~-\no~+-~f.--~J--~l--~l--~~--f~-4~-.f.~-.f.~-+~-+~\nJon 1-cb Mar Apr X.tay .Jun Jul Aug cp Oct IJcc\nO\\'\n0 $2\n•3\\crugc price per sh11re for lhe 1nonlh\n0 $3\n0 $4\n0 $5\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 13,
+     "page": 65,
+     "type": "multiple_choice",
+     "stem": "By approximately how many square kilometers did the actual area Area of January Sea Ice in the Southern Hemisphere, 1997-2007, of January sea ice in 2001 exceed the area predicted by the trend as Percent Above or Below Mean Area* line for 2001? 20% ,, 20o/o • .. ~ • -- •",
+     "choices": [
+      "I ..... • 0 200,000",
+      "I \"\"' cc ~ • .. • f # • 10%",
+      "10%",
+      "I • Q) ' ~ • 350,000 Trend line•* 0",
+      "I - • a ' ... ~ • , I •",
+      "•",
+      "•",
+      "I ' ' 0% ~~ .. 0% • , ... , # • -- • 0 500,000",
+      "...",
+      ",",
+      "5 • • ~ , .. ,,,,.'",
+      "10% .. , - 10% ~ .Q ~ ~ • 0 700,000 -.. , • -- .. - •",
+      "-20% -20% 0 850,000 J 997 1998 1999 2000 200 I 2002 2003 2004 2005 2006 2007 •mean area of January sea ice (for 1980- 2000): 5. l million square kilometers **used for predicting percent of the area of January sea ice above or below the mean area"
+     ],
+     "raw_text": "By approximately how many square kilometers did the actual area\nArea of January Sea Ice in the Southern Hemisphere, 1997-2007, of January sea ice in 2001 exceed the area predicted by the trend\nas Percent Above or Below Mean Area* line for 2001?\n20% ,, 20o/o\n•\n.. ~\n•\n-- •\n• '\nI ..... • 0 200,000\n• •\n.. I\n\"\"' cc ~ •\n..\n•\nf # •\n10%\n0 10%\n< • •\nI •\nQ) '\n~ • 350,000\nTrend line•* 0\n• , I - •\na '\n...\n~ • ,\nI •\n• \\ •\n• ' •\n• -, I '\n' 0%\n~~ ..\n0% • , ... , # •\n-- • 0 500,000\n• ...\n• ,#-\n- ,\n• ~· ·' ~ ~- • ...\n. •\n5 • •\n~ ,\n.. ,,,,.'\n• .... •\n'\n•\n- 10% .. , - 10%\n~ .Q\n~ ~ • 0 700,000\n-.. ,\n•\n-- ..\n- •\n• ' •\n~~ .\n•\n:\n•\n~ •\n-20% -20% 0 850,000\nJ 997 1998 1999 2000 200 I 2002 2003 2004 2005 2006 2007\n•mean area of January sea ice (for 1980- 2000): 5. l million square kilometers\n**used for predicting percent of the area of January sea ice above or below the mean area\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 14,
+     "page": 66,
+     "type": "multiple_choice",
+     "stem": "Based on the trend line, the predicted area of January sea ice for Area of January Sea Ice in the Southern Hemisphere, 1997-2007, 2007 was approximately how many square kilometers greater than as Percent Above or Below Mean Area* the predicted area for 1997? 20% ,, 20o/o • .. ~ • -- •",
+     "choices": [
+      "I ..... • 0 450,000",
+      "I \"\"' cc ~ • .. • f # • 10%",
+      "10%",
+      "I • Q) ' ~ • 550,000 Trend line•* 0",
+      "I - • a ' ... ~ • , I •",
+      "•",
+      "•",
+      "I ' ' 0% ~~ .. 0% • , ... , # • -- • 0 650,000",
+      "...",
+      ",",
+      "5 • • ~ , .. ,,,,.'",
+      "10% .. , - 10% ~ .Q ~ ~ • 0 750,000 -.. , • -- .. - •",
+      "-20% -20% 0 850,000 J 997 1998 1999 2000 200 I 2002 2003 2004 2005 2006 2007 •mean area of January sea ice (for 1980- 2000): 5. l million square kilometers **used for predicting percent of the area of January sea ice above or below the mean area"
+     ],
+     "raw_text": "Based on the trend line, the predicted area of January sea ice for\nArea of January Sea Ice in the Southern Hemisphere, 1997-2007, 2007 was approximately how many square kilometers greater than\nas Percent Above or Below Mean Area* the predicted area for 1997?\n20% ,, 20o/o\n•\n.. ~\n•\n-- •\n• '\nI ..... • 0 450,000\n• •\n.. I\n\"\"' cc ~ •\n..\n•\nf # •\n10%\n0 10%\n< • •\nI •\nQ) '\n~ • 550,000\nTrend line•* 0\n• , I - •\na '\n...\n~ • ,\nI •\n• \\ •\n• ' •\n• -, I '\n' 0%\n~~ ..\n0% • , ... , # •\n-- • 0 650,000\n• ...\n• ,#-\n- ,\n• ~· ·' ~ ~- • ...\n. •\n5 • •\n~ ,\n.. ,,,,.'\n• .... •\n'\n•\n- 10% .. , - 10%\n~ .Q\n~ ~ • 0 750,000\n-.. ,\n•\n-- ..\n- •\n• ' •\n~~ .\n•\n:\n•\n~ •\n-20% -20% 0 850,000\nJ 997 1998 1999 2000 200 I 2002 2003 2004 2005 2006 2007\n•mean area of January sea ice (for 1980- 2000): 5. l million square kilometers\n**used for predicting percent of the area of January sea ice above or below the mean area\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 15,
+     "page": 67,
+     "type": "numeric_entry",
+     "stem": "In 2008 the area of January sea ice was 34 percent above the mean Area of January Sea I e in the Southern Hemisphere, 1997-2007, area. What was the area of January sea ice in 2008? as Percen Above or Below Mean Area* Give your answer to the nearest million square kilometers . 20o/o+------+------+------+---+---t------t------,~,-,--~~----+------+------+20o/o .... ~ ~ I",
+     "choices": [
+      "e 1 O%-+------+------+------+---+----t~----+---........... 1 0% -----+- ... ---+-----t----+ ~ ~ , , , ' Trend line*\"' ~ ~«S , ' ' \\ .. ... _ ~--..... 0% ~ ~ o%r_ --::+~-:-: ~ =--r.:.:,~'JC:J:~~~~;tr-z-=_:~ +~=~-= 1;-~~~-- --~ -_-_-_-_1:_--_ _==_ =_ 5 ' , ~ :::::::~~~,~_,_--....... .E - 10%+---..... ___ ..,.. ____ ....,.. __ .....,_....,_ ____ ....,.. __ .....,. ____ _...-+--...'--+ - l 0% ~ ~ti------...... u -- , ~ , ~co -20%-t------+------+-----.._--+ __ .,_ ____ .,_ __ ~~--~l-----~----___.-------+-20% J 997 1998 J 999 2000 200 I 2002 2003 2004 2005 2006 2007 •mean area of January sea ice r 1980- 2000): 5. l million square kilometers **used for predicting percent oft e area of January sea ice above or below the mean area Enter your answer as an integer or a decimal in the answer box. Backspace to erase."
+     ],
+     "raw_text": "In 2008 the area of January sea ice was 34 percent above the mean\nArea of January Sea I e in the Southern Hemisphere, 1997-2007, area. What was the area of January sea ice in 2008?\nas Percen Above or Below Mean Area*\nGive your answer to the nearest million square kilometers .\n20o/o+------+------+------+---+---t------t------,~,-,--~~----+------+------+20o/o\n....\n~ ~ I\n0 e\n1 O%-+------+------+------+---+----t~----+---........... 1 0%\n-----+- ... ---+-----t----+\n~ ~ , , , ' Trend line*\"' ~\n~«S\n, ' ' \\\n.. ... _ ~--..... 0%\n~ ~ o%r_ --::+~-:-: ~ =--r.:.:,~'JC:J:~~~~;tr-z-=_:~ +~=~-= 1;-~~~-- --~\n-_-_-_-_1:_--_\n_==_ =_\n5 ' ,\n~ :::::::~~~,~_,_--.......\n.E - 10%+---..... ___ ..,.. ____ ....,.. __ .....,_....,_ ____ ....,.. __ .....,. ____ _...-+--...'--+ - l 0%\n~ ~ti------......\nu -- ,\n~ ,\n~co\n-20%-t------+------+-----.._--+ __ .,_ ____ .,_ __\n~~--~l-----~----___.-------+-20%\nJ 997 1998 J 999 2000 200 I 2002 2003 2004 2005 2006 2007\n•mean area of January sea ice ( r 1980- 2000): 5. l million square kilometers\n**used for predicting percent oft e area of January sea ice above or below the mean area\nEnter your answer as an integer or a decimal in the answer box.\nBackspace to erase.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "7"
+    }
+   ]
+  },
+  {
+   "group": "5.1.5",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 1,
+     "page": 68,
+     "type": "multiple_choice",
+     "stem": "°C % (°F - 32) = :\\1aximum aad :\\llnlmum ltmpt'nlon'! In ~ea lllts for• ~rtala ~I ath The formula above can be used to convert temperatures from tan ckJrrf;: t nb ·it. • 100....-------------------_.... ______ __, degrees Fahrenheit(°F) to degrees Celsius (°C), where (°F is a - certain temperature expressed in degrees Fahrenheit and °C is the ~ 90+-----------~--------------~ . - 11 n lulu same temperature expressed in degrees Celsius. What was the ~ - J maximum temperature in Atlanta, in degrees Celsius, rounded to ~ ~ I\\() the nearest degree? E -e - .,,, - ·0-1---------------------------------1",
+     "choices": [
+      "37 ,,,,._ Oublin • '1()c+-----,._ ____ +-____ .__ ____ ..._ __ --4 0 35 lO .to till 0 0 linunum nnremrurc FI I",
+      "33",
+      "31",
+      "29"
+     ],
+     "raw_text": "°C % (°F - 32)\n=\n:\\1aximum aad :\\llnlmum ltmpt'nlon'!\nIn ~ea lllts for• ~rtala ~I ath\nThe formula above can be used to convert temperatures from\ntan ckJrrf;: t nb ·it. •\n100....-------------------_.... ______ __,\ndegrees Fahrenheit(°F) to degrees Celsius (°C), where (°F is a\n- certain temperature expressed in degrees Fahrenheit and °C is the\n~ 90+-----------~--------------~\n.\n- 11 n lulu same temperature expressed in degrees Celsius. What was the\n~\n- J\nmaximum temperature in Atlanta, in degrees Celsius, rounded to\n~\n~ I\\()\nthe nearest degree?\nE\n-e\n-\n.,,,\n- ·0-1---------------------------------1\n0 37\n,,,,._\nOublin\n•\n'1()c+-----,._ ____ +-____ .__ ____ ..._ __ --4 0 35\nlO .to till 0 0\nlinunum nnremrurc FI\nI\n0 33\n0 31\n0 29\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 69,
+     "type": "multiple_choice",
+     "stem": "For which city was the maximum temperature equal to the median of the maximum temperatures for the seven cities? :\\1aximum aad :\\llnlmum ltmpt'n lon'! In ~ea lllts for• ~rtala ~I ath tan ckJrrf;: t nb ·it. •",
+     "choices": [
+      "Atlanta - ..... 90 0 Cancun - 11 n lulu ~ • -!! J ~",
+      "I bl.mtll•1ft 0 Frankfurt E Ii() Rr•mc • ~ E -",
+      "ranllurl -",
+      "Hamilton .,,, • ·o - ,,,,._ Oublin",
+      "Rome 0 ''° lO ..iu till 0 0 linunum nnremrurc 1 fl"
+     ],
+     "raw_text": "For which city was the maximum temperature equal to the median\nof the maximum temperatures for the seven cities?\n:\\1aximum aad :\\llnlmum ltmpt'n lon'!\nIn ~ea lllts for• ~rtala ~I ath\ntan ckJrrf;: t nb ·it. •\nO Atlanta\n-\n.....\n90 0 Cancun\n-\n11 n lulu\n~ •\n-!! J\n~\n• I bl.mtll•1ft 0 Frankfurt\nE Ii()\nRr•mc •\n~\nE\n-\ne ~ ranllurl\n-\n0 Hamilton\n.,,, •\n·o\n-\n,,,,._\nOublin\n• Rome\n0\n''°\nlO ..iu till 0 0\nlinunum nnremrurc 1 fl\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 70,
+     "type": "multiple_choice",
+     "stem": "If a pair of different cities is chosen at random from the seven cities, which of the following is closest to the probability that in :\\1aximum aad :\\llnlmum ltmpt'nlon'! In ~ea lllts for• ~rtala ~I ath the pair chosen, the city with the higher maximum temperature is tan ckJrrf;: t nb ·lt. • 100....----------------------------- also the city with the lower minimum temperature? - ..... - 90",
+     "choices": [
+      "0.01 11 n lulu ~ • -!! J ~",
+      "I 11l.mlll•1ft E 0 0.05 Ii() Rr•mc • ~ E -e ~ranllurl - .,,, •",
+      "0.07 ·o - ,,,,._ Oublin •",
+      "0.09 ''° lO ..iu till 0 0 linunum nnremrurc 1 fl",
+      "0.14"
+     ],
+     "raw_text": "If a pair of different cities is chosen at random from the seven\ncities, which of the following is closest to the probability that in\n:\\1aximum aad :\\llnlmum ltmpt'nlon'!\nIn ~ea lllts for• ~rtala ~I ath\nthe pair chosen, the city with the higher maximum temperature is\ntan ckJrrf;: t nb ·lt. •\n100....-----------------------------\nalso the city with the lower minimum temperature?\n-\n.....\n- 90\n0 0.01\n11 n lulu\n~ •\n-!! J\n~\n• I 11l.mlll•1ft\nE 0 0.05\nIi()\nRr•mc •\n~\nE\n-e\n~ranllurl\n-\n.,,, •\n0 0.07\n·o\n-\n,,,,._\nOublin\n•\n0 0.09\n''°\nlO ..iu till 0 0\nlinunum nnremrurc 1 fl\n0 0.14\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 4,
+     "page": 71,
+     "type": "multiple_choice",
+     "stem": "If a data point is to be chosen at random from those points for le - r ur11 on un1ption in • which the monthly ice-cream consumption per person is greater J \"''' Tcnlpt.>ralur~ 0.6 0. than 0.4 pint, what is the probability that the average temperature corresponding to the data point chosen will be lower than 60°F?",
+     "choices": [
+      "-c 0.5 I 0.5 • 0 ·--c. .!. • 7 ...",
+      "T • • -- • • z . l . . • 7 0.4 ' 0.-1 - 0 1 _.. - I ' • • ,. - •• 7 .,., • - . .. • .. .. .....; r- '. . • I \"' ' - • ...",
+      "•",
+      "•",
+      "l",
+      "I",
+      "1 .... . I . ~:::: .... 0. . 7 ~..) .,; • -. / • - • .....; 'J • ' ' I - ~ • ' 4 :,.,",
+      "-7 'J - 0 - 'J 0.2 >. ::. .... -... 5 --... .",
+      "0 -7 -c I ..... I . 0.1 0.1 / I \" • I . I 0.0 I 0.0 • 0",
+      "F 10°F F 0°F 50 F ''\"' r r - ~• ~l i0°F 0 . \\\\ Ti·mp ratur\\; ·rJg~ 1=a 11 )f th dal3 l>inr, in th grnph pond' ro • ~~ ct1 di ft rl:nt 111 nth. h d. ra po1n r p '-nt' th\" mon i - J ~ hi~· r •Jn1 con .. umption p r r ·r on. p1nt . \\ crag in ... r. 11 111' tl\\ l",
+      "r ). ll th In J ahf\\:Tih it 11.!m~rJIUr • r nll)nlh, '!;'T\\: ~"
+     ],
+     "raw_text": "If a data point is to be chosen at random from those points for\nle - r ur11 on un1ption in\n•\nwhich the monthly ice-cream consumption per person is greater\nJ \"''' Tcnlpt.>ralur~\n0.6 0.\nthan 0.4 pint, what is the probability that the average temperature\ncorresponding to the data point chosen will be lower than 60°F?\n• • -\n•\n...\n-c\n0.5 I 0.5\n•\n0\n·--c. .!.\n•\n7\n...\n• • .\n... ·- - ·=· .\nT •\n•\n--\n•\n•\nz . l . . •\n7 0.4 ' 0.-1\n- 0 1\n_.. - I ' •\n•\n,. - •• 7\n.,., •\n-\n.\n.. • .. ..\n.....; r- '. . • I\n\"' '\n-\n•\n...\n• • •\nc ... •\n0 l\n• I\n0 1 .... . I .\n~:::: .... 0.\n. 7\n~..) .,; •\n-. / •\n-\n•\n.....; 'J •\n' ' I\n- ~ •\n' 4\n:,.,\n0 -7\n'J -\n0\n- 'J 0.2\n>. ::. ....\n-...\n5\n--... .\n• 0 -7\n-c I\n..... I .\n0.1 0.1\n/ I\n\"\n•\nI\n. I\n0.0 I 0.0\n•\n0\n0 F 10°F F 0°F 50 F ''\"' r r\n- ~• ~l i0°F 0\n. \\\\ Ti·mp ratur\\;\n·rJg~\n1=a 11 )f th dal3 l>inr, in th grnph pond' ro •\n~~ ct1\ndi ft rl:nt 111 nth. h d. ra po1n r p '-nt' th\" mon i -\nJ ~ hi~·\nr •Jn1 con .. umption p r r ·r on. p1nt . \\ crag\nin ... r. 11 111' tl\\\nl\n0 r ).\nll th In J ahf\\:Tih it\n11.!m~rJIUr • r nll)nlh, '!;'T\\: ~\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 5,
+     "page": 72,
+     "type": "multiple_choice",
+     "stem": "Approximately what is the highest average temperature among le - r ur11 on un1ption in • those temperatures for which the monthly ice-cream consumption J \"''' Tcnlpt.>ralur~ 0.6 0. per person is less than 0 .3 pint?",
+     "choices": [
+      "...",
+      "24°F -c 0.5 I 0.5 • ·--c. • ...",
+      "T •",
+      "0 28°F -- • • z . l . . • 7 0.4 ' 0.-1 - _.. - I ' • • ,. - •• .,., • - . .. • .. .. 0 32°F .....; r- '. . • I \"' ' - • ...",
+      "•",
+      "•",
+      "I",
+      "1 .... . I . ~:::: .... 0. . .,; ~..) • -. / • O 40°F - • .....; 'J • ' ' I - ~ • ' :,., 'J -",
+      "47°F - 'J 0.2 0 >. ::. .... -... --... . • -c I ..... I . 0.1 0.1 / I \" • I . I 0.0 I 0.0 • 0",
+      "F 10°F F 0°F 50 F ''\"' r r - ~• ~l i0°F 0 . \\\\ Ti·mp ratur\\; ·rJg~ 1=a 11 )f th dal3 l>inr, in th grnph pond' ro • ~~ ct1 di ft rl:nt 111 nth. h d. ra po1n r p '-nt' th\" mon i - J ~ hi~· r •Jn1 con .. umption p r r ·r on. p1nt . \\ crag in ... r. 11 111' tl\\ l",
+      "r ). ll th In J ahf\\:Tih it 11.!m~rJIUr • r nll)nlh, '!;'T\\: ~"
+     ],
+     "raw_text": "Approximately what is the highest average temperature among\nle - r ur11 on un1ption in\n•\nthose temperatures for which the monthly ice-cream consumption\nJ \"''' Tcnlpt.>ralur~\n0.6 0.\nper person is less than 0 .3 pint?\n• • -\n•\n...\n0 24°F\n-c\n0.5 I 0.5\n•\n·--c.\n•\n...\n• • .\n... ·- - ·=· .\nT •\n• 0 28°F\n--\n•\n•\nz . l . . •\n7 0.4 ' 0.-1\n-\n_.. - I ' •\n•\n,. - ••\n.,., •\n-\n.\n.. • .. .. 0 32°F\n.....; r- '. . • I\n\"' '\n-\n•\n...\n• • •\nc ... •\n• I\n0 1 .... . I .\n~:::: .... 0.\n. .,;\n~..) •\n-. / • O 40°F\n-\n•\n.....; 'J •\n' ' I\n- ~ •\n'\n:,.,\n'J -\n0 47°F\n- 'J 0.2 0\n>. ::. ....\n-...\n--... .\n•\n-c I\n..... I .\n0.1 0.1\n/ I\n\"\n•\nI\n. I\n0.0 I 0.0\n•\n0\n0 F 10°F F 0°F 50 F ''\"' r r\n- ~• ~l i0°F 0\n. \\\\ Ti·mp ratur\\;\n·rJg~\n1=a 11 )f th dal3 l>inr, in th grnph pond' ro •\n~~ ct1\ndi ft rl:nt 111 nth. h d. ra po1n r p '-nt' th\" mon i -\nJ ~ hi~·\nr •Jn1 con .. umption p r r ·r on. p1nt . \\ crag\nin ... r. 11 111' tl\\\nl\n0 r ).\nll th In J ahf\\:Tih it\n11.!m~rJIUr • r nll)nlh, '!;'T\\: ~\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 6,
+     "page": 73,
+     "type": "multiple_choice",
+     "stem": "Of the 27 data points, Pis the point for which the ratio of the le - r ur11 on un1ption in • monthly ice-cream consumption per person, in pints, to the J \"''' Tcnlpt.>ralur~ 0.6 0. average temperature,in degrees Fahrenheit,is greatest. Which of the following is closest to the average temperature that",
+     "choices": [
+      "-c corresponds to P? 0.5 I 0.5 • ·--c. • ...",
+      "T • - ·=· - • -- 0 27°F • • z . l . . • 7 0.4 ' 0.-1 - _.. - I ' • • ,. - •• .,., • - . .. • .. .. .....; r- ' .. '. . • I 0 41°F ' - • ...",
+      "•",
+      "•",
+      "I",
+      "1 .... . I . ~:::: .... 0. . ...,; ~..) • -. / • -",
+      "52°F • .....; 'J • ' ' I - ~ • ' :,., 'J - 0 - 'J 0.2 >. ::. .... 0 65°F -... --... . • -c I",
+      "71°F ..... I . 0.1 0.1 / I \" • I . I 0.0 I 0.0 • 0",
+      "F 10°F F 0°F 50 F ''\"' r r - ~• ~l i0°F 0 . \\\\ Ti·mp ratur\\; ·rJg~ 1=a 11 )f th dal3 l>inr, in th grnph pond' ro • ~~ ct1 di ft rl:nt 111 nth. h d. ra po1n r p '-nt' th\" mon i - J ~ hi~· r •Jn1 con .. umption p r r ·r on. p1nt . \\ crag in ... r. 11 111' tl\\ l",
+      "r ). ll th In J ahf\\:Tih it 11.!m~rJIUr • r nll)nlh, '!;'T\\: ~"
+     ],
+     "raw_text": "~ ~ •\nOf the 27 data points, Pis the point for which the ratio of the\nle - r ur11 on un1ption in\n•\nmonthly ice-cream consumption per person, in pints, to the\nJ \"''' Tcnlpt.>ralur~\n0.6 0.\naverage temperature,in degrees Fahrenheit,is greatest. Which of\nthe following is closest to the average temperature that\n• • -\n•\n...\n-c corresponds to P?\n0.5 I 0.5\n•\n·--c.\n•\n...\n• -- • .\n... T • - ·=· -\n•\n-- 0 27°F\n•\n•\nz . l . . •\n7 0.4 ' 0.-1\n-\n_.. - I ' •\n•\n,. - ••\n.,., •\n-\n.\n.. • .. ..\n.....; r- ' .. '. . • I 0 41°F\n'\n-\n•\n...\n• • •\nc ... •\n• I\n0 1 .... . I .\n~:::: .... 0.\n. ...,;\n~..) •\n-. / •\n-\n0 52°F\n•\n.....; 'J •\n' ' I\n- ~ •\n'\n:,.,\n'J -\n0\n- 'J 0.2\n>. ::. .... 0 65°F\n-...\n--... .\n•\n-c I\n0 71°F\n..... I .\n0.1 0.1\n/ I\n\"\n•\nI\n. I\n0.0 I 0.0\n•\n0\n0 F 10°F F 0°F 50 F ''\"' r r\n- ~• ~l i0°F 0\n. \\\\ Ti·mp ratur\\;\n·rJg~\n1=a 11 )f th dal3 l>inr, in th grnph pond' ro •\n~~ ct1\ndi ft rl:nt 111 nth. h d. ra po1n r p '-nt' th\" mon i -\nJ ~ hi~·\nr •Jn1 con .. umption p r r ·r on. p1nt . \\ crag\nin ... r. 11 111' tl\\\nl\n0 r ).\nll th In J ahf\\:Tih it\n11.!m~rJIUr • r nll)nlh, '!;'T\\: ~\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 7,
+     "page": 74,
+     "type": "multiple_choice",
+     "stem": "If one item is to be randomly selected from the items whose Cost 11 l\\·1;11111f·;1ctt11·i110 a11d ·1·ir11r 1·0 1· manufacturing cost is greater than $140, what is the probability Itc111 · fro111 JJ ' Pottc a~)· Co111pa11~· that the item selected will be one whose manufacturing time is 300 greater than 60 minutes? 180 I 3 260-.... • • 0 -8 I I ,,-...... 24() '/; 1 ~ \"\"\" --,... 22() 0 -2 • ..... I . 1 -:j 200 ..._,. I• I - 5 ... l80· • 0 -8 '/'. c u • 160 I • I I ~/J 2 • -3 c: 0 140 ·- • -- • • -- 120 • ~ 3 ... -4",
+     "choices": [
+      "100· 0 - - I I I c: '0 ~ ~ (>0 40 I I I 20 i I t I I I t I I I i () I I I I I I I J I IO 20 30 40 50 60 70 80 90 100110120 0 Manufacturing Time (minutes)"
+     ],
+     "raw_text": "If one item is to be randomly selected from the items whose\nCost 11\nl\\·1;11111f·;1ctt11·i110 a11d ·1·ir11r 1·0 1· manufacturing cost is greater than $140, what is the probability\nItc111 · fro111 JJ '\nPottc a~)· Co111pa11~·\nthat the item selected will be one whose manufacturing time is\n300 greater than 60 minutes?\n180\nI\n3\n260-.... • • 0 -8\nI I\n,,-......\n24()\n'/;\n1\n~ \"\"\"\n--,... 22() 0 -2\n•\n..... I\n. 1\n-:j 200\n..._,.\nI• I\n- 5\n...\nl80· • 0 -8\n'/'.\nc\nu •\n160\nI •\nI I\n~/J 2\n•\n-3\nc: 0\n140\n·-\n•\n-- •\n•\n--\n120\n•\n~ 3\n... -4\n< ~ 100· 0\n-\n- I\nI I\nc:\n'0\n~\n~ (>0\n40\nI I I\n20\ni\nI\nt I I I t I I I i\n()\nI I I I I I I J I\nIO 20 30 40 50 60 70 80 90 100110120\n0\nManufacturing Time (minutes)\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 75,
+     "type": "multiple_choice",
+     "stem": "For each item, a manager calculates the ratio of the manufacturing Cost 11 l\\·1;11111f·;1ctt11·i110 a11d ·1·ir11 r 1·0 1· cost to the manufacturing time. Which of the following is closest Itc111 · fro111 JJ' Pottc a~)· Co111pa11~· to the value of the greatest of these eleven ratios, in dollars per 300 minute? 180 .._ 260- ,,-...... 24() '/; ~ \"\"\" --,... 22() ..... -:j 200 ..._,. - ... l80· '/'. c u 160 e..IJ c: 140 ·- -- • -- 120 ~ ...",
+     "choices": [
+      "100· - - c: '0 ~ ~ (>0 40 I I I 20 i I t I I I t I I I i () I I I I I I I J I IO 20 30 40 50 60 70 80 90 100110120 0 Manufacturing Time (minutes)"
+     ],
+     "raw_text": "~ ~\nFor each item, a manager calculates the ratio of the manufacturing\nCost 11\nl\\·1;11111f·;1ctt11·i110 a11d ·1·ir11 r 1·0 1· cost to the manufacturing time. Which of the following is closest\nItc111 · fro111 JJ'\nPottc a~)· Co111pa11~·\nto the value of the greatest of these eleven ratios, in dollars per\n300 minute?\n180\n.._\n260-\n,,-......\n24()\n'/;\n~ \"\"\"\n--,... 22()\n.....\n-:j 200\n..._,.\n-\n...\nl80·\n'/'.\nc\nu\n160\ne..IJ\nc:\n140\n·-\n-- •\n--\n120\n~\n...\n< ~ 100·\n-\n-\nc:\n'0\n~\n~ (>0\n40\nI I I\n20\ni\nI\nt I I I t I I I i\n()\nI I I I I I I J I\nIO 20 30 40 50 60 70 80 90 100110120\n0\nManufacturing Time (minutes)\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 76,
+     "type": "multiple_choice",
+     "stem": "IJ m Feedback Quit w / Save Cale Mark Review Help Back ifii Dffi Confirm =r ~ .. [?j e B I 0 1Next 1'111 -n ;! I ~ ~ ~ m~~ f*~~ ------- -- - ·------------ --- ---··-··--·--- --·------ - - •",
+     "choices": [
+      "Show ' • • • Time ~ ~ The manufacturing cost of the item that takes the most time to Cost 11 l\\·1;11111f\";1ctt11·i 110 a11d ·1·ir11r 1·01· manufacture is approximately what percent greater than the cost of Itc111 · fro111 JJ ' Po ttca~)· Co111pa11~· the item that takes the least time to manufacture? 30Q----.--------------....---......-....--.--..---.-----... 180 -t-----+--f---f<--+----~·--t---t--·t--t--1 O lOo/o I ~t--t~·t- • ~,",
+      "50o/o ~ 240...__--+--+----+--+--------+--+---t--+--t-~ :§ \"\"\" 22() ....._ _____ ,._ _ __...., ___ _.,,., .~ , --t---1",
+      "75o/o I• l 80···--i--+--..._--+--o.-_. __ ~ · -t~-+~=•·-·•·--t c",
+      "lOOo/o u __ 160~---i---t·--+---+---~--- • __.__., +---+--~-t 1 I I ~1J • • .: 140...___., _ _.__.. _______ . -------+-----+---+-~ . ~ 0 200o/o B 120---------.------------ ~ c.; I 00 ... __., 'O ~-~-...__.__._~~~'-•---+-l_t--•-~ c ~ ~ 60------------------------------~ I ___ I ___ _ 40- ..._._...l ______ 20..__-+---t---t--+-~---+---,r----;~-i--r--t~i",
+      "i i i i i i ; i :",
+      "I 0 20 30 40 50 60 70 80 90 l 00 110 120 Manufacturing Time (minutes)"
+     ],
+     "raw_text": "IJ m Feedback Quit w / Save Cale Mark Review Help Back\nifii Dffi Confirm\n=r ~\n..\n[?j e\nB I 0 1Next\n1'111\n-n\n;! I\n~ ~ ~ m~~ f*~~\n------- -- -\n·------------ --- ---··-··--·--- --·------\n- - •\n• • © Show\n' • • • Time\n~ ~\nThe manufacturing cost of the item that takes the most time to\nCost 11\nl\\·1;11111f\";1ctt11·i 110 a11d ·1·ir11r 1·01· manufacture is approximately what percent greater than the cost of\nItc111 · fro111 JJ '\nPo ttca~)· Co111pa11~·\nthe item that takes the least time to manufacture?\n30Q----.--------------....---......-....--.--..---.-----...\n180\n-t-----+--f---f<--+----~·--t---t--·t--t--1 O lOo/o\nI\n~t--t~·t- • ~,\n0 50o/o\n~ 240...__--+--+----+--+--------+--+---t--+--t-~\n:§ \"\"\" 22() ....._ _____ ,._ _ __...., ___\n_.,,., .~ , --t---1\n0 75o/o\nI•\nl 80···--i--+--..._--+--o.-_. __\n~ · -t~-+~=•·-·•·--t\nc\nO lOOo/o\nu __\n160~---i---t·--+---+---~--- • __.__., +---+--~-t\n1 I I\n~1J •\n•\n.: 140...___., _ _.__.. _______\n. -------+-----+---+-~\n.\n~ 0 200o/o\nB 120---------.------------\n~\nc.;\nI 00 ... __.,\n'O ~-~-...__.__._~~~'-•---+-l_t--•-~\nc\n~\n~ 60------------------------------~\nI ___ I ___ _\n40- ..._._...l ______\n20..__-+---t---t--+-~---+---,r----;~-i--r--t~i\n() i i i i i i ; i :\n0 I 0 20 30 40 50 60 70 80 90 l 00 110 120\nManufacturing Time (minutes)\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 10,
+     "page": 77,
+     "type": "multiple_choice",
+     "stem": "What percent of all the presidents and vice presidents are less than d n 50 years old? r n",
+     "choices": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30% ·-"
+     ],
+     "raw_text": "~' ~\nWhat percent of all the presidents and vice presidents are less than\nd n 50 years old?\nr n\n0 10%\n0 15%\n0 20%\n0 25%\n0 30%\n·-\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 11,
+     "page": 78,
+     "type": "multiple_choice",
+     "stem": "Two organizations will be selected at random, one at a time and d n without replacement, from the 30 organizations. Approximately what is the probability that the age of the vice president of at least r n one of the two organizations will be at least 1 year greater than the age of the corresponding president?",
+     "choices": [
+      "0.35",
+      "0.45",
+      "0.50",
+      "0.55 ·-",
+      "0.65"
+     ],
+     "raw_text": "Two organizations will be selected at random, one at a time and\nd n without replacement, from the 30 organizations. Approximately\nwhat is the probability that the age of the vice president of at least\nr n\none of the two organizations will be at least 1 year greater than the\nage of the corresponding president?\n0 0.35\n0 0.45\n0 0.50\n0 0.55\n·-\n0 0.65\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 79,
+     "type": "multiple_choice",
+     "stem": "For how many of the organizations does the age of the president d n exceed the age of the corresponding vice president by 15 years? r n",
+     "choices": [
+      "None",
+      "One",
+      "Two",
+      "Three",
+      "Four ·-"
+     ],
+     "raw_text": "For how many of the organizations does the age of the president\nd n exceed the age of the corresponding vice president by 15 years?\nr n\n0 None\nO One\nO Two\n0 Three\nO Four\n·-\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 13,
+     "page": 80,
+     "type": "multiple_choice",
+     "stem": "The median of the scores on exam 1 was how much higher or lower than the median of the scores on exam 2?",
+     "choices": [
+      "10 lower",
+      "6 lower",
+      "2 higher",
+      "4 higher",
+      "8 higher Ntltr: f'h(.• '\" 1 \\:t nr\\hn h.:~ c11' 1..· h {Int un 1h · •r,1ph rcpr~ ·111 lh I\\\\\\)\\::\\ ul1,~orc~ c1l 1 1ud~11l, \"h \".,;.t\\.h ~ re I!.. \"\" ,1c 1\\11111tx:1."
+     ],
+     "raw_text": "The median of the scores on exam 1 was how much higher or\nlower than the median of the scores on exam 2?\nO 10 lower\nO 6 lower\n0 2 higher\n0 4 higher\n0 8 higher\nNtltr: f'h(.• '\" 1 \\:t nr\\hn h.:~ c11' 1..· h {Int un 1h · •r,1ph rcpr~ ·111 lh\nI\\\\\\)\\::\\ ul1,~orc~ c1l 1 1ud~11l, \"h \".,;.t\\.h ~ re I!.. \"\" ,1c 1\\11111tx:1.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 14,
+     "page": 81,
+     "type": "multiple_choice",
+     "stem": "One of the 15 students had a total score of 182 on the two exams. What is the weighted mean of that student's two scores if the score on exam 1 has a weight of 40 percent and the score on exam 2 has a weight of 60 percent?",
+     "choices": [
+      "89",
+      "90",
+      "91",
+      "92",
+      "93 Ntltr: f'h(.• '\" 1 \\:t nr\\hn h.:~ c11' 1..· h {Int un 1h · •r,1ph rcpr~ ·111 lh I\\\\\\)\\::\\ ul1,~orc~ c1l 1 1ud~11l, \" h \".,;.t\\.h ~ re I!.. \"\" ,1c 1\\11111tx:1."
+     ],
+     "raw_text": "' • ~\n~ ~\nOne of the 15 students had a total score of 182 on the two exams.\nWhat is the weighted mean of that student's two scores if the score\non exam 1 has a weight of 40 percent and the score on exam 2 has\na weight of 60 percent?\n0 89\n0 90\n0 91\n0 92\n0 93\nNtltr: f'h(.• '\" 1 \\:t nr\\hn h.:~ c11' 1..· h {Int un 1h · •r,1ph rcpr~ ·111 lh\nI\\\\\\)\\::\\ ul1,~orc~ c1l 1 1ud~11l, \" h \".,;.t\\.h ~ re I!.. \"\" ,1c 1\\11111tx:1.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 15,
+     "page": 82,
+     "type": "multiple_choice",
+     "stem": "A pair of students is to be chosen to write a certain report, and each of the chosen students must have a total score of 170 or higher on the two exams. How many different pairs of students meet this requirement?",
+     "choices": [
+      "6",
+      "8",
+      "16",
+      "21",
+      "28 Ntltr: f'h(.• '\" 1 \\:t nr\\hn h.:~ c11' 1..· h {Int un 1h · •r,1ph rcpr~ ·111 lh I\\\\\\)\\::\\ ul1,~orc~ c1l 1 1ud~11l, \"h \".,;.t\\.h ~ re I!.. \"\" ,1c 1\\11111tx:1."
+     ],
+     "raw_text": "A pair of students is to be chosen to write a certain report, and\neach of the chosen students must have a total score of 170 or\nhigher on the two exams. How many different pairs of students\nmeet this requirement?\n0 6\n0 8\n0 16\n0 21\n0 28\nNtltr: f'h(.• '\" 1 \\:t nr\\hn h.:~ c11' 1..· h {Int un 1h · •r,1ph rcpr~ ·111 lh\nI\\\\\\)\\::\\ ul1,~orc~ c1l 1 1ud~11l, \"h \".,;.t\\.h ~ re I!.. \"\" ,1c 1\\11111tx:1.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    }
+   ]
+  },
+  {
+   "group": "5.1.6",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 1,
+     "page": 83,
+     "type": "multiple_choice",
+     "stem": "Of customers 4, 6, 8, 9 and 10, which one was served by the Each of the 15 customers who arrived at a customer service desk customer service representative who served customer 1? between 9 AM and 10 AM was served in order of arrival by one of the two customer service representatives. Each representative",
+     "choices": [
+      "Customer 4 served one customer at a time and finished with that customer before serving any other customers. The graph shows the waiting",
+      "Customer 6 and service times, recorded to the nearest minute, for customers numbered 1 to 15.",
+      "Customer 8",
+      "Customer 9 Waiting a11d e1· ice Ti111e",
+      "I",
+      "Customer 10 15",
+      "14 13 ~ C,) ..0 • 1 1 E :::3 • z 9 t..... (..)",
+      "a 0 -- D Waiti11g ti111c Cl) - ,_J u Cl\\. j C ti lllC I I 9:00 . 1. 9: 15 . \\1 . 9:30A . M . 9:45 .M . 10:00 .M."
+     ],
+     "raw_text": "Of customers 4, 6, 8, 9 and 10, which one was served by the\nEach of the 15 customers who arrived at a customer service desk\ncustomer service representative who served customer 1?\nbetween 9 AM and 10 AM was served in order of arrival by one of\nthe two customer service representatives. Each representative\nO Customer 4\nserved one customer at a time and finished with that customer\nbefore serving any other customers. The graph shows the waiting\nO Customer 6\nand service times, recorded to the nearest minute, for customers\nnumbered 1 to 15.\nO Customer 8\nO Customer 9\nWaiting a11d e1· ice Ti111e\n• •\nI\nO Customer 10\n15\n• •\n14\n13\n~\nC,)\n..0\n•\n1 1\nE\n:::3\n•\nz\n9\nt.....\n(..)\n• •\na\n0\n-- D\nWaiti11g ti111c\nCl)\n-\n,_J\nu Cl\\. j C ti lllC\nI\nI\n9:00 . 1. 9: 15 . \\1 . 9:30A . M . 9:45 .M . 10:00 .M.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 84,
+     "type": "multiple_choice",
+     "stem": "According to the recorded times, which customer had the greatest Each of the 15 customers who arrived at a customer service desk ratio of waiting time to service time? between 9 AM and 10 AM was served in order of arrival by one of the two customer service representatives. Each representative",
+     "choices": [
+      "Customer 6 served one customer at a time and finished with that customer before serving any other customers. The graph shows the waiting",
+      "Customer 7 and service times, recorded to the nearest minute, for customers numbered 1 to 15.",
+      "Customer 8",
+      "Customer 9 Waiting a11d e1· ice Ti111e",
+      "I",
+      "Customer 15 15",
+      "14 13 ~ C,) ..0 • 1 1 E :::3 • z 9 t..... (..)",
+      "a 0 -- D Waiti11g ti111c Cl) - ,_J u Cl\\. j C ti lllC I I 9:00 . 1. 9: 15 . \\1 . 9:30A . M . 9:45 .M . 10:00 .M."
+     ],
+     "raw_text": "According to the recorded times, which customer had the greatest\nEach of the 15 customers who arrived at a customer service desk\nratio of waiting time to service time?\nbetween 9 AM and 10 AM was served in order of arrival by one of\nthe two customer service representatives. Each representative\nO Customer 6\nserved one customer at a time and finished with that customer\nbefore serving any other customers. The graph shows the waiting\nO Customer 7\nand service times, recorded to the nearest minute, for customers\nnumbered 1 to 15.\nO Customer 8\nO Customer 9\nWaiting a11d e1· ice Ti111e\n• •\nI\nO Customer 15\n15\n• •\n14\n13\n~\nC,)\n..0\n•\n1 1\nE\n:::3\n•\nz\n9\nt.....\n(..)\n• •\na\n0\n-- D\nWaiti11g ti111c\nCl)\n-\n,_J\nu Cl\\. j C ti lllC\nI\nI\n9:00 . 1. 9: 15 . \\1 . 9:30A . M . 9:45 .M . 10:00 .M.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 85,
+     "type": "multiple_choice",
+     "stem": "What was the range of the recorded service times, in minutes, for Each of the 15 customers who arrived at a customer service desk the 15 customers? between 9 AM and 10 AM was served in order of arrival by one of the two customer service representatives. Each representative",
+     "choices": [
+      "4 served one customer at a time and finished with that customer before serving any other customers. The graph shows the waiting",
+      "6 and service times, recorded to the nearest minute, for customers numbered 1 to 15.",
+      "7",
+      "9 Waiting a11d e1· ice Ti111e",
+      "I",
+      "14 15",
+      "14 13 ~ C,) ..0 • 1 1 E :::3 • z 9 t..... (..)",
+      "a 0 -- D Waiti11g ti111c Cl) - ,_J u Cl\\. j C ti lllC I I 9:00 . 1. 9: 15 . \\1 . 9:30A . M . 9:45 .M . 10:00 .M."
+     ],
+     "raw_text": "What was the range of the recorded service times, in minutes, for\nEach of the 15 customers who arrived at a customer service desk\nthe 15 customers?\nbetween 9 AM and 10 AM was served in order of arrival by one of\nthe two customer service representatives. Each representative\n0 4\nserved one customer at a time and finished with that customer\nbefore serving any other customers. The graph shows the waiting\n0 6\nand service times, recorded to the nearest minute, for customers\nnumbered 1 to 15.\n0 7\n0 9\nWaiting a11d e1· ice Ti111e\n• •\nI\n0 14\n15\n• •\n14\n13\n~\nC,)\n..0\n•\n1 1\nE\n:::3\n•\nz\n9\nt.....\n(..)\n• •\na\n0\n-- D\nWaiti11g ti111c\nCl)\n-\n,_J\nu Cl\\. j C ti lllC\nI\nI\n9:00 . 1. 9: 15 . \\1 . 9:30A . M . 9:45 .M . 10:00 .M.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 4,
+     "page": 86,
+     "type": "multiple_choice",
+     "stem": "I • ·~ or ·r Poll~n Prodl1crion Period r • Gra ~ nd \\\\ eed fclr \\ 1r ,,'( i11 • i~ Rcginn of th l nit d . ta( \\ I I I I I I \"' outh\\\\ C~c I I I I I Jan l cb ~1ar Apr t3y Jun Jul J\\ug S ·p Which of the following is closest to the median length of the time periods, in months, during which trees produced pollen in the six regions?",
+     "choices": [
+      "2.0",
+      "2.4",
+      "2.8",
+      "3.0",
+      "3.2"
+     ],
+     "raw_text": "I •\n·~\nor ·r\nPoll~n Prodl1crion Period r • Gra ~ nd \\\\ eed\nfclr \\ 1r ,,'( i11 • i~ Rcginn of th l nit d . ta( \\\nI\nI\nI\nI\nI\nI\n\"' outh\\\\ C~c I I I\nI I\nJan l cb ~1ar Apr t3y Jun Jul J\\ug S ·p\nWhich of the following is closest to the median length of the time periods, in months, during which trees produced pollen in the six\nregions?\n0 2.0\n0 2.4\n0 2.8\n0 3.0\n0 3.2\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 5,
+     "page": 87,
+     "type": "multiple_choice",
+     "stem": "I ·~ or ·r Poll~n Prodl1crion Period r • Gra ~ nd \\\\ eed fclr \\ 1r ,,'( i11 • i~ Rcginn of th l nit d . ta( \\ I I I I I I \"' outh\\\\ C~c I I I I I Jan l cb ~1ar Apr t3y Jun Jul J\\ug S ·p For approximately what fraction of Year X was pollen produced by both grasses and weeds in the Southwest?",
+     "choices": [
+      "24"
+     ],
+     "raw_text": "I ·~\nor ·r\nPoll~n Prodl1crion Period r • Gra ~ nd \\\\ eed\nfclr \\ 1r ,,'( i11 • i~ Rcginn of th l nit d . ta( \\\nI\nI\nI\nI\nI\nI\n\"' outh\\\\ C~c I I I\nI I\nJan l cb ~1ar Apr t3y Jun Jul J\\ug S ·p\nFor approximately what fraction of Year X was pollen produced by both grasses and weeds in the Southwest?\no ~\n24\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 6,
+     "page": 88,
+     "type": "multiple_choice",
+     "stem": "I • • ·~ or ·r Poll~n Prodl1crion Period r • Gra ~ nd \\\\ eed fclr \\ 1r ,,'( i11 • i~ Rcginn of th l nit d . ta( \\ I I I I I I \"' outh\\\\ C~c I I I I I Jan l cb ~1ar Apr t3y Jun Jul J\\ug S ·p For Year X, which of the following is closest to the total length, in months, of the time period during which no pollen was produced by trees or grasses in any of the six regions?",
+     "choices": [
+      "o.5",
+      "1.0",
+      "2.0",
+      "2.5",
+      "3.0"
+     ],
+     "raw_text": "I • •\n·~\nor ·r\nPoll~n Prodl1crion Period r • Gra ~ nd \\\\ eed\nfclr \\ 1r ,,'( i11 • i~ Rcginn of th l nit d . ta( \\\nI\nI\nI\nI\nI\nI\n\"' outh\\\\ C~c I I I\nI I\nJan l cb ~1ar Apr t3y Jun Jul J\\ug S ·p\nFor Year X, which of the following is closest to the total length, in months, of the time period during which no pollen was produced by\ntrees or grasses in any of the six regions?\no o.5\n0 1.0\n0 2.0\n0 2.5\n0 3.0\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 7,
+     "page": 89,
+     "type": "multiple_choice",
+     "stem": "I ·~ H.e talatw or on ... A • fJd I 'Pl~en ~ {In cencJnNtet•) Tar.in.A Taam l!I 69 I~ 7 \"1 1 2 3 5 .s 6 9 J6 2 4 7 7 ~ $ 012 ... 4~8 17 0 2 2 3 6 If ~ .. 3 6 t 8 0 2 ~ !I ? J9 I The two-sided stem-and-leaf plot shows the heights, in centimeters, of 20 players on Team A and 20 players on Team B. Each height is represented by a stem in the center and a leaf in the same row, according to the key. What is the median of the heights, in centimeters, of the 40 players combined?",
+     "choices": [
+      "169.5",
+      "170",
+      "171",
+      "171.5",
+      "172.5"
+     ],
+     "raw_text": "I ·~\nH.e talatw or on ... A • fJd I\n'Pl~en ~\n{In cencJnNtet•)\nTar.in.A Taam l!I\n69 I~ 7 \"1\n1 2 3 5 .s 6 9 J6 2 4 7 7\n~ $\n012 ... 4~8 17 0 2 2 3 6 If ~\n..\n3 6 t 8 0 2 ~ !I ?\nJ9 I\nThe two-sided stem-and-leaf plot shows the heights, in centimeters, of 20 players on Team A and 20 players on Team B. Each height is\nrepresented by a stem in the center and a leaf in the same row, according to the key. What is the median of the heights, in centimeters,\nof the 40 players combined?\n0 169.5\n0 170\n0 171\n0 171.5\n0 172.5\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 90,
+     "type": "multiple_choice",
+     "stem": "Approximately what was the median daily high temperature, in degrees Fahrenheit, for the last ten days in June? I",
+     "choices": [
+      "86 c: -",
+      "88",
+      "91",
+      "94",
+      "95 Note: The highest and lowest temperature measurements on a particular day are called the daily high and low temperatures of that day."
+     ],
+     "raw_text": "Approximately what was the median daily high temperature, in\ndegrees Fahrenheit, for the last ten days in June?\nI\n0 86\nc:\n-\n0 88\n0 91\n0 94\n0 95\nNote: The highest and lowest temperature measurements on a\nparticular day are called the daily high and low temperatures of\nthat day.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 91,
+     "type": "multiple_choice",
+     "stem": "On June 12, the daily low temperature occurred at 5:00 in the morning and the daily high temperature occurred at 4:00 in the I afternoon. Which of the following is closest to the average rate of temperature increase, in degrees Fahrenheit per hour, for this time c: - period?",
+     "choices": [
+      "3",
+      "3.5 I",
+      "4",
+      "5 Note: The highest and lowest temperature measurements on a particular day are called the daily high and low temperatures of 5.5 0 that day."
+     ],
+     "raw_text": "On June 12, the daily low temperature occurred at 5:00 in the\nmorning and the daily high temperature occurred at 4:00 in the\nI\nafternoon. Which of the following is closest to the average rate of\ntemperature increase, in degrees Fahrenheit per hour, for this time\nc:\n-\nperiod?\n0 3\n0 3.5\nI\n0 4\n0 5\nNote: The highest and lowest temperature measurements on a\nparticular day are called the daily high and low temperatures of 5.5\n0\nthat day.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 10,
+     "page": 92,
+     "type": "multiple_choice",
+     "stem": "If the daily low temperatures for June 1997 are ordered from least to greatest, which of the following is closest to the 90th percentile I of the daily low temperatures, in degrees Fahrenheit? c: -",
+     "choices": [
+      "40",
+      "60",
+      "70 I",
+      "80",
+      "90 Note: The highest and lowest temperature measurements on a particular day are called the daily high and low temperatures of that day."
+     ],
+     "raw_text": "If the daily low temperatures for June 1997 are ordered from least\nto greatest, which of the following is closest to the 90th percentile\nI\nof the daily low temperatures, in degrees Fahrenheit?\nc:\n-\n0 40\n0 60\n0 70\nI\n0 80\n0 90\nNote: The highest and lowest temperature measurements on a\nparticular day are called the daily high and low temperatures of\nthat day.\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 11,
+     "page": 93,
+     "type": "multiple_choice",
+     "stem": "A fence is to be built along the entire border of each of the four shaded garden areas. What is the total number of feet of fencing I I needed? - \"' • - a Peppas 0 25 - e .... .. floaa1 ~ eet ~ --- 0 35 - .. .... Toa1110CS",
+     "choices": [
+      "40 -• p \"' 55 0 lksm I",
+      "70 I"
+     ],
+     "raw_text": "A fence is to be built along the entire border of each of the four\nshaded garden areas. What is the total number of feet of fencing\nI I needed?\n- \"'\n•\n-\na\nPeppas 0 25\n-\ne\n....\n..\nfloaa1 ~\neet ~\n--- 0 35\n-\n..\n....\nToa1110CS\n0 40\n-•\np\n\"'\n55\n0\nlksm\nI\n0 70\nI\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 94,
+     "type": "multiple_choice",
+     "stem": "It has been estimated for this garden that 5 pounds of tomatoes can be harvested for every 2 square feet used to grow tomatoes. I I According to this estimated rate, how many pounds of tomatoes - \"' • - can be harvested from the garden? a Peppas - e ....",
+     "choices": [
+      "30 .. floaa1 ~ eet ~ --- - .. .... Toa1110CS",
+      "40",
+      "50 lksm I 60 0 I",
+      "70"
+     ],
+     "raw_text": "It has been estimated for this garden that 5 pounds of tomatoes can\nbe harvested for every 2 square feet used to grow tomatoes.\nI I According to this estimated rate, how many pounds of tomatoes\n- \"'\n•\n-\ncan be harvested from the garden?\na\nPeppas\n-\ne\n....\n0 30\n..\nfloaa1 ~\neet ~\n---\n-\n..\n....\nToa1110CS\n0 40\n0 50\nlksm\nI 60\n0\nI\n0 70\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 13,
+     "page": 95,
+     "type": "multiple_choice",
+     "stem": "IT If of the total area of the garden used for flowers is used to grow daisies, how many square feet of the garden is used to grow I I - \"' daisies? • - a Peppas - e .... .. floaa1 ~ eet ~ --- - .. .... Toa1110CS",
+     "choices": [
+      "5(t) -• p \"'",
+      "6(t) lksm I",
+      "7(t) I"
+     ],
+     "raw_text": "IT\nIf of the total area of the garden used for flowers is used to\ngrow daisies, how many square feet of the garden is used to grow\nI I\n- \"' daisies?\n•\n-\na\nPeppas\n-\ne\n....\n..\nfloaa1 ~\neet ~\n---\n-\n..\n....\nToa1110CS\n0 5(t)\n-•\np\n\"'\n0 6(t)\nlksm\nI\n0 7(t)\nI\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 14,
+     "page": 96,
+     "type": "multiple_choice",
+     "stem": "How many more square feet of the garden is used for squash than is used for peppers? I I - \"' • -",
+     "choices": [
+      "6 a Peppas - e .... 0 8 .. floaa1 ~ eet ~ --- - .. .... Toa1110CS",
+      "10",
+      "12 lksm 0 14 I I"
+     ],
+     "raw_text": "How many more square feet of the garden is used for squash than\nis used for peppers?\nI I\n- \"'\n•\n-\n0 6\na\nPeppas\n-\ne\n.... 0 8\n..\nfloaa1 ~\neet ~\n---\n-\n..\n....\nToa1110CS\n0 10\n0 12\nlksm 0 14\nI\nI\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 15,
+     "page": 97,
+     "type": "multiple_choice",
+     "stem": "Approximately what percent of the area of the garden is used for pathways? I I - \"' • - 4% 0 a Peppas - e .... 0 l4o/o .. floaa1 ~ eet ~ --- - .. .... Toa1110CS",
+     "choices": [
+      "24o/o",
+      "34o/o lksm 0 44o/o I I"
+     ],
+     "raw_text": "Approximately what percent of the area of the garden is used for\npathways?\nI I\n- \"'\n•\n-\n4%\n0\na\nPeppas\n-\ne\n.... 0 l4o/o\n..\nfloaa1 ~\neet ~\n---\n-\n..\n....\nToa1110CS\n0 24o/o\n0 34o/o\nlksm 0 44o/o\nI\nI\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 16,
+     "page": 98,
+     "type": "multiple_choice",
+     "stem": "The sundial in the section of the garden used for herbs occupies a circular region with diameter 1 foot. Approximately how many I I square feet of the section of the garden used for herbs is not - \"' • - occupied by the sundial? a Peppas - e ....",
+     "choices": [
+      "6 .. floaa1 ~ eet ~ --- - .. .... Toa1110CS",
+      "7",
+      "8 lksm I 0 8 I",
+      "9"
+     ],
+     "raw_text": "The sundial in the section of the garden used for herbs occupies a\ncircular region with diameter 1 foot. Approximately how many\nI I square feet of the section of the garden used for herbs is not\n- \"'\n•\n-\noccupied by the sundial?\na\nPeppas\n-\ne\n....\n0 6\n..\nfloaa1 ~\neet ~\n---\n-\n..\n....\nToa1110CS\n0 7\n0 8\nlksm\nI 0 8\nI\n0 9\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "E Back to that"
+    }
+   ]
+  },
+  {
+   "group": "5.1.7",
+   "group_kind": "section",
+   "difficulty": null,
+   "questions": [
+    {
+     "difficulty": null,
+     "number": 1,
+     "page": 99,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* In 2003 , approximately what was the ratio of the number of acres x SeJecled <_; rain~ GCQ.\\\\O in c·ounlo of millet grown organically to the number of acres of rice grown Acres of (;rain G ro\\\\ n ()f1!a11icall)' 200)- 2005 organically? 1-10 02003 120 - ~004 O 6to5 ~- 100 ., ~",
+     "choices": [
+      "2005",
+      "80 .., 0 ... ~ ..., -- 60 ~ O 5to4 .0 - .,; -= - - F= ~ o ~ - z - 10",
+      "4to3 0 Oa•.. Darle)' Rict: ~1ilte• R}c T) pc of Grain",
+      "3 to2 or 1\\ cr Grain GrO\\\\'D Or~ani~a l l)' ns n Pl'1·ccnt of ,\\11 ,\\crt's of Grain in 2005 O 2to 1 of Grain Con1 Oats Bar]ey Rice l\\1illet Rye T~-pe Percent gro,vn 0.2'}o 2.0° ., 5'' 1.0°0 0. 8°·..i 0.6°~ (I •• / II on:unicltlly -"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nIn 2003 , approximately what was the ratio of the number of acres\nx\nSeJecled <_; rain~ GCQ.\\\\O in c·ounlo\nof millet grown organically to the number of acres of rice grown\nAcres of (;rain G ro\\\\ n ()f1!a11icall)'\n200)- 2005\norganically?\n1-10\n02003\n120\n- ~004 O 6to5\n~- 100\n.,\n~\n0 2005\n< ~\n..... .....\n- 80\n..,\n0\n... ~\n...,\n--\n60\n~ O 5to4\n.0 - .,;\n-= -\n- F=\n~ o\n~ -\nz\n-\n10\nO 4to3\n0\nOa•.. Darle)' Rict: ~1ilte• R}c\nT) pc of Grain\nO 3 to2\nor\n1\\ cr Grain GrO\\\\'D Or~ani~a l l)'\nns n Pl'1·ccnt of ,\\11 ,\\crt's of Grain in 2005 O 2to 1\nof Grain Con1 Oats Bar]ey Rice l\\1illet Rye\nT~-pe\nPercent gro,vn\n0.2'}o 2.0° ., 5''\n1.0°0 0. 8°·..i 0.6°~\n(I •• / II\non:unicltlly\n-\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 1
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 2,
+     "page": 100,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* From 2005 to 2006, the number of acres of corn grown organically x SeJecled <_;rain~ GCQ.\\\\O in c·ounlo increased by half as much as it did from 2004 to 2005. From 2006 Acres of (;rain Gro\\\\ n ()f1!a11icall)' 200)- 2005 to 2007, the number of acres of corn grown organically increased 1-10 02003 by half as much as it did from 2005 to 2006. Which of the 120 - ~004 ~- 100 ., following is closest to the number of acres of corn grown ~",
+     "choices": [
+      "2005 <~ ..... ..... - 80 .., organically in 2007? 0 ... ~ ..., -- 60 ~ .0 - .,; -= - - F= ~o ~ - z 0 110,000 - 10 0 Oa•.. Darle)' Rict: ~1ilte• R}c",
+      "130,000 T) pc of Grain or 0 140,000 1\\cr Grain GrO\\\\'D Or~ani~a l l)' ns n Pl'1·ccnt of ,\\11 ,\\ crt's of Grain in 2005 of Grain Con1 Oats BarJey Rice l\\1illet Rye T~-pe",
+      "150,000 Percent gro,vn 0.2'}o 2.0° ., 5'' 1.0°0 0. 8°·..i 0.6°~ (I •• / II on:unicltlly -",
+      "170,000"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nFrom 2005 to 2006, the number of acres of corn grown organically\nx\nSeJecled <_;rain~ GCQ.\\\\O in c·ounlo\nincreased by half as much as it did from 2004 to 2005. From 2006\nAcres of (;rain Gro\\\\ n ()f1!a11icall)'\n200)- 2005\nto 2007, the number of acres of corn grown organically increased\n1-10\n02003 by half as much as it did from 2005 to 2006. Which of the\n120\n- ~004\n~- 100\n., following is closest to the number of acres of corn grown\n~\n0 2005\n<~\n..... .....\n- 80\n..,\norganically in 2007?\n0\n... ~\n...,\n--\n60\n~\n.0 - .,;\n-= -\n- F=\n~o\n~ -\nz 0 110,000\n-\n10\n0\nOa•.. Darle)' Rict: ~1ilte• R}c\n0 130,000\nT) pc of Grain\nor 0 140,000\n1\\cr Grain GrO\\\\'D Or~ani~a l l)'\nns n Pl'1·ccnt of ,\\11 ,\\ crt's of Grain in 2005\nof Grain Con1 Oats BarJey Rice l\\1illet Rye\nT~-pe\n0 150,000\nPercent gro,vn\n0.2'}o 2.0° ., 5''\n1.0°0 0. 8°·..i 0.6°~\n(I •• / II\non:unicltlly\n-\n0 170,000\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 2
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 3,
+     "page": 101,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* If the number of acres of barley grown was the same in 2004 as it x SeJecled <_; rain~ GCQ.\\\\O in c·ounlo was in 2005, approximately what percent of the number of acres of Acres of (;rain G ro\\\\ n ()f1!a11icall)' 200)- 2005 barley grown in 2004 was grown organically? 1-10 02003 120 - ~004 0 0.5% ~- 100 ., ~",
+     "choices": [
+      "2005",
+      "80 .., 0 ... ~ ..., -- 60 ~ 0 0.7% .0 - .,; -= - - F= ~ o ~ - z - 10",
+      "0.9% 0 Oa•.. Darle)' Rict: ~1ilte• R}c T) pc of Grain",
+      "1.1% or 1\\ cr Grain GrO\\\\'D Or~ani~a l l)' ns n Pl'1·ccnt of ,\\11 ,\\crt's of Grain in 2005 0 1.3% of Grain Con1 Oats Bar]ey Rice l\\1illet Rye T~-pe Percent gro,vn 0.2'}o 2.0° ., 5'' 1.0°0 0. 8°·..i 0.6°~ (I •• / II on:unicltlly -"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nIf the number of acres of barley grown was the same in 2004 as it\nx\nSeJecled <_; rain~ GCQ.\\\\O in c·ounlo\nwas in 2005, approximately what percent of the number of acres of\nAcres of (;rain G ro\\\\ n ()f1!a11icall)'\n200)- 2005\nbarley grown in 2004 was grown organically?\n1-10\n02003\n120\n- ~004 0 0.5%\n~- 100\n.,\n~\n0 2005\n< ~\n..... .....\n- 80\n..,\n0\n... ~\n...,\n--\n60\n~ 0 0.7%\n.0 - .,;\n-= -\n- F=\n~ o\n~ -\nz\n-\n10\n0 0.9%\n0\nOa•.. Darle)' Rict: ~1ilte• R}c\nT) pc of Grain\n0 1.1%\nor\n1\\ cr Grain GrO\\\\'D Or~ani~a l l)'\nns n Pl'1·ccnt of ,\\11 ,\\crt's of Grain in 2005 0 1.3%\nof Grain Con1 Oats Bar]ey Rice l\\1illet Rye\nT~-pe\nPercent gro,vn\n0.2'}o 2.0° ., 5''\n1.0°0 0. 8°·..i 0.6°~\n(I •• / II\non:unicltlly\n-\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 3
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 4,
+     "page": 102,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* For how many of the five response categories in the table was the number of responses less than 750? Que tion I. I-lo\\\\' liki:I)' i · it thal you \\\\ill con1i11u..: 10 Ii\\ c in ~ ou r current hoinc for at least ten nlurc ~ r~'!",
+     "choices": [
+      "None Re ·ponses to Que~tion l on1c\\\\'hat Likcl)'",
+      "One ~oa - 0 \\ 'CC)' Like!)· Some'' hat Unlikely 0 Two",
+      "5(1 ()",
+      "Three The ho1n1..'0'vncrs ,,·ho rcspondc<.l 'cry likely·· t'r .. _ omc'' h:u likcl) ·· 10 Question 1 asked Quc!i-lion 2. \\\\ CTC 0 Four Question 2. \\\\'hat aspcc~ of your current ho1nc make it lik ~ l~· that )t)U '''ill continue h) li\\c ther~· t (i.i.!li:ct all 1hac a1)r l). Responses to Qurstion 2 as a Percent of Those \\\\'ho \\\\'ere Asked Question 2 R1..'!>punsc r•crccnt House is in a good location. -'6° 0 House is attracti\\·c. 4J0 o 3X0o I l ous~ is clnnft)r1<1bl~. I louse is in good condition. 31°'() l lou ·c has no mongagc. :!50 C)"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nFor how many of the five response categories in the table was the\nnumber of responses less than 750?\nQue tion I. I-lo\\\\' liki:I)' i · it thal you \\\\ill con1i11u..: 10 Ii\\ c in\n~ ou r current hoinc for at least ten nlurc ) ~ r~'!\n0 None\nRe ·ponses to Que~tion l\non1c\\\\'hat Likcl)'\nO One\n~oa\n- 0\n\\ 'CC)'\nLike!)·\nSome'' hat Unlikely 0 Two\n• 5(1 ()\n0 Three\nThe ho1n1..'0'vncrs ,,·ho rcspondc<.l 'cry likely·· t'r .. _ omc'' h:u likcl) ··\n10 Question 1 asked Quc!i-lion 2.\n\\\\ CTC 0 Four\nQuestion 2. \\\\'hat aspcc~ of your current ho1nc make it lik ~ l~· that\n)t)U '''ill continue h) li\\c ther~· t (i.i.!li:ct all 1hac a1)r l). )\nResponses to Qurstion 2 as a Percent of Those\n\\\\'ho \\\\'ere Asked Question 2\nR1..'!>punsc r•crccnt\nHouse is in a good location. -'6°\n0\nHouse is attracti\\·c. 4J0\no\n3X0o\nI l ous~ is clnnft)r1<1bl~.\nI louse is in good condition. 31°'()\nl lou ·c has no mongagc. :!50\nC)\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 5,
+     "page": 103,
+     "type": "multiple_select",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* Select the two answer choices that, when used to complete the sentence, fit the meaning of the sentence as a whole Que ·tion J. Ho\\\\' lik1..:J)• is it thal you \\\\ill 10 Ii\\ c in and produce completed sentences that are alike in meaning. continu~ - }Our current hoinc for ten nlorc - Jl lc~ t car~'! Re ponses co Que~tiun I Based on the information given, which of the following statements omc\\\\ hat Likcl)' are true? ~oo - 0 \\ 'er)' Likclv ~ 15° 0 Some'' h:Jl Unlikely 550: ·-- Indicate all such statements. D For Question 1, the ratio of the number of homeowners The ho1n1..'0\\\\•ni.:rs ,,·ho responded~, cry likely·· t'r .. _ omC\\\\ h;11 Jikcl) •• who responded \"somewhat likely\" to the number of lo Qucstinn 1 askl.-d Que lion 2. \\ \\ CTc homeowners who responded \"somewhat unlikely\" is 4 Question 2. \\\\'hat aspccl.5 of your current ho1nc make it lik~ l)' that \\\\'ill continue li\\c 1 all 1hat a1)f>I) .) to 3. )t1U hl ther~· (i.i.!let:I Responses to Qurstion 2 ~s ~ Percent of Those D 7 5 percent of the homeowners in the survey were asked \\\\'ho \\\\'ere Asked Question 2 Question 2. Ri..°!)ponsc Percent House is in a good location. ~6°o House is attracti\\·c. D More than 40 percent of the homeowners in the survey ~Joo JI ous1: is C<n n ft)r1c.1bJ~. 3X0 o responded \"house is attractive\" to Question 2. J louse is in good condition. 31°'\" J Jou ·c has no mongagc. 25°0",
+     "choices": [],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nSelect the two answer choices that, when used to complete\nthe sentence, fit the meaning of the sentence as a whole\nQue ·tion J. Ho\\\\' lik1..:J)• is it thal you \\\\ill 10 Ii\\ c in and produce completed sentences that are alike in meaning.\ncontinu~\n-\n}Our current hoinc for ten nlorc ) -\nJl lc~ t car~'!\nRe ponses co Que~tiun I\nBased on the information given, which of the following statements\nomc\\\\ hat Likcl)'\nare true?\n~oo\n- 0\n\\ 'er)'\nLikclv ~ 15°\n0\nSome'' h:Jl Unlikely\n550: ·--\nIndicate all such statements.\nD\nFor Question 1, the ratio of the number of homeowners\nThe ho1n1..'0\\\\•ni.:rs ,,·ho responded~, cry likely·· t'r .. _ omC\\\\ h;11 Jikcl) ••\nwho responded \"somewhat likely\" to the number of\nlo Qucstinn 1 askl.-d Que lion 2.\n\\ \\ CTc\nhomeowners who responded \"somewhat unlikely\" is 4\nQuestion 2. \\\\'hat aspccl.5 of your current ho1nc make it lik~ l)' that\n\\\\'ill continue li\\c 1 all 1hat a1)f>I) .) to 3.\n)t1U hl ther~· (i.i.!let:I\nResponses to Qurstion 2 ~s ~ Percent of Those\nD\n7 5 percent of the homeowners in the survey were asked\n\\\\'ho \\\\'ere Asked Question 2\nQuestion 2.\nRi..°!)ponsc Percent\nHouse is in a good location.\n~6°o\nHouse is attracti\\·c. D More than 40 percent of the homeowners in the survey\n~Joo\nJI ous1: is C<n n ft)r1c.1bJ~. 3X0 o\nresponded \"house is attractive\" to Question 2.\nJ louse is in good condition. 31°'\"\nJ Jou ·c has no mongagc. 25°0\nSelect one or more answer choices.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 5
+     },
+     "answer": "A, B"
+    },
+    {
+     "difficulty": null,
+     "number": 6,
+     "page": 104,
+     "type": "multiple_choice",
+     "stem": "~-*itOO *Jfil: M!~~~ J~'-BtJfil~Jjf ~* If 24 percent of the homeowners who were asked Question 2 responded both \"house is comfortable\" and \"house is in good Que tion I. I-lo\\\\' liki:I)' i · it thal you \\\\ill con1i11u..: 10 Ii\\ c in condition\", what percent of the homeowners who were asked ~ our current hoinc for at least ten nlurc ~ r~'! Question 2 gave neither of these responses? Re ·ponses to Que~t io n l on1c\\\\'hat Likcl)'",
+     "choices": [
+      "21 o/o ~oa - 0 \\ 'CC)' Like!)· Some'' hat Unlikely",
+      "31 o/o",
+      "5(1 ()",
+      "38o/o The ho1n1..'0'vncrs ,,·ho rcspondc<.l 'cry likely·· t'r .. _ omc'' h:u likcl) ·· 10 Question 1 asked Quc!i-lion 2. \\\\CTC",
+      "45o/o Question 2. \\\\'hat aspcc~ of your current ho1nc make it lik ~l~· that )t)U '''ill continue h) li\\c ther~· t (i.i.!li:ct all 1hac a1)rl). )",
+      "55o/o Responses to Qurstion 2 as a Percent of Those \\\\'ho \\\\'ere Asked Question 2 R1..'!>punsc r•crccnt House is in a good location. -'6° 0 House is attracti\\·c. 4J0 o 3X0o I l ous~ is clnnft)r1<1bl~. I louse is in good condition. 31°'() l lou ·c has no mongagc. :!50 C)"
+     ],
+     "raw_text": "~-*itOO *Jfil: M!~~~ J~'-BtJfil~Jjf ~*\nIf 24 percent of the homeowners who were asked Question 2\nresponded both \"house is comfortable\" and \"house is in good\nQue tion I. I-lo\\\\' liki:I)' i · it thal you \\\\ill con1i11u..: 10 Ii\\ c in\ncondition\", what percent of the homeowners who were asked\n~ our current hoinc for at least ten nlurc ) ~ r~'!\nQuestion 2 gave neither of these responses?\nRe ·ponses to Que~t io n l\non1c\\\\'hat Likcl)'\n0 21 o/o\n~oa\n- 0\n\\ 'CC)'\nLike!)·\nSome'' hat Unlikely\n0 31 o/o\n• 5(1 ()\n0 38o/o\nThe ho1n1..'0'vncrs ,,·ho rcspondc<.l 'cry likely·· t'r .. _ omc'' h:u likcl) ··\n10 Question 1 asked Quc!i-lion 2.\n\\\\CTC\n0 45o/o\nQuestion 2. \\\\'hat aspcc~ of your current ho1nc make it lik ~l~· that\n)t)U '''ill continue h) li\\c ther~· t (i.i.!li:ct all 1hac a1)rl). )\n0 55o/o\nResponses to Qurstion 2 as a Percent of Those\n\\\\'ho \\\\'ere Asked Question 2\nR1..'!>punsc r•crccnt\nHouse is in a good location. -'6°\n0\nHouse is attracti\\·c. 4J0\no\n3X0o\nI l ous~ is clnnft)r1<1bl~.\nI louse is in good condition. 31°'()\nl lou ·c has no mongagc. :!50\nC)\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 6
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 7,
+     "page": 105,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* \\\\'orld\\\\'id ofi Bean Produ tic»n 199 - 2001 h op Fi,·e ofi - 120 Produ in ountri in 200 I I I • 115 oftec Bcar1 A ::.n t1ntry Pr du tion OD 110 :':$ thou \"'and of bag o:l 105 c..- Brazil",
+     "choices": [
+      "~550 100 ::fl (\"'olombia ' I I 1 1 ~172 0 ·-- 95 • tna1n 0 -·- i 10~0 90 ~ 6~446 5 • l 5~5 ~ ' 0 1995 1996 19 199 1999 _001 *Unro<l t d cotn bean 7 2000 ar From 1995 to 2001, approximately what was the percent increase in the worldwide coffee bean production?",
+      "30%",
+      "25%",
+      "20%",
+      "15%",
+      "10%"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\n\\\\'orld\\\\'id ofi Bean Produ tic»n 199 - 2001 h op Fi,·e ofi -\n120 Produ in ountri in 200 I\nI\nI\n•\n115 oftec Bcar1\nA\n::.n t1ntry Pr du tion\nOD 110\n:':$ thou \"'and of bag )\no:l\n105\nc..-\nBrazil\n0 ~550\n100\n::fl\n(\"'olombia\n' I I 1 1 ~172\n0\n·-- 95\n•\ntna1n 0\n-·- i 10~0\n90\n~\n6~446\n5\n•\nl 5~5\n~\n'\n0\n1995 1996 19 199 1999 _001 *Unro<l t d cotn bean\n7 2000\nar\nFrom 1995 to 2001, approximately what was the percent increase in the worldwide coffee bean production?\n0 30%\n0 25%\n0 20%\n0 15%\n0 10%\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 7
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 8,
+     "page": 106,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* \\\\'orld\\\\'id ofi Bean Produ tic»n 199 - 2001 h op Fi,·e ofi - 120 Produ in ountri in 200 I I I • 115 oftec Bcar1 A ::.n t1ntry Pr du tion OD 110 :':$ thou \"'and of bag o:l 105 c..- Brazil",
+     "choices": [
+      "~550 100 ::fl (\"'olombia ' I I 11~172 0 ·-- 95 • tna1n 0 -·- i 10~0 90 ~ 6~446 5 • l 5~5 ~ ' 0 1995 1996 19 199 1999 _001 *Unro<l t d cotn bean 7 2000 ar If Brazil's coffee bean production in 1997 was 2/3 of its production in 2001, then Brazil's 1997 production was approximately what percent of the worldwide coffee bean production in 1997?",
+      "15%",
+      "23%",
+      "30%",
+      "37%",
+      "40%"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\n\\\\'orld\\\\'id ofi Bean Produ tic»n 199 - 2001 h op Fi,·e ofi -\n120 Produ in ountri in 200 I\nI\nI\n•\n115 oftec Bcar1\nA\n::.n t1ntry Pr du tion\nOD 110\n:':$ thou \"'and of bag )\no:l\n105\nc..-\nBrazil\n0 ~550\n100\n::fl\n(\"'olombia\n' I I 11~172\n0\n·-- 95\n•\ntna1n 0\n-·- i 10~0\n90\n~\n6~446\n5\n•\nl 5~5\n~\n'\n0\n1995 1996 19 199 1999 _001 *Unro<l t d cotn bean\n7 2000\nar\nIf Brazil's coffee bean production in 1997 was 2/3 of its production in 2001, then Brazil's 1997 production was approximately what\npercent of the worldwide coffee bean production in 1997?\n0 15%\n0 23%\n0 30%\n0 37%\n0 40%\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 8
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 9,
+     "page": 107,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* \\\\'orld\\\\'id ofi Bean Produ tic»n 199 - 2001 h op Fi,·e ofi - 120 Produ in ountri in 200 I I I • 115 oftec Bcar1 A ::.n t1ntry Pr du tion OD 110 :':$ thou \"'and of bag o:l 105 c..- Brazil",
+     "choices": [
+      "~550 100 ::fl \"'olombia ' I I 11~172 0 ·-- 95 • tna1n 0 -·- i 10~0 90 ~ 6~446 5 • l 5~5 ~ ' 0 *Unro<l t d cotn bean 1995 1996 19 7 199 1999 2000 _001 ar In 1991 Vietnam produced 1.5 percent of the worldwide coffee bean production. If the worldwide coffee bean production in 1991 was 15 percent greater than the worldwide coffee bean production in 1995, which of the following is closest to the amount of coffee beans produced by Vietnam in 1991, in millions of kilograms?",
+      "90",
+      "900",
+      "2,000",
+      "5,500",
+      "9,200"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\n\\\\'orld\\\\'id ofi Bean Produ tic»n 199 - 2001 h op Fi,·e ofi -\n120 Produ in ountri in 200 I\nI\nI\n•\n115 oftec Bcar1\nA\n::.n t1ntry Pr du tion\nOD 110\n:':$\nthou \"'and of bag )\no:l\n105\nc..-\nBrazil\n0 ~550\n100\n::fl\n( \"'olombia\n' I I 11~172\n0\n·-- 95\n•\ntna1n 0\n-·- i 10~0\n90\n~\n6~446\n5 •\nl 5~5\n~\n'\n0\n*Unro<l t d cotn bean\n1995 1996 19 7 199 1999 2000 _001\nar\nIn 1991 Vietnam produced 1.5 percent of the worldwide coffee bean production. If the worldwide coffee bean production in 1991 was\n15 percent greater than the worldwide coffee bean production in 1995, which of the following is closest to the amount of coffee beans\nproduced by Vietnam in 1991, in millions of kilograms?\n0 90\n0 900\n0 2,000\n0 5,500\n0 9,200\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 9
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 10,
+     "page": 108,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* In 1970 approximately what percent of United States residents Oldl''I and )'tJutt 'l''t l '11i1ed .~fall!<! Rt ,ident' in 10 t ltcftd J'c-a\" were older than 5 but younger than 65 years old? /4 ,",
+     "choices": [
+      "2% /JO' I/ ~ ~ / \\. / ' / \"\" ·~",
+      "18o/o / / - - ' rT- \" fJ\"' ~\" --",
+      "64o/o ~ J 'u'-' arr I 'OUlrJ.! ·r ,,,, .,. -o-o- 65 'oon cv~J o/Jtr",
+      "82o/o , , I I I I I",
+      "98o/o 1\\'um/Nr uf l 'r,,'1ed Stull':\\ R1....,fde1rt'I ,'n JO Sr/t't·trd Jt-a1f'.\\ .~n ........................................................ -···--· • • _ ............................ .......................................... • - ................................................................... • ••••••••••••••••••• •••••••••••••••••••••••••••••••• I• ... • - :oo ,_ - ,_ - - -- ,. • IE ...... .................... • . • • -.- ••••• _._ • , • • •••••••••••••••••••• I ft ft I I 9 ft ft 9 ft ft 9 ft ft I ft ft 9 • •• • ... • -- ..-;: .... .... 150 I'-",
+      ".",
+      ",.",
+      "I• I• ---·-··--···-- ' '\" • • • • • • • - - ... ... .... .... \"\" /00 I'- ,. '\"' s::: -··· • • • •• • • • • •",
+      "I• • ,. .. ~ • • • • ,_ • • ,.. • •• • ,_ • , ,_ ,.",
+      "I • ... ... ... >- ... ... • ... ·- .... - .... \\I Jo ~ • • • • I• • . • • '\" • •",
+      "-",
+      "•",
+      ",_ -",
+      "0 - ;,.. - °' - )'eu1"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nIn 1970 approximately what percent of United States residents\nOldl''I and )'tJutt 'l''t l '11i1ed .~fall!<!\nRt ,ident' in 10 t ltcftd J'c-a\" were older than 5 but younger than 65 years old?\n/4 ,\n0 2%\n/JO'\nI/\n~ ~\n/ \\. /\n'\n/\n\"\" ·~\n0 18o/o\n/\n/\n- - '\nrT-\n\"\nfJ\"'\n~\"\n--\n0 64o/o\n~ J 'u'-' arr I 'OUlrJ.! ·r\n,,,,\n.,.\n-o-o- 65 'oon cv~J o/Jtr\n0 82o/o\n, ,\nI I I I I\n0 98o/o\n1\\'um/Nr uf l 'r,,'1ed Stull':\\\nR1....,fde1rt'I ,'n JO Sr/t't·trd Jt-a1f'.\\\n.~n ........................................................\n-···--· • •\n_\n............................ ..........................................\n•\n-\n...................................................................\n•\n••••••••••••••••••• •••••••••••••••••••••••••••••••• I• ... •\n-\n:oo ,_\n- ,_\n- - --\n,. •\nIE ...... .................... • . • •\n-.-\n••••• _._ • , • •\n•••••••••••••••••••• I ft ft I I 9 ft ft 9 ft ft 9 ft ft I ft ft 9 • •• • ... •\n-- ..-;: .... ....\n150 I'-\n• • •• • •\n•••••••••••••••••••••••••• • .\n• • • • •\n.... ,.\n• • , I• I•\n---·-··--···-- ' '\" • • • • • • •\n- - ... ...\n.... ....\n\"\" /00 I'-\n,. '\"'\ns::: -··· • • • •• • • • • •\n• • • • • •• I• •\n,. ..\n~ • • • • ,_ • • ,.. • •• • ,_ •\n, ,_ ,.\n• ... I • ... ... ... >- ... ... • ...\n·- .... - ....\n\\I Jo\n~ • • • • I• • . • • '\" • •\n• • • '• • • • • •• • •\n-\n• • • • • ,. •• • •\n• • ,_\n-\n• • • • • • • •\n0\n-\n;,..\n- °' -\n)'eu1\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 10
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 11,
+     "page": 109,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~ J~'-BtJfil~Jjf ~* Of the 10 selected years, which had the greatest total number of Oldl''I and )'tJutt 'l''t l '11i1ed .~fall!<! Rt,ident' in 10 tltcftd J'c-a\" United States residents in the combined age groups of ''5 years and /4 , younger'' and ''65 years and older''? /JO' I/ ~ ~ / \\. / 0 1900 ' / \"\" ·~ / / - - ' rT-",
+     "choices": [
+      "1920 \" fJ\"' ~\" -- ~ J 'u'-' arr I 'OUlrJ.! ·r 0 1960 ,,,, .,. -o-o- 65 'oon cv~J o/Jtr , , I I I I I",
+      "1980",
+      "1990 1\\'um/Nr uf l 'r,,'1ed Stull':\\ R1....,fde1rt'I ,'n JO Sr/t't·trd Jt-a1f'.\\ .~n ........................................................ -···--· • • _ ............................ .......................................... • - ................................................................... • ••••••••••••••••••• •••••••••••••••••••••••••••••••• I• ... • - :oo ,_ - ,_ - - -- ,. • IE ...... .................... • . • • -.- ••••• _._ • , • • •••••••••••••••••••• I ft ft I I 9 ft ft 9 ft ft 9 ft ft I ft ft 9 • •• • ... • -- ..-;: .... .... 150 I'-",
+      ".",
+      ",.",
+      "I• I• ---·-··--···-- ' '\" • • • • • • • - - ... ... .... .... \"\" /00 I'- ,. '\"' s::: -··· • • • •• • • • • •",
+      "I• • ,. .. ~ • ,_ • • • ,_ • • ,.. • •• • ,_ • , ,_ ,_",
+      "\\I Jo ,. ~ • • • • I• • . • • • •",
+      "-",
+      "•",
+      ",_ -",
+      "0 - ;,.. - °' - )'eu1"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~ J~'-BtJfil~Jjf ~*\nOf the 10 selected years, which had the greatest total number of\nOldl''I and )'tJutt 'l''t l '11i1ed .~fall!<!\nRt,ident' in 10 tltcftd J'c-a\" United States residents in the combined age groups of ''5 years and\n/4 , younger'' and ''65 years and older''?\n/JO'\nI/\n~ ~\n/ \\. / 0 1900\n'\n/\n\"\" ·~\n/\n/\n- - '\nrT-\n0 1920\n\"\nfJ\"'\n~\"\n--\n~ J 'u'-' arr I 'OUlrJ.! ·r 0 1960\n,,,,\n.,.\n-o-o- 65 'oon cv~J o/Jtr\n, ,\nI I I I I\n0 1980\n0 1990\n1\\'um/Nr uf l 'r,,'1ed Stull':\\\nR1....,fde1rt'I ,'n JO Sr/t't·trd Jt-a1f'.\\\n.~n ........................................................\n-···--· • •\n_\n............................ ..........................................\n•\n-\n...................................................................\n•\n••••••••••••••••••• •••••••••••••••••••••••••••••••• I• ... •\n-\n:oo ,_\n- ,_\n- - --\n,. •\nIE ...... .................... • . • •\n-.-\n••••• _._ • , • •\n•••••••••••••••••••• I ft ft I I 9 ft ft 9 ft ft 9 ft ft I ft ft 9 • •• • ... •\n-- ..-;: .... ....\n150 I'-\n• • •• • •\n•••••••••••••••••••••••••• • .\n• • • • •\n.... ,.\n• • , I• I•\n---·-··--···-- ' '\" • • • • • • •\n- - ... ...\n.... ....\n\"\" /00 I'-\n,. '\"'\ns::: -··· • • • •• • • • • •\n• • • • • •• I• •\n,. ..\n~ • ,_ • • • ,_ • • ,.. • •• • ,_ •\n, ,_ ,_\n• ... ... ... ... >- ... ... • ...\n·- .... - ....\n\\I Jo ,.\n~ • • • • I• • . • • • •\n• • • '• • • • • •• • •\n-\n• • • • • ,. •• • •\n• • ,_\n-\n• • • • • • • •\n0\n-\n;,..\n- °' -\n)'eu1\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 11
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 12,
+     "page": 110,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* Of the following which best describes how the number of United Oldl''I and )'tJutt 'l''t l '11i1ed .~fall!<! Rt,ident' in 10 tltcftd J'c-a\" States residents that were in the age-group\"5 years and /4 , younger\"changed from 1900 to 1940? /JO' I/ ~ ~ / \\. / O It increased by more than 50 percent. ' / \"\" ·~ / / - - ' rT -",
+     "choices": [
+      "It increased by less than 50 percent but more than 5 \" fJ\"' ~\" -- percent. ~ J 'u'-' arr I 'OUlrJ.! ·r ,,,, .,. -o-o- 65 ' oon cv~J o/Jtr",
+      "It changed by less than 5 percent. , , I I I I I",
+      "It decreased by less than 50 percent but more than 5 percent. 1\\'um/Nr uf l 'r,,'1ed Stull':\\",
+      "It decreased by more than 50 percent. R1....,fde1rt'I ,'n JO Sr/t't·trd Jt-a1f'.\\ . ~n ........................................................ -···--· • • _ ............................ .......................................... • - ................................................................... • ••••••••••••••••••• •••••••••••••••••••••••••••••••• I• ... • - :oo ,_ - ,_ - - -- ,. • IE ...... .................... • . • • -.- ••••• _._ • , • • •••••••••••••••••••• I ft ft I I 9 ft ft 9 ft ft 9 ft ft I ft ft 9 • •• • ... • -- ..-;: .... .... 150 I'-",
+      ".",
+      ",.",
+      "I• I• ---·-··--···-- ' '\" • • • • • • • - - ... ... .... .... \"\" /00 I'- '\"' . s::: -··· • • • •• • • • • •",
+      "I• • ,. .. ~ • • • • ,_ • • ,.. • •• • ,_ • , ,_ ,.",
+      "I • ... ... ... >- ... ... • ... ·- .... - .... \\I Jo ~ • • • • I• • . • • '\" • •",
+      "-",
+      "•",
+      ",_ -",
+      "0 )'eu1"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nOf the following which best describes how the number of United\nOldl''I and )'tJutt 'l''t l '11i1ed .~fall!<!\nRt,ident' in 10 tltcftd J'c-a\" States residents that were in the age-group\"5 years and\n/4 , younger\"changed from 1900 to 1940?\n/JO'\nI/\n~ ~\n/ \\. / O It increased by more than 50 percent.\n'\n/\n\"\" ·~\n/\n/\n- - '\nrT -\nO It increased by less than 50 percent but more than 5\n\"\nfJ\"'\n~\"\n--\npercent.\n~ J 'u'-' arr I 'OUlrJ.! ·r\n,,,,\n.,.\n-o-o- 65 ' oon cv~J o/Jtr\nO It changed by less than 5 percent.\n, ,\nI I I I I\nO It decreased by less than 50 percent but more than 5\npercent.\n1\\'um/Nr uf l 'r,,'1ed Stull':\\\nO It decreased by more than 50 percent.\nR1....,fde1rt'I ,'n JO Sr/t't·trd Jt-a1f'.\\\n. ~n ........................................................\n-···--· • •\n_\n............................ ..........................................\n•\n-\n...................................................................\n•\n••••••••••••••••••• •••••••••••••••••••••••••••••••• I• ... •\n-\n:oo ,_\n- ,_\n- - --\n,. •\nIE ...... .................... • . • •\n-.-\n••••• _._ • , • •\n•••••••••••••••••••• I ft ft I I 9 ft ft 9 ft ft 9 ft ft I ft ft 9 • •• • ... •\n-- ..-;: .... ....\n150 I'-\n• • •• • •\n•••••••••••••••••••••••••• • .\n• • • • •\n.... ,.\n• • , I• I•\n---·-··--···-- ' '\" • • • • • • •\n- - ... ...\n.... ....\n\"\" /00 I'-\n'\"' .\ns::: -··· • • • •• • • • • •\n• • • • , • •• I• •\n,. ..\n~ • • • • ,_ • • ,.. • •• • ,_ •\n, ,_ ,.\n• ... I • ... ... ... >- ... ... • ...\n·- .... - ....\n\\I Jo\n~ • • • • I• • . • • '\" • •\n• • • '• • • • • •• • •\n-\n• • • • • ,. •• • •\n• • ,_\n-\n• • • • • • • •\n0\n)'eu1\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 12
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": null,
+     "number": 13,
+     "page": 111,
+     "type": "multiple_choice",
+     "stem": "5.1.7 ~-*1tOO*Ni1t: M!~~~J~ -BJ:Jilt~Jjf ~* ~ Comprehensive Chart and Graph Questions Which of the following is closest to the percent increase in the Tf\\f p()~ ,\\R't\" F\\ f Pl () ·r..1r T TK CirR 1\\11 \\ ·y 1 ~1 I Q4'') number of temporary employees from 1993 to 1999? ... ()I ; 1--~~~~~~~~~~~ ~~ --I 0 36o/o - t -:>l ,.. . 0 .-. _QI) - - '- It ~ l 7t> 17' -E~ 0 58o/o _t: LI ~ -;t I - 1.21 - C' ;.i ;:: ::l \"\"'] L. g2 1 ()I",
+     "choices": [
+      "l36o/o 1=: ,ti :\\41 • r- - - (I",
+      "158o/o \\ 'car",
+      "236o/o P..:r(~Jlt ofT1.:111porJJ'\\ E1nplo c\") b\\' . . - Ll!ngth of Eu pit.~ 11er 1t•o1tn.or.:L J ~ )11",
+      "Ll.\"::1~ ln..tll I \\~~!..",
+      "1 ''~~ to J n1011lh)",
+      "1u ~ tllJJl 1nt•nlh!>"
+     ],
+     "raw_text": "5.1.7 ~-*1tOO*Ni1t: M!~~~J~ -BJ:Jilt~Jjf ~* ~ Comprehensive Chart and Graph Questions\nWhich of the following is closest to the percent increase in the\nTf\\f p()~ ,\\R't\" F\\ f Pl () ·r..1r T TK CirR 1\\11 \\ ·y 1 ~1 I Q4'')\nnumber of temporary employees from 1993 to 1999?\n... ()I\n; 1--~~~~~~~~~~~ ~~ --I 0 36o/o\n-\nt\n-:>l\n,..\n. 0 .-.\n_QI)\n- - '- It\n~ l 7t> 17'\n-E~ 0 58o/o\n_t: LI ~\n) -;t I\n-\n1.21\n- C' ;.i\n;::\n::l \"\"']\nL. g2 1 ()I\n0 l36o/o\n1=:\n,ti :\\41\n•\nr- - -\n(I\n0 158o/o\n\\ 'car\n0 236o/o\nP..:r(~Jlt ofT1.:111porJJ'\\ E1nplo c\") b\\' .\n. -\nLl!ngth of Eu pit.~ 11er 1t•o1tn.or.:L J ~ )11\n0 Ll.\"::1~ ln..tll I \\~~!..\n• 1 ''~~ to J n1011lh)\nD \\ 1u ~ tllJJl 1nt•nlh!>\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": 13
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 14,
+     "page": 112,
+     "type": "multiple_choice",
+     "stem": "5.1.7 ~-*1tOO *Ni1t: M!~~~ J~ -BJ:Jilt~Jjf ~* ~ Comprehensive Chart and Graph Questions In 1999 approximately how many of the temporary employees had Tf\\f p()~ ,\\R't\" F\\ f Pl () ·r..1r T TK CirR 1\\11 \\ ·y 1 ~1 I Q4'') an employment contract with a length of at most 3 months? ... ()I ; 1--~~~~~~~~~~~ ~~ --I 0 185,000 - t -:>l ,.. . 0 .-. _QI) - - '- It ~ l 7t> 17' -E~ 0 150,000 _t: LI ~ -;t I - 1.21 - C' ;.i ;:: ::l \"\"'] L. g2 1 ()I",
+     "choices": [
+      "101,000 1=: ,ti :\\41 • r- - - (I",
+      "35,000 \\ 'car",
+      "19,000 P..:r(~Jlt ofT1.:111porJJ'\\ E1nplo c\") b\\' . . - Ll!ngth of Eu pit.~ 11er 1t•o1tn.or.:L J ~ )11",
+      "Ll.\"::1~ ln..tll I \\~~!..",
+      "1 ''~~ to J n1011lh)",
+      "1u ~ tllJJl 1nt•nlh!>"
+     ],
+     "raw_text": "5.1.7 ~-*1tOO *Ni1t: M!~~~ J~ -BJ:Jilt~Jjf ~* ~ Comprehensive Chart and Graph Questions\nIn 1999 approximately how many of the temporary employees had\nTf\\f p()~ ,\\R't\" F\\ f Pl () ·r..1r T TK CirR 1\\11 \\ ·y 1 ~1 I Q4'')\nan employment contract with a length of at most 3 months?\n... ()I\n; 1--~~~~~~~~~~~ ~~ --I 0 185,000\n-\nt\n-:>l\n,..\n. 0 .-.\n_QI)\n- - '- It\n~ l 7t> 17'\n-E~ 0 150,000\n_t: LI ~\n) -;t I\n-\n1.21\n- C' ;.i\n;::\n::l \"\"']\nL. g2 1 ()I\n0 101,000\n1=:\n,ti :\\41\n•\nr- - -\n(I\n0 35,000\n\\ 'car\n0 19,000\nP..:r(~Jlt ofT1.:111porJJ'\\ E1nplo c\") b\\' .\n. -\nLl!ngth of Eu pit.~ 11er 1t•o1tn.or.:L J ~ )11\n0 Ll.\"::1~ ln..tll I \\~~!..\n• 1 ''~~ to J n1011lh)\nD \\ 1u ~ tllJJl 1nt•nlh!>\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": 14
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": null,
+     "number": 15,
+     "page": 113,
+     "type": "multiple_choice",
+     "stem": "5.1.7 ~-*1tOO*Ni1t: M!~~~J~ -BJ:Jilt~Jjf ~* ~ Comprehensive Chart and Graph Questions In 1998 the ratio of the number of female temporary employees to Tf\\f p()~ ,\\R't\" F\\ f Pl () ·r..1r T TK CirR 1\\11 \\ ·y 1 ~1 I Q4'') the number of male temporary employees was 1 to x, where x > 0. In terms of x, what was the number, in thousands, of female ... ()I ; 1--~~~~~~~~~~~ ~~ --I - temporary employees in 1998? t -:>l ,.. . 0 .-. _QI) - - '- It ~ l 7t> 17' -E~",
+     "choices": [
+      "253(x - 1) _t: LI ~ -;t I - 1.21 - C' ;.i ;:: ::l \"\"'] L. g2 1 ()I 1=: O 253(x + 1) ,ti :\\41 • r- - - (I 253 0 \\ 'car x 253 0 x-1 P..:r(~Jlt ofT1.:111porJJ'\\ E1nplo c\") b\\' . . - Ll!ngth of Eu pit.~ 11er 1t•o1tn.or.:L J ~ )11 253 0 x+l",
+      "Ll.\"::1~ ln..tll I \\~~!..",
+      "1 ''~~ to J n1011lh)",
+      "1u ~ tllJJl 1nt•nlh!>"
+     ],
+     "raw_text": "5.1.7 ~-*1tOO*Ni1t: M!~~~J~ -BJ:Jilt~Jjf ~* ~ Comprehensive Chart and Graph Questions\nIn 1998 the ratio of the number of female temporary employees to\nTf\\f p()~ ,\\R't\" F\\ f Pl () ·r..1r T TK CirR 1\\11 \\ ·y 1 ~1 I Q4'')\nthe number of male temporary employees was 1 to x, where x > 0.\nIn terms of x, what was the number, in thousands, of female\n... ()I\n; 1--~~~~~~~~~~~ ~~ --I\n-\ntemporary employees in 1998?\nt\n-:>l\n,..\n. 0 .-.\n_QI)\n- - '- It\n~ l 7t> 17'\n-E~\nO 253(x - 1)\n_t: LI ~\n) -;t I\n-\n1.21\n- C' ;.i\n;::\n::l \"\"']\nL. g2 1 ()I\n1=: O 253(x + 1)\n,ti :\\41\n•\nr- - -\n(I\n253\n0\n\\ 'car x\n253\n0\nx-1\nP..:r(~Jlt ofT1.:111porJJ'\\ E1nplo c\") b\\' .\n. -\nLl!ngth of Eu pit.~ 11er 1t•o1tn.or.:L J ~ )11\n253\n0\nx+l\n0 Ll.\"::1~ ln..tll I \\~~!..\n• 1 ''~~ to J n1011lh)\nD \\ 1u ~ tllJJl 1nt•nlh!>\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": 15
+     },
+     "answer": "E"
+    },
+    {
+     "difficulty": null,
+     "number": 16,
+     "page": 114,
+     "type": "multiple_choice",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* If 50 percent of the calls received during the week about Customer Service Phone Calls Received bY. a Business During a Certain 1,Veek subscription cancellations were received on Friday, approximately l>ail\\ u11lll ·r ••' II R c:ci' <I",
+     "choices": [
+      "what percent of the calls received on Friday were calls about subscription cancellations?",
+      "60o/o",
+      "40o/o 0",
+      "30o/o 4 0",
+      "20o/o ~11 n \\\\\\!'d Thu Fri un fl1",
+      "4%",
+      "all\\ Re ei' cd l>uring the \\\\ k. p I>~ I~ --- Otl1cr5 uh npt1 11 an cllati n · C\\\\ , _ _. uh l·ripti ns 2<t llilling I \\I /"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nIf 50 percent of the calls received during the week about\nCustomer Service Phone Calls Received bY. a Business During a Certain 1,Veek\nsubscription cancellations were received on Friday, approximately\nl>ail\\ u11lll ·r ••' II R c:ci' <I\n• what percent of the calls received on Friday were calls about\nsubscription cancellations?\n0 60o/o\n0 40o/o\n0\n0 30o/o\n4 0\n0 20o/o\n~11 n \\\\\\!'d Thu Fri un\nfl1\n0 4%\nC all\\ Re ei' cd l>uring the \\\\ k. p\nI>~ I~\n--- Otl1cr5\nuh npt1 11\nan cllati n ·\nC\\\\ , _ _.\nuh l·ripti ns\n2<t\nllilling I\n\\I /\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 16
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": null,
+     "number": 17,
+     "page": 115,
+     "type": "multiple_select",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* 17 18 - Comprehensive Chart and Graph Questions During the week shown, what is the least possible number of days Customer Service Phone Calls Received bY. a Business During a Certain 1,Veek on which the business could have received one or more calls about l>ail\\ u11lll ·r ••' II R c:ci' <I",
+     "choices": [
+      "service issues?",
+      "One 0 -- 7 70 -0",
+      "Two ... ..L ('4 0 = -:Ii",
+      "Three z 50 -,J",
+      "Four 4 0 r,, ~11 n \\\\\\!'d Thu Fri un",
+      "Five",
+      "all\\ Re ei' cd l>uring the \\\\ k. p I>~ I~ --- Otl1cr5 uh npt1 11 an cllati n · C\\\\ , _ _. uh l·ripti ns 2<t llilling I \\I /"
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* 17 18 - Comprehensive Chart and Graph Questions\nDuring the week shown, what is the least possible number of days\nCustomer Service Phone Calls Received bY. a Business During a Certain 1,Veek\non which the business could have received one or more calls about\nl>ail\\ u11lll ·r ••' II R c:ci' <I\n• service issues?\n0 ' () One\n0\n--\n7 70\n-0\n0 Two\n...\n..L ('4 0\n=\n-:Ii\n0 Three\nz\n50 -,J\n0 Four\n4 0\nr,,\n~11 n \\\\\\!'d Thu Fri un\n0 Five\nC all\\ Re ei' cd l>uring the \\\\ k. p\nI>~ I~\n--- Otl1cr5\nuh npt1 11\nan cllati n ·\nC\\\\ , _ _.\nuh l·ripti ns\n2<t\nllilling I\n\\I /\nSelect one answer choice.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": null,
+      "number": null
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": null,
+     "number": 18,
+     "page": 116,
+     "type": "numeric_entry",
+     "stem": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~* If a circle graph is to be drawn to show the distribution of the Customer Service Phone Calls Received bY. a Business During a Certain \"Veek numbers of calls received per day for the week shown, what will be the degree measure of the central angle of the sector representing Thursday? () -- Give your answer to the nearest degree. -c .... ___ degrees - ::Ii z IJ 40 t t I I t LI I I n l •1 \\\\~ll Thu Fri un t",
+     "choices": [
+      "all' Kc ci\\ rd During the \\\\ r k. b~ l ~ p uh np1i ·--- tl1cr 5 11 llation 011 120 C\\\\ , _ _._ • uh ~·ripti ns ~n •~c I tie 211 55 • Enter your answer as an integer or a decimal in the answer box. Backspace to erase."
+     ],
+     "raw_text": "~-*itOO*Jfil: M!~~~J~'-BtJfil~Jjf ~*\nIf a circle graph is to be drawn to show the distribution of the\nCustomer Service Phone Calls Received bY. a Business During a Certain \"Veek\nnumbers of calls received per day for the week shown, what will\nbe the degree measure of the central angle of the sector\nrepresenting Thursday?\n()\n--\nGive your answer to the nearest degree.\n-c\n....\n___ degrees\n-\n::Ii\nz\nIJ\n40 t t I I t LI\nI\nI n l •1 \\\\~ll Thu Fri un\nt\n< all' Kc ci\\ rd During the \\\\ r k. b~ l ~ p\nuh np1i ·--- ( tl1cr 5\n11\nllation\n011\n120\nC\\\\ , _ _._\n•\nuh ~·ripti ns ~n •~c\nI tie\n211 55 •\nEnter your answer as an integer or a decimal in the answer box.\nBackspace to erase.\nCheck Check Answer Answer",
+     "ocr_header": {
+      "group": "5.1.7",
+      "number": 18
+     },
+     "answer": "43 Question Section"
+    }
+   ]
+  }
+ ]
+}

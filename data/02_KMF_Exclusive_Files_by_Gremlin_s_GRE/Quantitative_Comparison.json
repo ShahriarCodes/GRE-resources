@@ -1,0 +1,4333 @@
+{
+ "title": "Quantitative Comparison",
+ "drive_folder_path": "02. KMF Exclusive Files by Gremlin's GRE",
+ "source_pdf_drive_id": "10mbvw_ahec5QMmM3ryWoPkYQ5HOS5Hfe",
+ "source_pdf_url": "https://drive.google.com/file/d/10mbvw_ahec5QMmM3ryWoPkYQ5HOS5Hfe/view",
+ "type": "kmf_question_bank",
+ "subject": "Quant",
+ "text_quality": "OCR of screenshots. Math is often garbled (fractions, exponents, symbols, figures lost). Use answer + explanation, and check the source page for the exact question.",
+ "groups": [
+  {
+   "group": "1",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 6,
+     "type": "quantitative_comparison",
+     "stem": "The positive integer x is 7 greater than a multiple of 13, and 2512 < x? < 3596",
+     "quantity_a": "X",
+     "quantity_b": "55",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The positive integer x is 7 greater than a multiple of 13, and 2512 < x? < 3596\nQuantity A Quantity B\nX 55\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 1
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 7,
+     "type": "quantitative_comparison",
+     "stem": "B A AB=12,AC=30, and AD= 2/5(AC). Quantity A The measure of angle BDC 120",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "B\nA ) (\nAB=12,AC=30, and AD= 2/5(AC).\nQuantity A\nThe measure of angle BDC 120\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 2
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 8,
+     "type": "quantitative_comparison",
+     "stem": "g, r and s are consecutive positive integers and q < r < s.",
+     "quantity_a": "as S r",
+     "quantity_b": "pavid T",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "g, r and s are consecutive positive integers and q < r < s.\nQuantity A Quantity B\nas S pavid\nr T\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 3
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 9,
+     "type": "quantitative_comparison",
+     "stem": "A number is to be randomly selected from the integers from 1 through 87.",
+     "quantity_a": "The probability that the number selected will have a units digit of 6",
+     "quantity_b": "The probability that the number selected will have a tens digit of 6",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "A number is to be randomly selected from the integers from 1 through 87.\nQuantity A Quantity B\nThe probability that the number selected will have a The probability that the number selected will have a\nunits digit of 6 tens digit of 6\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 4
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 10,
+     "type": "quantitative_comparison",
+     "stem": "W, X, y and z are integers w<xandy<z",
+     "quantity_a": "wy",
+     "quantity_b": "XZ",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "W, X, y and z are integers\nw<xandy<z\nQuantity A Quantity B\nwy XZ\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 5
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 11,
+     "type": "quantitative_comparison",
+     "stem": "B e Triangle ABC is inscribed in the circle.",
+     "quantity_a": "The radius of the circle",
+     "quantity_b": "The length of AC",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "B\ne\nTriangle ABC is inscribed in the circle.\nQuantity A Quantity B\nThe radius of the circle The length of AC\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 12,
+     "type": "quantitative_comparison",
+     "stem": "In region A, 17 percent of the acres that are planted with corn are planted with a certain hybrid seed. In region B, which borders region A, 11 percent of the acres that are planted with corn are planted with the same hybrid seed.",
+     "quantity_a": "Of all the acres planted with corn in region A and region B combined, the percent of acres that are planted with the hybrid seed",
+     "quantity_b": "14%",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In region A, 17 percent of the acres that are planted with corn are planted with a certain hybrid seed. In region B, which borders region\nA, 11 percent of the acres that are planted with corn are planted with the same hybrid seed.\nQuantity A Quantity B\nOf all the acres planted with corn in region A and 14%\nregion B combined, the percent of acres that are\nplanted with the hybrid seed\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 7
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 13,
+     "type": "quantitative_comparison",
+     "stem": "O<a<bxkl ¢ and d are positive integers such that ¢ < d",
+     "quantity_a": "ac—d",
+     "quantity_b": "bd—c",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "O<a<bxkl\n¢ and d are positive integers such that ¢ < d\nQuantity A Quantity B\nac—d bd—c\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 8
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 14,
+     "type": "quantitative_comparison",
+     "stem": "x*y3z2 <0",
+     "quantity_a": "XyZzZ",
+     "quantity_b": "0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x*y3z2 <0\nQuantity A Quantity B\nXyZzZ 0\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 9
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 15,
+     "type": "quantitative_comparison",
+     "stem": "Data Set | Data Set 1} El 4 g3 23 25 §1 4 g Pl | ol | % 1516171819 ’",
+     "quantity_a": "The standard deviation of data set [",
+     "quantity_b": "The standard deviation of data set 11",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Data Set | Data Set 1}\nEl 4\ng3 23\n25 §1\n4 g\nPl | ol |\n% 1516171819\n’\nQuantity A Quantity B\nThe standard deviation of data set [ The standard deviation of data set 11\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "1",
+      "number": 10
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "group": "2",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 16,
+     "type": "quantitative_comparison",
+     "stem": "Five different families received tax bills at the beginning of the year. Later, the four lowest tax bills were each reduced by $200 while the highest tax bill remained the same.",
+     "quantity_a": "The standard deviation of the original five tax bills",
+     "quantity_b": "The standard deviation of the resulting five tax bills after the four lowest tax bills were reduced",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Five different families received tax bills at the beginning of the year. Later, the four lowest tax bills were each reduced by $200 while\nthe highest tax bill remained the same.\nQuantity A Quantity B\nThe standard deviation of the original five tax bills The standard deviation of the resulting five tax bills\nafter the four lowest tax bills were reduced\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 1
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 17,
+     "type": "quantitative_comparison",
+     "stem": "The average (arithmetic mean) of m and n is 1 more than k. Quantity A m+n 2k+1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The average (arithmetic mean) of m and n is 1 more than k.\nQuantity A\nm+n 2k+1\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 2
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 18,
+     "type": "quantitative_comparison",
+     "stem": "y A R(-4,6) S(8,6) W(6,1) I 76,1) =X 0",
+     "quantity_a": "The perimeter of quadrilateral RSTW shown in the xy-plane",
+     "quantity_b": "34",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "y\nA\nR(-4,6) S(8,6)\nW(6,1) I 76,1)\n=X\n0\nQuantity A Quantity B\nThe perimeter of quadrilateral RSTW shown in the 34\nxy-plane\n© Quantity A is greater.\n< Quantity B is greater.\n< The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 3
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 19,
+     "type": "quantitative_comparison",
+     "stem": "X—y=",
+     "quantity_a": "2 2 X -y",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "X—y=\nQuantity A Quantity B\n2 2\nX -y 1\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 20,
+     "type": "quantitative_comparison",
+     "stem": "a<0 The operation /\\ is defined by n®=(n — 1)? for all numbers n.",
+     "quantity_a": "(a+1)> a2",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "a<0\nThe operation /\\ is defined by n®=(n — 1)? for all numbers n.\nQuantity A Quantity B\n(a+1)> 1\na2\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 5
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 21,
+     "type": "quantitative_comparison",
+     "stem": "ris a positive integer,k = 2r+ 1,and h = 5k - 3",
+     "quantity_a": "The units digit of h",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "ris a positive integer,k = 2r+ 1,and h = 5k - 3\nQuantity A Quantity B\nThe units digit of h 2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 6
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 22,
+     "type": "quantitative_comparison",
+     "stem": "a>0 x#0",
+     "quantity_a": "ax*",
+     "quantity_b": "(ax)*",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "a>0\nx#0\nQuantity A Quantity B\nax* (ax)*\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 7
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 23,
+     "type": "quantitative_comparison",
+     "stem": "The average (arithmetic mean) of the first n positive integers is 17.",
+     "quantity_a": "n",
+     "quantity_b": "33",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The average (arithmetic mean) of the first n positive integers is 17.\nQuantity A Quantity B\nn 33\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 24,
+     "type": "quantitative_comparison",
+     "stem": "x>0",
+     "quantity_a": "The area of a square region with diagonal of length V2x",
+     "quantity_b": "The area of a circular region with diameter of length x",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x>0\nQuantity A Quantity B\nThe area of a square region with diagonal of length The area of a circular region with diameter of length x\nV2x\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 9
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 25,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "y",
+     "quantity_b": "z",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\ny z\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "2",
+      "number": 10
+     },
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "group": "3",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 26,
+     "type": "quantitative_comparison",
+     "stem": "y-x=1",
+     "quantity_a": "5 s",
+     "quantity_b": "1 3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "y-x=1\nQuantity A Quantity B\n5 1\n3\ns\n< Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 1
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 27,
+     "type": "quantitative_comparison",
+     "stem": "The centers of the five smaller circles all lie on segment AB, which is a diameter of the largest circle, and each circle is tangent to two of the other circles.",
+     "quantity_a": "The circumference of the largest circle",
+     "quantity_b": "The sum of the circumferences of the five smaller circles",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The centers of the five smaller circles all lie on segment AB, which is a diameter of the largest circle, and each circle is tangent to two\nof the other circles.\nQuantity A Quantity B\nThe circumference of the largest circle The sum of the circumferences of the five smaller\ncircles\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 2
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 28,
+     "type": "quantitative_comparison",
+     "stem": "Ix-31 =y, where x < 3",
+     "quantity_a": "x-3",
+     "quantity_b": "y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Ix-31 =y, where x < 3\nQuantity A Quantity B\nx-3 y\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 3
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 29,
+     "type": "quantitative_comparison",
+     "stem": "List A consists of n integers and list B consists of k integers. The average (arithmetic mean) of the integers in list A is less than the average of the integers in list B. The sum of the integers in list A is 524 and the sum of the integers in list B is 565.",
+     "quantity_a": "n",
+     "quantity_b": "k",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "List A consists of n integers and list B consists of k integers. The average (arithmetic mean) of the integers in list A is less than the\naverage of the integers in list B. The sum of the integers in list A is 524 and the sum of the integers in list B is 565.\nQuantity A Quantity B\nn k\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 30,
+     "type": "quantitative_comparison",
+     "stem": "B 1 C D In the figure shown, AB=BD=DC and the degree measure of angle ABD is 80.",
+     "quantity_a": "The degree measure of angle DBC",
+     "quantity_b": "30",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "B\n1 C\nD\nIn the figure shown, AB=BD=DC and the degree measure of angle ABD is 80.\nQuantity A Quantity B\nThe degree measure of angle DBC 30\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 5
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 31,
+     "type": "quantitative_comparison",
+     "stem": "xly71>0",
+     "quantity_a": "x! y-!",
+     "quantity_b": "X y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "xly71>0\nQuantity A Quantity B\nx! X\ny-!\ny\n© Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 32,
+     "type": "quantitative_comparison",
+     "stem": "Today a certain machine is worth 20 percent less than it was worth a year ago, and it is worth x percent less than it was worth two years ago. A year ago the machine was worth 20 percent less than it was worth two years ago.",
+     "quantity_a": "X",
+     "quantity_b": "40",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Today a certain machine is worth 20 percent less than it was worth a year ago, and it is worth x percent less than it was worth two years\nago. A year ago the machine was worth 20 percent less than it was worth two years ago.\nQuantity A Quantity B\nX 40\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 7
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 33,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "100! 99!",
+     "quantity_b": "(1001-991) 98!",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\n100! (1001-991)\n99! 98!\n© Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n< The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 8
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 34,
+     "type": "quantitative_comparison",
+     "stem": "In the xy-plane, C and D are circles centered at the origin with radii /T7 and /5, respectively.",
+     "quantity_a": "The number of points (a, b) on circle C where both a and b are integers",
+     "quantity_b": "The number of points (a, b) on circle D where both a and b are integers",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal. .",
+      "The relationship cannot be determined from the information given"
+     ],
+     "raw_text": "In the xy-plane, C and D are circles centered at the origin with radii /T7 and /5, respectively.\nQuantity A Quantity B\nThe number of points (a, b) on circle C where both a The number of points (a, b) on circle D where both a\nand b are integers and b are integers\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal. .\nO The relationship cannot be determined from the information given\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 9
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 35,
+     "type": "quantitative_comparison",
+     "stem": "44. | - 24 ! ! |4 —q—;-r-* e Ol 123456 Two shaded square regions, including their edges, are shown above in the xy -plane and are labeled I and II, respectively. S is the set of all possible slopes of line segments PQ, where point P is in region I and point Q is in region II.",
+     "quantity_a": "The greatest member of set S",
+     "quantity_b": "3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "-‘.\n]\n44. | -\n24\n! !\n|4\n—q—;-r-* e\nOl 123456\nTwo shaded square regions, including their edges, are shown above in the xy -plane and are labeled I and II, respectively. S is the set of\nall possible slopes of line segments PQ, where point P is in region I and point Q is in region II.\nQuantity A Quantity B\nThe greatest member of set S -\n3\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "3",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "4",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 36,
+     "type": "quantitative_comparison",
+     "stem": "O\\/3 1 In the xy-plane, the equation of line RS is y=x-3",
+     "quantity_a": "The area of triangular region RST",
+     "quantity_b": "40",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "‘.\nO\\/3 1\nIn the xy-plane, the equation of line RS is y=x-3\nQuantity A Quantity B\nThe area of triangular region RST 40\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 1
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 37,
+     "type": "quantitative_comparison",
+     "stem": "x and y are prime numbers x+y is odd X<y",
+     "quantity_a": "=",
+     "quantity_b": "3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x and y are prime numbers\nx+y is odd\nX<y\nQuantity A Quantity B\n3\n=\n© Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 2
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 38,
+     "type": "quantitative_comparison",
+     "stem": "When the total cost of 90 dollars for the rental of a van was evenly divided among n passengers, the cost to each passenger was less than 23 dollars.",
+     "quantity_a": "n",
+     "quantity_b": "5",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "When the total cost of 90 dollars for the rental of a van was evenly divided among n passengers, the cost to each passenger was less\nthan 23 dollars.\nQuantity A Quantity B\nn 5\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 3
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 39,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "percent of 59",
+     "quantity_b": "0.2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\n% percent of 59\n0.2\n© Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 4
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 40,
+     "type": "quantitative_comparison",
+     "stem": "(x-3)(x+3)=(2x-1)",
+     "quantity_a": "X",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "(x-3)(x+3)=(2x-1)\nQuantity A Quantity B\nX 2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 5
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 41,
+     "type": "quantitative_comparison",
+     "stem": "On the number line, P is a point between -3 and -2, Q is a point between -1 and 0, and R is a point between O and 1.",
+     "quantity_a": "The distance between P and Q",
+     "quantity_b": "The distance between Q and R",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "On the number line, P is a point between -3 and -2, Q is a point between -1 and 0, and R is a point between O and 1.\nQuantity A Quantity B\nThe distance between P and Q The distance between Q and R\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 42,
+     "type": "quantitative_comparison",
+     "stem": "The function f is defined for all numbers x by f(x) = 57x? — kx + 925, where k is a constant, and f(x) = f(—x) for all x.",
+     "quantity_a": "k",
+     "quantity_b": "0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The function f is defined for all numbers x by f(x) = 57x? — kx + 925, where k is a constant, and f(x) = f(—x) for all x.\nQuantity A Quantity B\nk 0\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 7
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 43,
+     "type": "quantitative_comparison",
+     "stem": "BC =DC",
+     "quantity_a": "X",
+     "quantity_b": "y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "BC =DC\nQuantity A Quantity B\nX y\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 8
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 44,
+     "type": "numeric_entry",
+     "stem": "40<r<s<t<60 r, s and t are even integers. What is the range of all the possible values of r+s+t? P Enter your answer as an integer or a decimal in the answer box. Backspace to erase.",
+     "choices": [],
+     "raw_text": "40<r<s<t<60\nr, s and t are even integers. What is the range of all the possible values of r+s+t?\nP\nEnter your answer as an integer or a decimal in the answer box. Backspace to erase.",
+     "ocr_header": {
+      "group": "4",
+      "number": 9
+     },
+     "answer": "36"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 45,
+     "type": "quantitative_comparison",
+     "stem": "Answer The sequence shown is defined by Q; = 6 and Q,,, = % Q,, for each positive integer n. (8 F18 8 700 0 N R $ Qe i",
+     "quantity_a": "Qi",
+     "quantity_b": "(3'\")Qx",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Check Answer\nThe sequence shown is defined by Q; = 6 and Q,,, = % Q,, for each positive integer n.\n(8 F18 8 700 0 N R $ Qe i\nQuantity A Quantity B\nQi (3'\")Qx\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "4",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "5",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 46,
+     "type": "quantitative_comparison",
+     "stem": "x and y are positive integers x2+y?=89 xy =40",
+     "quantity_a": "Ix —yl",
+     "quantity_b": "3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal. ¢ The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x and y are positive integers\nx2+y?=89\nxy =40\nQuantity A Quantity B\nIx —yl 3\n© Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n¢ The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 1
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 47,
+     "type": "quantitative_comparison",
+     "stem": "The average (arithmetic mean) of 20 numbers is 53. When one of the numbers is discarded, the average (arithmetic mean) of the remaining numbers is 54.",
+     "quantity_a": "The discarded number",
+     "quantity_b": "50",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The average (arithmetic mean) of 20 numbers is 53. When one of the numbers is discarded, the average (arithmetic mean) of the\nremaining numbers is 54.\nQuantity A Quantity B\nThe discarded number 50\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 2
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 48,
+     "type": "quantitative_comparison",
+     "stem": "d=0",
+     "quantity_a": "The area of a square region with sides of length d",
+     "quantity_b": "The area of a circular region with diameter d",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "d=0\nQuantity A Quantity B\nThe area of a square region with sides of length d The area of a circular region with diameter d\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 3
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 49,
+     "type": "quantitative_comparison",
+     "stem": "Quantity A RS TU",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A\nRS TU\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 4
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 50,
+     "type": "quantitative_comparison",
+     "stem": "a is a positive integer. x is the remainder when 15a is divided by 6",
+     "quantity_a": "X",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "a is a positive integer.\nx is the remainder when 15a is divided by 6\nQuantity A Quantity B\nX 2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 5
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 51,
+     "type": "quantitative_comparison",
+     "stem": "When testing a series of bottles of water, chemical A is found in 52% of all bottles, chemical B is found in 18% of all bottles, while chemical A and B are found in 10% of all bottles.",
+     "quantity_a": "The proportion of bottles that contain neither chemical A nor chemical B",
+     "quantity_b": "34%",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "When testing a series of bottles of water, chemical A is found in 52% of all bottles, chemical B is found in 18% of all bottles, while\nchemical A and B are found in 10% of all bottles.\nQuantity A Quantity B\nThe proportion of bottles that contain neither 34%\nchemical A nor chemical B\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 6
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 52,
+     "type": "quantitative_comparison",
+     "stem": "S(x-y+20)=y+100 y#0",
+     "quantity_a": "2 y",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "S(x-y+20)=y+100\ny#0\nQuantity A Quantity B\n2 1\ny\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 7
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 53,
+     "type": "quantitative_comparison",
+     "stem": "n is a negative integer, and ab=1",
+     "quantity_a": "a\"",
+     "quantity_b": "b\"",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n is a negative integer, and ab=1\nQuantity A Quantity B\nb\"\na\"\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 8
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 54,
+     "type": "quantitative_comparison",
+     "stem": "If (a,b) is a point in the xy-plane, then the distance between (a, b) and the x-axis is Ibl and the distance between (a,b) and the y-axis is lal.",
+     "quantity_a": "The total number of points P in the xy-plane such that the distance between P and one of the axes is 10 and the distance between P and the other axis is 8",
+     "quantity_b": "The total number of points Q in the xy-plane such that the distance between Q and one of the axes is 5 and the distance between Q and the other axis is 4",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "If (a,b) is a point in the xy-plane, then the distance between (a, b) and the x-axis is Ibl and the distance between (a,b) and the y-axis is\nlal.\nQuantity A Quantity B\nThe total number of points P in the xy-plane such that The total number of points Q in the xy-plane such that\nthe distance between P and one of the axes is 10 and the distance between Q and one of the axes is 5 and\nthe distance between P and the other axis is 8 the distance between Q and the other axis is 4\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 9
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 55,
+     "type": "quantitative_comparison",
+     "stem": "For all numbers x and y, the operation V¥ is defined by x ¥ y=x-2y.",
+     "quantity_a": "1V(2V3)",
+     "quantity_b": "(1v2) ¥v3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "For all numbers x and y, the operation V¥ is defined by x ¥ y=x-2y.\nQuantity A Quantity B\n1V(2V3) (1v2) ¥v3\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "5",
+      "number": 10
+     },
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "group": "6",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 56,
+     "type": "quantitative_comparison",
+     "stem": "After a bird feeder was filled with x pounds of birdseed, 12 ounces of birdseed were consumed each day for the next 8 days. (1 pound=16 ounces)",
+     "quantity_a": "At the end of the 8 days, the weight of the birdseed in the bird feeder that was not consumed",
+     "quantity_b": "x-5 pounds",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "After a bird feeder was filled with x pounds of birdseed, 12 ounces of birdseed were consumed each day for the next 8 days. (1\npound=16 ounces)\nQuantity A Quantity B\nAt the end of the 8 days, the weight of the birdseed in x-5 pounds\nthe bird feeder that was not consumed\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 1
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 57,
+     "type": "quantitative_comparison",
+     "stem": "lal=4 and Ibl=6",
+     "quantity_a": "la+bl",
+     "quantity_b": "5",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "lal=4 and Ibl=6\nQuantity A Quantity B\nla+bl 5\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 2
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 58,
+     "type": "quantitative_comparison",
+     "stem": "S is the set of all ordered pairs (x, y) of integers such that -10 < x < 10 and -5 <y < 15.",
+     "quantity_a": "The number of ordered pairs (X, y) in S such that x=y",
+     "quantity_b": "16",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "S is the set of all ordered pairs (x, y) of integers such that -10 < x < 10 and -5 <y < 15.\nQuantity A Quantity B\nThe number of ordered pairs (X, y) in S such that x=y 16\n© Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 3
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 59,
+     "type": "quantitative_comparison",
+     "stem": "x>0",
+     "quantity_a": "of x",
+     "quantity_b": "11% of x",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x>0\nQuantity A Quantity B\n% of x 11% of x\n© Quantity A is greater.\n< Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 4
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 60,
+     "type": "quantitative_comparison",
+     "stem": "n is a positive integer and 26n is a multiple of 12.",
+     "quantity_a": "n",
+     "quantity_b": "11",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n is a positive integer and 26n is a multiple of 12.\nQuantity A Quantity B\nn 11\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 5
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 61,
+     "type": "quantitative_comparison",
+     "stem": "Lines k and | lie in the xy-plane and are parallel.",
+     "quantity_a": "a",
+     "quantity_b": "b",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Lines k and | lie in the xy-plane and are parallel.\nQuantity A Quantity B\na b\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 62,
+     "type": "quantitative_comparison",
+     "stem": "r>s List L consists of r values, and the average (arithmetic mean) of the values in L is 52.8. List M consists of s values, and the average of the values in M is 54.2. List K consists of the values in L and the values in M.",
+     "quantity_a": "The average of the values in K Quantity A is greater. Quantity B is greater. The two quantities are equal. The relationship cannot be determined Select one",
+     "quantity_b": "535 from the information given. answer choice.",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "r>s\nList L consists of r values, and the average (arithmetic mean) of the values in L is 52.8. List M consists of s values, and the average of\nthe values in M is 54.2. List K consists of the values in L and the values in M.\nQuantity A Quantity B\nThe average of the values in K 535\nQuantity A is greater.\nQuantity B is greater.\nThe two quantities are equal.\nThe relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 7
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 63,
+     "type": "quantitative_comparison",
+     "stem": "a,b,c,d,e,f, g, h,i,j Let S be the set of all 10-letter sequences consisting of the 10 letters above. Let T be the set of all 8-letter sequences consisting of the first 8 letters above.",
+     "quantity_a": "The number of sequences in S in which f, b, h,and g appear consecutively in that order",
+     "quantity_b": "The number of sequences in T in which fand b appear consecutively in that order",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "a,b,c,d,e,f, g, h,i,j\nLet S be the set of all 10-letter sequences consisting of the 10 letters above.\nLet T be the set of all 8-letter sequences consisting of the first 8 letters above.\nQuantity A Quantity B\nThe number of sequences in S in which f, b, h,and g The number of sequences in T in which fand b\nappear consecutively in that order appear consecutively in that order\nO Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 64,
+     "type": "quantitative_comparison",
+     "stem": "In a probability experiment, R, S, and T are events such that P(S) = P(T) = x, P(R) = kx, and P(R or S) < P(S or T), where k and x are positive numbers. Events R and S are mutually exclusive, and events S and T are independent.",
+     "quantity_a": "k",
+     "quantity_b": "1 —x",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In a probability experiment, R, S, and T are events such that P(S) = P(T) = x, P(R) = kx, and P(R or S) < P(S or T), where k and x\nare positive numbers. Events R and S are mutually exclusive, and events S and T are independent.\nQuantity A Quantity B\nk 1 —x\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 9
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 65,
+     "type": "quantitative_comparison",
+     "stem": "The probabilities that independent events A and B will occur tomorrow are 0.60 and 0.80, respectively.",
+     "quantity_a": "The probability that A or B or both will occur tomorrow",
+     "quantity_b": "0.92",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The probabilities that independent events A and B will occur tomorrow are 0.60 and 0.80, respectively.\nQuantity A Quantity B\nThe probability that A or B or both will occur 0.92\ntomorrow\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "6",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "7",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 66,
+     "type": "quantitative_comparison",
+     "stem": "The area of the shaded semicircular region is 64.",
+     "quantity_a": "The length of radius OR",
+     "quantity_b": "10",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The area of the shaded semicircular region is 64.\nQuantity A Quantity B\nThe length of radius OR 10\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 1
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 67,
+     "type": "quantitative_comparison",
+     "stem": "1,2,4,8,16...... The first five terms of an infinite sequence are shown above. Each term after the first term is 2 times the preceding term. n is an odd integer greater than 50.",
+     "quantity_a": "The average (arithmetic mean) of the first n terms of the sequence",
+     "quantity_b": "The median (arithmetic mean) of the first n terms of the sequence",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "1,2,4,8,16......\nThe first five terms of an infinite sequence are shown above. Each term after the first term is 2 times the preceding term.\nn is an odd integer greater than 50.\nQuantity A Quantity B\nThe average (arithmetic mean) of the first n terms of The median (arithmetic mean) of the first n terms of\nthe sequence the sequence\nO Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 2
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 68,
+     "type": "quantitative_comparison",
+     "stem": "k and n are consecutive positive odd integers.",
+     "quantity_a": "The least common multiple of k and n",
+     "quantity_b": "kn",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "k and n are consecutive positive odd integers.\nQuantity A Quantity B\nThe least common multiple of k and n kn\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 3
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 69,
+     "type": "quantitative_comparison",
+     "stem": "n > 10,000",
+     "quantity_a": "The thousands digit of ¢",
+     "quantity_b": "7",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n > 10,000\nQuantity A Quantity B\nThe thousands digit of ¢ 7\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 70,
+     "type": "quantitative_comparison",
+     "stem": "I <2x+1 <3",
+     "quantity_a": "(x2-5)-(x-5)",
+     "quantity_b": "0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "I <2x+1 <3\nQuantity A Quantity B\n(x2-5)-(x-5) 0\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 5
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 71,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The median number of days per month for a year in which February has 28 days",
+     "quantity_b": "The median number of days per month for a year in which February has 29 days",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity b is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\nThe median number of days per month for a year in The median number of days per month for a year in\nwhich February has 28 days which February has 29 days\nO Quantity A is greater.\nO Quantity b is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 6
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 72,
+     "type": "quantitative_comparison",
+     "stem": ")l ' 0,1 ay l anN, a a3 -X o (L) (2,00 G0 (4.0 In the sequence aj, a, as,....... ,the n™ term a,, is the distance in the xy-plane between (0, 1) and (n, 0) for each positive integer n. The figure shows the first four terms of the sequence.",
+     "quantity_a": "a",
+     "quantity_b": "V401",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": ")l\n'\n0,1\nay\nl anN, a a3\n-X\no (L) (2,00 G0 (4.0\nIn the sequence aj, a, as,....... ,the n™ term a,, is the distance in the xy-plane between (0, 1) and (n, 0) for each positive integer n. The\nfigure shows the first four terms of the sequence.\nQuantity A Quantity B\na V401\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 7
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 73,
+     "type": "quantitative_comparison",
+     "stem": "x| < 1-x",
+     "quantity_a": "X",
+     "quantity_b": "0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x| < 1-x\nQuantity A Quantity B\nX 0\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 8
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 74,
+     "type": "quantitative_comparison",
+     "stem": "h?>1",
+     "quantity_a": "h",
+     "quantity_b": "1 h",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "h?>1\nQuantity A Quantity B\nh 1\nh\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 9
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 75,
+     "type": "quantitative_comparison",
+     "stem": "n> 1",
+     "quantity_a": "The product of (v/n+ 1 — /N =1) and Vn+1l++vn-=1)",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n> 1\nQuantity A Quantity B\nThe product of (v/n+ 1 — /N =1) and ( 2\nVn+1l++vn-=1)\n© Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "7",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "8",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 76,
+     "type": "quantitative_comparison",
+     "stem": "There were 5 different new houses for sale in a certain town last month. This month the prices of 3 of these houses decreased by $45,000 each, while the prices of the other 2 houses remained the same.",
+     "quantity_a": "The standard deviation of the original 5 prices",
+     "quantity_b": "The standard deviation of the resulting 5 prices after the 3 prices decreased",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "There were 5 different new houses for sale in a certain town last month. This month the prices of 3 of these houses decreased by\n$45,000 each, while the prices of the other 2 houses remained the same.\nQuantity A Quantity B\nThe standard deviation of the original 5 prices The standard deviation of the resulting 5 prices after\nthe 3 prices decreased\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 1
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 77,
+     "type": "quantitative_comparison",
+     "stem": "R and T are two different points in the xy-plane. The coordinates of R are (4, 5), and the slope of the line containing R and T is 3.",
+     "quantity_a": "The x-coordinate of T",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "R and T are two different points in the xy-plane. The coordinates of R are (4, 5), and the slope of the line containing R and T is 3.\nQuantity A Quantity B\nThe x-coordinate of T 2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 2
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 78,
+     "type": "quantitative_comparison",
+     "stem": "List K consists of 100 numbers between 20 and 40, and list M consists of 200 numbers between 30 and 50.",
+     "quantity_a": "The arithmetic mean of the numbers in list K",
+     "quantity_b": "The arithmetic mean of the numbers in list M",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "List K consists of 100 numbers between 20 and 40, and list M consists of 200 numbers between 30 and 50.\nQuantity A Quantity B\nThe arithmetic mean of the numbers in list K The arithmetic mean of the numbers in list M\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 3
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 79,
+     "type": "quantitative_comparison",
+     "stem": "(38)( )(Y 3): 38X+3",
+     "quantity_a": "Y",
+     "quantity_b": "9",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "(38)( )(Y 3): 38X+3\nQuantity A Quantity B\nY 9\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 4
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 80,
+     "type": "quantitative_comparison",
+     "stem": "x>0",
+     "quantity_a": "of x",
+     "quantity_b": "11% of x",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x>0\nQuantity A Quantity B\n% of x 11% of x\n© Quantity A is greater.\n< Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 5
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 81,
+     "type": "quantitative_comparison",
+     "stem": "1L A~ 4 / \\ l IY\\ £ d ~\\'\\ Q \\",
+     "quantity_a": "RS",
+     "quantity_b": "3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "|\n1L A~ 4\n/ ) \\ l\nIY\\ £ d ~\\'\\\nQ \\\nQuantity A Quantity B\nRS 3\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 6
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 82,
+     "type": "quantitative_comparison",
+     "stem": "A D G ABCD is a square, AEFG is a rectangle, and BE=DG.",
+     "quantity_a": "The area of square ABCD",
+     "quantity_b": "The area of rectangle AEFG",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "A D G\nABCD is a square, AEFG is a rectangle, and BE=DG.\nQuantity A Quantity B\nThe area of square ABCD The area of rectangle AEFG\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 7
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 83,
+     "type": "quantitative_comparison",
+     "stem": "For all positive integer n, the function f is defined by the equation f(n) = n(\";l) m is a positive integer",
+     "quantity_a": "(-1 )t\"(4m+l )",
+     "quantity_b": "(-1 )f(4m+2)",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "For all positive integer n, the function f is defined by the equation f(n) = n(\";l)\nm is a positive integer\nQuantity A Quantity B\n(-1 )t\"(4m+l ) (-1 )f(4m+2)\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 84,
+     "type": "quantitative_comparison",
+     "stem": "N is a two-digit integer. The units digit of N2 is 9.",
+     "quantity_a": "The units digit of N",
+     "quantity_b": "6",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "N is a two-digit integer. The units digit of N2 is 9.\nQuantity A Quantity B\nThe units digit of N 6\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 9
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 85,
+     "type": "quantitative_comparison",
+     "stem": "In the figure, line segment RM, SM, and TM bisect the angles of ARST.",
+     "quantity_a": "X+y",
+     "quantity_b": "33",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In the figure, line segment RM, SM, and TM bisect the angles of ARST.\nQuantity A Quantity B\n— X+y 33\n© Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "8",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "9",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 86,
+     "type": "quantitative_comparison",
+     "stem": "The equation x> - x>-2x=0 has three different roots.",
+     "quantity_a": "The product of the three roots",
+     "quantity_b": "-2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The equation x> - x>-2x=0 has three different roots.\nQuantity A Quantity B\nThe product of the three roots -2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 1
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 87,
+     "type": "quantitative_comparison",
+     "stem": "x#z-land x #0",
+     "quantity_a": "1 1+ X",
+     "quantity_b": "X x+1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x#z-land x #0\nQuantity A Quantity B\n1 X\nx+1\n1+\nX\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 2
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 88,
+     "type": "quantitative_comparison",
+     "stem": "y 1 4 e (4, 6) 1s the center of the circle above.",
+     "quantity_a": "The radius of the circle",
+     "quantity_b": "6",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "y\n1\n4 e\n(4, 6) 1s the center of the circle above.\nQuantity A Quantity B\nThe radius of the circle 6\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 3
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 89,
+     "type": "quantitative_comparison",
+     "stem": "IxI <6 and lyl < 4 x and y are integers, where x#0. M is the greatest possible value of I%I.",
+     "quantity_a": "M",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "IxI <6 and lyl < 4\nx and y are integers, where x#0. M is the greatest possible value of I%I.\nQuantity A Quantity B\nM 1\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 4
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 90,
+     "type": "quantitative_comparison",
+     "stem": "The function f is defined for all numbers x by f(2x)=x2-2x+8.",
+     "quantity_a": "f(6)",
+     "quantity_b": "12",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The function f is defined for all numbers x by f(2x)=x2-2x+8.\nQuantity A Quantity B\nf(6) 12\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 5
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 91,
+     "type": "quantitative_comparison",
+     "stem": "X #-2",
+     "quantity_a": "(x+2)x",
+     "quantity_b": "(x+2)(x-2)",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "X #-2\nQuantity A Quantity B\n(x+2)x (x+2)(x-2)\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 92,
+     "type": "quantitative_comparison",
+     "stem": "I 5 <r<l1",
+     "quantity_a": "2r",
+     "quantity_b": "N",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given"
+     ],
+     "raw_text": "I\n5 <r<l1\nQuantity A Quantity B\n2r N\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 7
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 93,
+     "type": "quantitative_comparison",
+     "stem": "In a competition, a certain contestant scored either 2 points or 4 points in each round of the competition. This contestant’s average (arithmetic mean) score for the entire competition was 3.8 points per round.",
+     "quantity_a": "9 times the number of rounds in which the contestant scored 2 points",
+     "quantity_b": "The number of rounds in which the contestant scored 4 points",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In a competition, a certain contestant scored either 2 points or 4 points in each round of the competition. This contestant’s average\n(arithmetic mean) score for the entire competition was 3.8 points per round.\nQuantity A Quantity B\n9 times the number of rounds in which the contestant The number of rounds in which the contestant scored\nscored 2 points 4 points\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 94,
+     "type": "quantitative_comparison",
+     "stem": "In a list of 350 different positive integers, 70 percent of the integers are less than 500, and the least integer is x.",
+     "quantity_a": "The greatest possible value of x",
+     "quantity_b": "255",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In a list of 350 different positive integers, 70 percent of the integers are less than 500, and the least integer is x.\nQuantity A Quantity B\nThe greatest possible value of x 255\n© Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 9
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 95,
+     "type": "quantitative_comparison",
+     "stem": "The area of square S is twice the area of square T.",
+     "quantity_a": "The length of a diagonal of square T",
+     "quantity_b": "The length of a side of square S",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The area of square S is twice the area of square T.\nQuantity A Quantity B\nThe length of a diagonal of square T The length of a side of square S\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "9",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "10",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 96,
+     "type": "quantitative_comparison",
+     "stem": "n is an integer such that 111 < n < 114.",
+     "quantity_a": "The remainder when n is divided by 31",
+     "quantity_b": "16",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n is an integer such that 111 < n < 114.\nQuantity A Quantity B\nThe remainder when n is divided by 31 16\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 1
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 97,
+     "type": "quantitative_comparison",
+     "stem": "Triangular region T has sides of lengths 13, 13 and 10.",
+     "quantity_a": "The area of region T",
+     "quantity_b": "65",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Triangular region T has sides of lengths 13, 13 and 10.\nQuantity A Quantity B\nThe area of region T 65\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 2
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 98,
+     "type": "quantitative_comparison",
+     "stem": "A certain truck takes 10 trips to transport 2,000 cartons from warehouse A to warehouse B. For each trip except the 10\" trip, the truck is loaded to its full carrying capacity of x cartons. On the 10\" trip, the truck is loaded with the remaining cartons.",
+     "quantity_a": "X",
+     "quantity_b": "210",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "A certain truck takes 10 trips to transport 2,000 cartons from warehouse A to warehouse B. For each trip except the 10\" trip, the truck\nis loaded to its full carrying capacity of x cartons. On the 10\" trip, the truck is loaded with the remaining cartons.\nQuantity A Quantity B\nX 210\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 3
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 99,
+     "type": "quantitative_comparison",
+     "stem": "xly71>0",
+     "quantity_a": "x! y-!",
+     "quantity_b": "X y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "xly71>0\nQuantity A Quantity B\nx! X\ny-!\ny\n© Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 100,
+     "type": "quantitative_comparison",
+     "stem": "List K consists of 100 numbers between 20 and 40, and list M consists of 200 numbers between 30 and 50.",
+     "quantity_a": "The arithmetic mean of the numbers in list K",
+     "quantity_b": "The arithmetic mean of the numbers in list M",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "List K consists of 100 numbers between 20 and 40, and list M consists of 200 numbers between 30 and 50.\nQuantity A Quantity B\nThe arithmetic mean of the numbers in list K The arithmetic mean of the numbers in list M\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 5
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 101,
+     "type": "quantitative_comparison",
+     "stem": "x and y are positive integers, and x=10y+2",
+     "quantity_a": "The value of the tens digit of x",
+     "quantity_b": "The value of the units digit of y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x and y are positive integers, and x=10y+2\nQuantity A Quantity B\nThe value of the tens digit of x The value of the units digit of y\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 6
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 102,
+     "type": "quantitative_comparison",
+     "stem": "The circumference of a certain circular region is y.",
+     "quantity_a": "The area of the circular region",
+     "quantity_b": "YT:",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The circumference of a certain circular region is y.\nQuantity A Quantity B\nThe area of the circular region YT:\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 7
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 103,
+     "type": "quantitative_comparison",
+     "stem": "P R PQ=QR The area of the shaded triangular region is % the area of triangular region PQR.",
+     "quantity_a": "+(PR)",
+     "quantity_b": "PS",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "P R\nPQ=QR\nThe area of the shaded triangular region is % the area of triangular region PQR.\nQuantity A Quantity B\nPS\n+(PR)\n< Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 8
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 104,
+     "type": "quantitative_comparison",
+     "stem": "Sets R, S, and T are nonempty, and each has the same number of elements. The sets RNS, RNT, and SNT are nonempty, and each has the same number of elements. The set RNSNT is empty. Set V consists of all the elements in R that are not in S.",
+     "quantity_a": "3 times the number of elements in V",
+     "quantity_b": "The number of elements in the set RuSuT",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Sets R, S, and T are nonempty, and each has the same number of elements. The sets RNS, RNT, and SNT are nonempty, and each has\nthe same number of elements. The set RNSNT is empty. Set V consists of all the elements in R that are not in S.\nQuantity A Quantity B\n3 times the number of elements in V The number of elements in the set RuSuT\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 9
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 105,
+     "type": "quantitative_comparison",
+     "stem": "Last month a recycling facility received 175 used automobile batteries, all of which arrived at the facility in crates. Each of these crates contained 19, 20, or 21 used automobile batteries.",
+     "quantity_a": "The number of crates containing used automatic batteries that arrived at the facility last month",
+     "quantity_b": "9",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Last month a recycling facility received 175 used automobile batteries, all of which arrived at the facility in crates. Each of these crates\ncontained 19, 20, or 21 used automobile batteries.\nQuantity A Quantity B\nThe number of crates containing used automatic 9\nbatteries that arrived at the facility last month\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "10",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "11",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 106,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "(4x)(3(-2x + 1))",
+     "quantity_b": "(D(3x)(1 - 2x)",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\n(4x)(3(-2x + 1)) (D(3x)(1 - 2x)\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 1
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 107,
+     "type": "quantitative_comparison",
+     "stem": "C, and C; are two circles in the xy-plane. The center of circle C; is inside circle C,.",
+     "quantity_a": "The number of points at which C; and C; Intersect",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "C, and C; are two circles in the xy-plane.\nThe center of circle C; is inside circle C,.\nQuantity A Quantity B\nThe number of points at which C; and C; Intersect 1\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 2
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 108,
+     "type": "quantitative_comparison",
+     "stem": "The average (arithmetic mean) of n numbers is 26. One number is discarded, and the average of the remaining numbers is 25.5.",
+     "quantity_a": "The discarded number",
+     "quantity_b": "26",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The average (arithmetic mean) of n numbers is 26. One number is discarded, and the average of the remaining numbers is 25.5.\nQuantity A Quantity B\nThe discarded number 26\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 3
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 109,
+     "type": "quantitative_comparison",
+     "stem": "1,2.4,8.16...... The first five terms of an infinite sequence are shown above. Each term after the first term is 2 times the preceding term. n is an odd integer greater than 50.",
+     "quantity_a": "The average (arithmetic mean) of the first n terms of the sequence",
+     "quantity_b": "The median (arithmetic mean) of the first n terms of the sequence",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "1,2.4,8.16......\nThe first five terms of an infinite sequence are shown above. Each term after the first term is 2 times the preceding term.\nn is an odd integer greater than 50.\nQuantity A Quantity B\nThe average (arithmetic mean) of the first n terms of The median (arithmetic mean) of the first n terms of\nthe sequence the sequence\nO Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 4
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 110,
+     "type": "quantitative_comparison",
+     "stem": "1 _ X+_-=2 X",
+     "quantity_a": "x>+L X=",
+     "quantity_b": "G 1 x3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "1 _\nX+_-=2\nX\nQuantity A Quantity B\nx>+L G 1\nx3\nX=\n© Quantity A is greater.\n< Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 5
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 111,
+     "type": "quantitative_comparison",
+     "stem": "2.4_ 1 m-n 16",
+     "quantity_a": "n’",
+     "quantity_b": "4m",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "2.4_ 1\nm-n 16\nQuantity A Quantity B\n4m\nn’\n© Quantity A is greater.\n< Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 112,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The remainder when 11,999,999 is divided by 12",
+     "quantity_b": "11",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\nThe remainder when 11,999,999 is divided by 12 11\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 7
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 113,
+     "type": "quantitative_comparison",
+     "stem": "Dr. Bradley treated a different number of patients on each of the 5 working days last week, and the least number of patients treated on any of the days was 20. No patient was treated on more than one day.",
+     "quantity_a": "The least possible total number of patients that Dr. Bradley treated on the 5 working days last week",
+     "quantity_b": "110",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Dr. Bradley treated a different number of patients on each of the 5 working days last week, and the least number of patients treated on\nany of the days was 20. No patient was treated on more than one day.\nQuantity A Quantity B\nThe least possible total number of patients that Dr. 110\nBradley treated on the 5 working days last week\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 114,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The area of the region enclosed by the polygon",
+     "quantity_b": "42x",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\nThe area of the region enclosed by the polygon 42x\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 9
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 115,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "100!",
+     "quantity_b": "(501",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\n100!\n(501\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "11",
+      "number": 10
+     },
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "group": "12",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 116,
+     "type": "quantitative_comparison",
+     "stem": "Yesterday, 40 percent of the employees who were at work at Company X left for the day before 5 P.M and 70 percent of the remaining employees left for the day before 6 P.M.",
+     "quantity_a": "The percent of the employees at Company X yesterday who did not leave for the day before 6 P.M",
+     "quantity_b": "20%",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Yesterday, 40 percent of the employees who were at work at Company X left for the day before 5 P.M and 70 percent of the remaining\nemployees left for the day before 6 P.M.\nQuantity A Quantity B\nThe percent of the employees at Company X 20%\nyesterday who did not leave for the day before 6 P.M\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 1
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 117,
+     "type": "quantitative_comparison",
+     "stem": "A list of 6 nonzero numbers has a range of 20. For every number in the list, the negative of the number is also in the list.",
+     "quantity_a": "The value of the greatest number in the list",
+     "quantity_b": "10",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "A list of 6 nonzero numbers has a range of 20. For every number in the list, the negative of the number is also in the list.\nQuantity A Quantity B\nThe value of the greatest number in the list 10\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 2
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 118,
+     "type": "quantitative_comparison",
+     "stem": "1, is parallel to 1,",
+     "quantity_a": "X",
+     "quantity_b": "y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "1, is parallel to 1,\nQuantity A Quantity B\nX y\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 3
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 119,
+     "type": "quantitative_comparison",
+     "stem": "In the sequence, each term after the first two terms is the absolute value of the difference of the two preceding terms.",
+     "quantity_a": "The first number to occur three times in the sequence",
+     "quantity_b": "(98]",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In the sequence, each term after the first two terms is the absolute value of the difference of the two preceding terms.\nQuantity A Quantity B\nThe first number to occur three times in the sequence\n(98]\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 4
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 120,
+     "type": "quantitative_comparison",
+     "stem": "The median of the five measurements in set X is 65 and the median of the five measurements in set Y is 75. All ten measurements in sets X and Y are between 60 and 80.",
+     "quantity_a": "The median of the ten measurements in sets X and Y combined",
+     "quantity_b": "70",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The median of the five measurements in set X is 65 and the median of the five measurements in set Y is 75. All ten measurements in\nsets X and Y are between 60 and 80.\nQuantity A Quantity B\nThe median of the ten measurements in sets X and Y 70\ncombined\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 5
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 121,
+     "type": "quantitative_comparison",
+     "stem": "[3r+2l=r+6",
+     "quantity_a": "r",
+     "quantity_b": "0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "[3r+2l=r+6\nQuantity A Quantity B\nr 0\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 122,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "89!-881-87!",
+     "quantity_b": "882 « 87!",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\n89!-881-87! 882 « 87!\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 7
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 123,
+     "type": "quantitative_comparison",
+     "stem": "n is the greatest integer for which 252° is divisible by 6\". Quantity A n 10",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n is the greatest integer for which 252° is divisible by 6\".\nQuantity A\nn 10\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 124,
+     "type": "quantitative_comparison",
+     "stem": "p and r are different prime numbers greater than 3",
+     "quantity_a": "The number of positive factors of pr2",
+     "quantity_b": "The number of positive factors of (p + 3)(r + 3)",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "p and r are different prime numbers greater than 3\nQuantity A Quantity B\nThe number of positive factors of pr2 The number of positive factors of (p + 3)(r + 3)\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 9
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 125,
+     "type": "quantitative_comparison",
+     "stem": "k is randomly selected from the set of integers from 1 to 100, inclusive.",
+     "quantity_a": "The probability that (k)(k+1)(k+2)(k+3) (k+4) is divisible by 20",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "k is randomly selected from the set of integers from 1 to 100, inclusive.\nQuantity A Quantity B\nThe probability that (k)(k+1)(k+2)(k+3) (k+4) is 1\ndivisible by 20\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "12",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "13",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 126,
+     "type": "quantitative_comparison",
+     "stem": "On the number line, points R, S, and T have coordinates r, s, and t, respectively, where r=2t. Point R is to the right of point S, and point T is to the left of point R.",
+     "quantity_a": "t",
+     "quantity_b": "S",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "On the number line, points R, S, and T have coordinates r, s, and t, respectively, where r=2t. Point R is to the right of point S, and point\nT is to the left of point R.\nQuantity A Quantity B\nt S\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 1
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 127,
+     "type": "quantitative_comparison",
+     "stem": "In triangle ABC shown, AB=BC and the measure of angle BAC is 58 degrees.",
+     "quantity_a": "AC",
+     "quantity_b": "AB",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In triangle ABC shown, AB=BC and the measure of angle BAC is 58 degrees.\nQuantity A Quantity B\nAC AB\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 2
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 128,
+     "type": "quantitative_comparison",
+     "stem": "a>1",
+     "quantity_a": "a a-1",
+     "quantity_b": "arl :",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "a>1\nQuantity A Quantity B\na arl\n:\na-1\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 3
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 129,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The average (arithmetic mean) of r, s and t",
+     "quantity_b": "1 = 3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\n1\nThe average (arithmetic mean) of r, s and t =\n3\n© Quantity A is greater.\n< Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 4
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 130,
+     "type": "quantitative_comparison",
+     "stem": "x and y are integers 9%* =81",
+     "quantity_a": "X",
+     "quantity_b": "y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x and y are integers\n9%* =81\nQuantity A Quantity B\nX y\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 5
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 131,
+     "type": "quantitative_comparison",
+     "stem": "In a quality control study, 200 boxes of brackets were examined; each box contained 50 brackets. For each box, the ratio, f, of the number of defective brackets in the box to the total number of brackets in the box was recorded. The number of defectives per box varied from 1 to 12, inclusive.",
+     "quantity_a": "The sum of the 200 values of f",
+     "quantity_b": "The sum of the squares of the 200 values of f",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In a quality control study, 200 boxes of brackets were examined; each box contained 50 brackets. For each box, the ratio, f, of the\nnumber of defective brackets in the box to the total number of brackets in the box was recorded. The number of defectives per box\nvaried from 1 to 12, inclusive.\nQuantity A Quantity B\nThe sum of the 200 values of f The sum of the squares of the 200 values of f\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 6
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 132,
+     "type": "quantitative_comparison",
+     "stem": "A\\ _(5r~ 8) / b6 (12r-6)",
+     "quantity_a": "r",
+     "quantity_b": "12",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "A\\ _(5r~ 8)\n/\nb6 (12r-6)\nQuantity A Quantity B\nr 12\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 7
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 133,
+     "type": "quantitative_comparison",
+     "stem": "T, T2, T3,......... N | T The sequence shown is defined by T; = 2 and Tyy; = % Ty for each positive integer k.",
+     "quantity_a": "T5",
+     "quantity_b": "(3 ! )T16",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "T, T2, T3,......... N | T\nThe sequence shown is defined by T; = 2 and Tyy; = % Ty for each positive integer k.\nQuantity A Quantity B\nT5 (3 ! )T16\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 134,
+     "type": "quantitative_comparison",
+     "stem": "n is an integer greater than 3.",
+     "quantity_a": "The fraction of the integers greater than 1 and less than n that are prime numbers",
+     "quantity_b": "|-",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n is an integer greater than 3.\nQuantity A Quantity B\nThe fraction of the integers greater than 1 and less\n|-\nthan n that are prime numbers\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 9
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 135,
+     "type": "quantitative_comparison",
+     "stem": "T={2,3,4,5,6,7,8}",
+     "quantity_a": "The total number of positive 4-digit integers that can be formed where each digit is in set T and the 4 digits in each 4-digit integer are different from each other",
+     "quantity_b": "(7)(6)(5)(4)",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "T={2,3,4,5,6,7,8}\nQuantity A Quantity B\nThe total number of positive 4-digit integers that can (7)(6)(5)(4)\nbe formed where each digit is in set T and the 4 digits\nin each 4-digit integer are different from each other\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "13",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "14",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 136,
+     "type": "quantitative_comparison",
+     "stem": "The circle on the left has radius r and center O, and the circle on the right has radius s and center P. The lengths of arcs ABC and DEF are both equal to 3,and r < s < 3.",
+     "quantity_a": "X",
+     "quantity_b": "y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information."
+     ],
+     "raw_text": "The circle on the left has radius r and center O, and the circle on the right has radius s and center P. The lengths of arcs ABC and DEF\nare both equal to 3,and r < s < 3.\nQuantity A Quantity B\nX y\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 1
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 137,
+     "type": "quantitative_comparison",
+     "stem": "Q is a set of 36 different numbers with the property that if p is in Q, then -p is also in Q. The number 25 is in Q.",
+     "quantity_a": "The range of the numbers in Q",
+     "quantity_b": "40",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information."
+     ],
+     "raw_text": "Q is a set of 36 different numbers with the property that if p is in Q, then -p is also in Q. The number 25 is in Q.\nQuantity A Quantity B\nThe range of the numbers in Q 40\n© Quantity A is greater.\nO Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 2
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 138,
+     "type": "quantitative_comparison",
+     "stem": "The circumference of circle C is equal to the perimeter of square S.",
+     "quantity_a": "The ratio of the area enclosed by C to the area enclosed by S",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information."
+     ],
+     "raw_text": "The circumference of circle C is equal to the perimeter of square S.\nQuantity A Quantity B\nThe ratio of the area enclosed by C to the area 1\nenclosed by S\n© Quantity A is greater.\nO Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 3
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 139,
+     "type": "quantitative_comparison",
+     "stem": "Dr. Bradley treated a different number of patients on each of the 5 working days last week, and the least number of patients treated on any of the days was 20. No patient was treated on more than one day.",
+     "quantity_a": "The least possible total number of patients that Dr. Bradley treated on the 5 working days last week",
+     "quantity_b": "110",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Dr. Bradley treated a different number of patients on each of the 5 working days last week, and the least number of patients treated on\nany of the days was 20. No patient was treated on more than one day.\nQuantity A Quantity B\nThe least possible total number of patients that Dr. 110\nBradley treated on the 5 working days last week\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 4
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 140,
+     "type": "quantitative_comparison",
+     "stem": "In the xy-plane, S is the set of all points (c, d) for which ¢ and d are both integers.",
+     "quantity_a": "The number of points in S that are a distance of 2 units from the point (7, 5)",
+     "quantity_b": "4+",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information."
+     ],
+     "raw_text": "In the xy-plane, S is the set of all points (c, d) for which ¢ and d are both integers.\nQuantity A Quantity B\nThe number of points in S that are a distance of 2 4+\nunits from the point (7, 5)\n© Quantity A is greater.\nO Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 5
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 141,
+     "type": "quantitative_comparison",
+     "stem": "x%=4 and y*=1",
+     "quantity_a": "(x—y)?",
+     "quantity_b": "3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information."
+     ],
+     "raw_text": "x%=4 and y*=1\nQuantity A Quantity B\n(x—y)? 3\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\n© The relationship cannot be determined from the information.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 142,
+     "type": "quantitative_comparison",
+     "stem": "a and b are integers, and a2+b%=100. Quantity A a+b 10",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information."
+     ],
+     "raw_text": "a and b are integers, and a2+b%=100.\nQuantity A\na+b 10\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\n© The relationship cannot be determined from the information.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 7
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 143,
+     "type": "quantitative_comparison",
+     "stem": "n is a positive integer.",
+     "quantity_a": "The remainder when 3*™2 + 5 is divided by 10",
+     "quantity_b": "4",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n is a positive integer.\nQuantity A Quantity B\nThe remainder when 3*™2 + 5 is divided by 10 4\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 144,
+     "type": "quantitative_comparison",
+     "stem": "I S equals the area of a square region (not shown) with sides of length 2x.",
+     "quantity_a": "The area of the region enclosed by the pentagon shown",
+     "quantity_b": "S",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "I\nS equals the area of a square region (not shown) with sides of length 2x.\nQuantity A Quantity B\nThe area of the region enclosed by the pentagon % S\nshown\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 9
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 145,
+     "type": "quantitative_comparison",
+     "stem": "Square ABCD has sides of length 1. Arc AC is an arc of the circle of radius 1 centered at B. Arc BD is an arc of the circle of radius 1 centered at A. These arcs divide the square into four regions, Sy, S>,S3, and S4.",
+     "quantity_a": "The area of region S| minus the area of region S3",
+     "quantity_b": "-1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Square ABCD has sides of length 1. Arc AC is an arc of the circle of radius 1 centered at B. Arc BD is an arc of the circle of radius 1\ncentered at A. These arcs divide the square into four regions, Sy, S>,S3, and S4.\nQuantity A Quantity B\nThe area of region S| minus the area of region S3 % -1\n© Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "14",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "15",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 146,
+     "type": "quantitative_comparison",
+     "stem": "abz0",
+     "quantity_a": "Va2 + b2",
+     "quantity_b": "Va2 +Vb?",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "abz0\nQuantity A Quantity B\nVa2 + b2 Va2 +Vb?\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 1
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 147,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "(5146!) (6!+7!)",
+     "quantity_b": "1 6",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\n(5146!)\n1\n(6!+7!) 6\n© Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 2
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 148,
+     "type": "quantitative_comparison",
+     "stem": "The speed of light is 3 - 10® meters per second, rounded to the nearest 10® meters per second. A \"light-hour\" is the distance that light travels in an hour.",
+     "quantity_a": "The number of kilometers in a light-hour",
+     "quantity_b": "10'°",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The speed of light is 3 - 10® meters per second, rounded to the nearest 10® meters per second. A \"light-hour\" is the distance that light\ntravels in an hour.\nQuantity A Quantity B\nThe number of kilometers in a light-hour 10'°\nO Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\n© The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 3
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 149,
+     "type": "quantitative_comparison",
+     "stem": "y+5 > X",
+     "quantity_a": "y+2",
+     "quantity_b": "x-2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "y+5 > X\nQuantity A Quantity B\nx-2\ny+2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 150,
+     "type": "quantitative_comparison",
+     "stem": "R 1) S T In quadrilateral QRST, the length of RS is less than the length of QT, and RS is parallel to QT.",
+     "quantity_a": "The length of QR",
+     "quantity_b": "The length of ST",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "R\n1) S\nT\nIn quadrilateral QRST, the length of RS is less than the length of QT, and RS is parallel to QT.\nQuantity A Quantity B\nThe length of QR The length of ST\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 5
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 151,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The standard deviation of the numbers 45, 64, 83, and 53",
+     "quantity_b": "The standard deviation of the numbers 55, 81,47, and 62",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\nThe standard deviation of the numbers 45, 64, 83, and The standard deviation of the numbers 55, 81,47, and\n53 62\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 6
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 152,
+     "type": "quantitative_comparison",
+     "stem": "5 2 x>0and;—7X“=x",
+     "quantity_a": "X",
+     "quantity_b": "5",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "5 2\nx>0and;—7X“=x\nQuantity A Quantity B\nX 5\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 7
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 153,
+     "type": "quantitative_comparison",
+     "stem": "Answer r>0",
+     "quantity_a": "The area of a circular region with radius r",
+     "quantity_b": "The area of a circular region with radius r?",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Check Answer\nr>0\nQuantity A Quantity B\nThe area of a circular region with radius r The area of a circular region with radius r?\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 8
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 154,
+     "type": "quantitative_comparison",
+     "stem": "m is an odd integer greater than 1.",
+     "quantity_a": "The greatest prime factor of 2m",
+     "quantity_b": "The greatest prime factor of m?",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "m is an odd integer greater than 1.\nQuantity A Quantity B\nThe greatest prime factor of 2m The greatest prime factor of m?\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 9
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 155,
+     "type": "quantitative_comparison",
+     "stem": "A circle has an arc of length 16, which is 20 percent of the circumference of the circle.",
+     "quantity_a": "The area of the circle",
+     "quantity_b": "1600 It",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "A circle has an arc of length 16, which is 20 percent of the circumference of the circle.\nQuantity A Quantity B\n1600\nThe area of the circle\nIt\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "15",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "16",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 156,
+     "type": "quantitative_comparison",
+     "stem": "y=2x+1, where x > 0.",
+     "quantity_a": "The percent increase in the value of y when the value of x is increased by 10%",
+     "quantity_b": "10%",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "y=2x+1, where x > 0.\nQuantity A Quantity B\nThe percent increase in the value of y when the value 10%\nof x is increased by 10%\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 1
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 157,
+     "type": "quantitative_comparison",
+     "stem": "X is the sum of all the even positive integers less than or equal to 50. Y is the sum of all the odd positive integers less than or equal to 49.",
+     "quantity_a": "X-Y",
+     "quantity_b": "25",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "X is the sum of all the even positive integers less than or equal to 50.\nY is the sum of all the odd positive integers less than or equal to 49.\nQuantity A Quantity B\nX-Y 25\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 2
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 158,
+     "type": "quantitative_comparison",
+     "stem": "When working at their respective rates, machine A produces 50 vases per hour and machine B produces 60 vases per hour.",
+     "quantity_a": "The total number of vases machine A produces",
+     "quantity_b": "The total number of vases machine B produces",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "When working at their respective rates, machine A produces 50 vases per hour and machine B produces 60 vases per hour.\nQuantity A Quantity B\nThe total number of vases machine A produces The total number of vases machine B produces\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 3
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 159,
+     "type": "quantitative_comparison",
+     "stem": "13r+2l=r+6",
+     "quantity_a": "r",
+     "quantity_b": "0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "13r+2l=r+6\nQuantity A Quantity B\nr 0\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 160,
+     "type": "quantitative_comparison",
+     "stem": "x((75 +y) + (15 -y)) =900",
+     "quantity_a": "Xy",
+     "quantity_b": "10",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x((75 +y) + (15 -y)) =900\nQuantity A Quantity B\nXy 10\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 5
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 161,
+     "type": "quantitative_comparison",
+     "stem": "In the figure, point A is the center of the circle and points B and D lies on the circle. The length of DC is one-half of the length of AD.",
+     "quantity_a": "The area of sector ABD",
+     "quantity_b": "The area of triangle ABC",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "In the figure, point A is the center of the circle and points B and D lies on the circle. The length of DC is one-half of the length of AD.\nQuantity A Quantity B\nThe area of sector ABD The area of triangle ABC\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 6
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 162,
+     "type": "quantitative_comparison",
+     "stem": "AMNO is inscribed in semicircle MNO with radius r.",
+     "quantity_a": "Y. x2+y’",
+     "quantity_b": "A 4r2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "AMNO is inscribed in semicircle MNO with radius r.\nQuantity A Quantity B\nY. ) A\n4r2\nx2+y’\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 7
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 163,
+     "type": "quantitative_comparison",
+     "stem": "p, s, and t are probabilitiesand 0 < p < s < t.",
+     "quantity_a": "p+ st",
+     "quantity_b": "s(p+1t)",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "p, s, and t are probabilitiesand 0 < p < s < t.\nQuantity A Quantity B\np+ st s(p+1t)\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 8
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 164,
+     "type": "quantitative_comparison",
+     "stem": "The positive numbers a, b, ¢, d, e, and f are different from each other.",
+     "quantity_a": "The range of the numbers a, b, ¢, d, e, and f",
+     "quantity_b": "The range of the numbers aZ, bz, c2, dz, e2 and f?",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The positive numbers a, b, ¢, d, e, and f are different from each other.\nQuantity A Quantity B\nThe range of the numbers a, b, ¢, d, e, and f The range of the numbers aZ, bz, c2, dz, e2 and f?\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 9
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 165,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The remainder when 2°? is divided by 3",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\nThe remainder when 2°? is divided by 3 1\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "16",
+      "number": 10
+     },
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "group": "17",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 166,
+     "type": "quantitative_comparison",
+     "stem": "a+b=5",
+     "quantity_a": "2)+( +b)",
+     "quantity_b": "6",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "a+b=5\nQuantity A Quantity B\n@@+ 2)+( +b) 6\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 1
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 167,
+     "type": "quantitative_comparison",
+     "stem": "P, Q, and T are three distinct points in a plane.",
+     "quantity_a": "The number of lines in the plane that pass through points P, Q and T",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "P, Q, and T are three distinct points in a plane.\nQuantity A Quantity B\nThe number of lines in the plane that pass through 1\npoints P, Q and T\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 2
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 168,
+     "type": "quantitative_comparison",
+     "stem": "When the positive number k is multiplied by itself, the result is % of k.",
+     "quantity_a": "k",
+     "quantity_b": "1 4",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "When the positive number k is multiplied by itself, the result is % of k.\nQuantity A Quantity B\nk 1\n4\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 3
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 169,
+     "type": "quantitative_comparison",
+     "stem": "Answer The set S consists of all of the different ordered pairs (x, y) for which x is a positive integer less than 50 and y = % x + 10.",
+     "quantity_a": "The number of ordered pairs in S for which y is not an integer",
+     "quantity_b": "25",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Check Answer\nThe set S consists of all of the different ordered pairs (x, y) for which x is a positive integer less than 50 and y = % x + 10.\nQuantity A Quantity B\nThe number of ordered pairs in S for which y is not 25\nan integer\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 4
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 170,
+     "type": "quantitative_comparison",
+     "stem": "The sum of 101 consecutive even integers is 20,200.",
+     "quantity_a": "The average (arithmetic mean) of the 101 integers",
+     "quantity_b": "The median of the 101 integers",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The sum of 101 consecutive even integers is 20,200.\nQuantity A Quantity B\nThe average (arithmetic mean) of the 101 integers The median of the 101 integers\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 5
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 171,
+     "type": "quantitative_comparison",
+     "stem": "Michael ate % of the cookies in a full jar of cookies, and Tess ate % of the remaining cookies in the jar.",
+     "quantity_a": "The fraction of the cookies in the full jar that were not eaten by either Michael or Tess",
+     "quantity_b": "%",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Michael ate % of the cookies in a full jar of cookies, and Tess ate % of the remaining cookies in the jar.\nQuantity A Quantity B\nThe fraction of the cookies in the full jar that were not %\neaten by either Michael or Tess\n© Quantity A is greater.\n© Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 6
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 172,
+     "type": "quantitative_comparison",
+     "stem": "Triangle ABC is equilateral. Vertices P, Q, and R of triangle PQR lie on sides AB, AC, and BC, respectively.",
+     "quantity_a": "The sum of the measures of two of the interior angles of triangle ABC",
+     "quantity_b": "The sum of the measures of two of the interior angles of triangle PQR",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Triangle ABC is equilateral. Vertices P, Q, and R of triangle PQR lie on sides AB, AC, and BC, respectively.\nQuantity A Quantity B\nThe sum of the measures of two of the interior angles The sum of the measures of two of the interior angles\nof triangle ABC of triangle PQR\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 7
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 173,
+     "type": "quantitative_comparison",
+     "stem": "n is a positive integer.",
+     "quantity_a": "The remainder when 3*\" is divided by 10",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n is a positive integer.\nQuantity A Quantity B\nThe remainder when 3*\" is divided by 10 1\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 8
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 174,
+     "type": "quantitative_comparison",
+     "stem": "Polygon P has n sides (n>4) .",
+     "quantity_a": "180 more than the sum of the degree measures of the interior angles of P",
+     "quantity_b": "The sum of the degree measures of the interior angles of a polygon with n+1 sides",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Polygon P has n sides (n>4) .\nQuantity A Quantity B\n180 more than the sum of the degree measures of the The sum of the degree measures of the interior angles\ninterior angles of P of a polygon with n+1 sides\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 9
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 175,
+     "type": "quantitative_comparison",
+     "stem": "0<x¥Y<l y is an integer",
+     "quantity_a": "y",
+     "quantity_b": "0",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "0<x¥Y<l\ny is an integer\nQuantity A Quantity B\ny 0\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "17",
+      "number": 10
+     },
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "group": "18",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 176,
+     "type": "quantitative_comparison",
+     "stem": "Square ABCD is inscribed in a circle of radius 3.",
+     "quantity_a": "The area of square region ABCD",
+     "quantity_b": "20",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity b is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Square ABCD is inscribed in a circle of radius 3.\nQuantity A Quantity B\nThe area of square region ABCD 20\nO Quantity A is greater.\nO Quantity b is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 1
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 177,
+     "type": "quantitative_comparison",
+     "stem": "1 Six more than 5 of the number r equals to 14. Three fewer than the square root of the number w equals 1.",
+     "quantity_a": "r",
+     "quantity_b": "\"",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "1\nSix more than 5 of the number r equals to 14.\nThree fewer than the square root of the number w equals 1.\nQuantity A Quantity B\nr \"\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 2
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 178,
+     "type": "quantitative_comparison",
+     "stem": "B < D 4 E ABDE is a rectangle.",
+     "quantity_a": "The sum of the areas of triangular regions ABC and CDE",
+     "quantity_b": "The area of triangular region ACE",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "B < D\n4 E\nABDE is a rectangle.\nQuantity A Quantity B\nThe sum of the areas of triangular regions ABC and The area of triangular region ACE\nCDE\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 3
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 179,
+     "type": "quantitative_comparison",
+     "stem": "a and b are consecutive positive integers and a is less than b.",
+     "quantity_a": "aP",
+     "quantity_b": "b*",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "a and b are consecutive positive integers and a is less than b.\nQuantity A Quantity B\naP b*\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 180,
+     "type": "quantitative_comparison",
+     "stem": "Today a certain machine is worth 20 percent less than it was worth a year ago, and it is worth x percent less than it was worth two years ago. A year ago the machine was worth 20 percent less than it was worth two years ago.",
+     "quantity_a": "X",
+     "quantity_b": "40",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Today a certain machine is worth 20 percent less than it was worth a year ago, and it is worth x percent less than it was worth two years\nago. A year ago the machine was worth 20 percent less than it was worth two years ago.\nQuantity A Quantity B\nX 40\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 5
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 181,
+     "type": "quantitative_comparison",
+     "stem": "X, Y, and z are consecutive odd integers.",
+     "quantity_a": "X+y+z",
+     "quantity_b": "Xyz",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "X, Y, and z are consecutive odd integers.\nQuantity A Quantity B\nX+y+z Xyz\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 182,
+     "type": "quantitative_comparison",
+     "stem": "The average (arithmetic mean) of the six numbers a, b, ¢, d, e, and f is x. The average of ¢, d, e, and f is also x.",
+     "quantity_a": "a+b",
+     "quantity_b": "2x",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The average (arithmetic mean) of the six numbers a, b, ¢, d, e, and f is x. The average of ¢, d, e, and f is also x.\nQuantity A Quantity B\na+b 2x\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 7
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 183,
+     "type": "quantitative_comparison",
+     "stem": "2x +71 < 13",
+     "quantity_a": "2 X",
+     "quantity_b": "9",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "2x +71 < 13\nQuantity A Quantity B\n2\nX 9\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 8
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 184,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "(+/999,999,999 ++/1,000,000,001)>",
+     "quantity_b": "(+/999,999.999 ++/1,000,000,001)*",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\n(+/999,999,999 ++/1,000,000,001)> (+/999,999.999 ++/1,000,000,001)*\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 9
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 185,
+     "type": "quantitative_comparison",
+     "stem": "Probability Distributions of the Random Variables X and ¥",
+     "quantity_a": "The expected value of X",
+     "quantity_b": "The expected value of Y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Probability Distributions of the\nRandom Variables X and ¥\nQuantity A Quantity B\nThe expected value of X The expected value of Y\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "18",
+      "number": 10
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "group": "19",
+   "group_kind": "section",
+   "difficulty": "Medium",
+   "questions": [
+    {
+     "difficulty": "Medium",
+     "number": 1,
+     "page": 186,
+     "type": "quantitative_comparison",
+     "stem": "4 <x<2and-2<x<4",
+     "quantity_a": "IxI",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "4 <x<2and-2<x<4\nQuantity A Quantity B\nIxI 2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 1
+     },
+     "answer": "B"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 2,
+     "page": 187,
+     "type": "quantitative_comparison",
+     "stem": "PQST is a parallelogram and R is the midpoint of side PT.",
+     "quantity_a": "The area of triangular region PQR",
+     "quantity_b": "The area of triangular region RST",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "PQST is a parallelogram and R is the midpoint of side PT.\nQuantity A Quantity B\nThe area of triangular region PQR The area of triangular region RST\nO Quantity A is greater.\nO Quantity B is greater.\n© The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 2
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 3,
+     "page": 188,
+     "type": "quantitative_comparison",
+     "stem": "n is an integer.",
+     "quantity_a": "(_l)n(_l)n+2",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "n is an integer.\nQuantity A Quantity B\n(_l)n(_l)n+2 1\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 3
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 4,
+     "page": 189,
+     "type": "quantitative_comparison",
+     "stem": "2 Y X~ 2",
+     "quantity_a": "X",
+     "quantity_b": "Y",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "2 Y\nX~ 2\nQuantity A Quantity B\nX Y\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 4
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 5,
+     "page": 190,
+     "type": "quantitative_comparison",
+     "stem": "Terry deposits a total of $400 in two different accounts. One account pays 3 percent annual interest and the other pays 5 percent annual interest. The total yearly interest on these investments is $16.",
+     "quantity_a": "The amount of money that is invested in the account that pays 3 percent annual interest",
+     "quantity_b": "The amount of money that is invested in the account that pays 5 percent annual interest",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Terry deposits a total of $400 in two different accounts. One account pays 3 percent annual interest and the other pays 5 percent annual\ninterest. The total yearly interest on these investments is $16.\nQuantity A Quantity B\nThe amount of money that is invested in the account The amount of money that is invested in the account\nthat pays 3 percent annual interest that pays 5 percent annual interest\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 5
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 6,
+     "page": 191,
+     "type": "quantitative_comparison",
+     "stem": "The area of square region S is equal to the area of circular region C.",
+     "quantity_a": "The length of a diagonal of S",
+     "quantity_b": "The length of a diameter of C",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The area of square region S is equal to the area of circular region C.\nQuantity A Quantity B\nThe length of a diagonal of S The length of a diameter of C\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 6
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 7,
+     "page": 192,
+     "type": "quantitative_comparison",
+     "stem": "Set S consists of all three-digit positive integers that contain only the digits 1,2,3,4, or 5.",
+     "quantity_a": "The number of integers in S in which all three digits are different",
+     "quantity_b": "60",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Set S consists of all three-digit positive integers that contain only the digits 1,2,3,4, or 5.\nQuantity A Quantity B\nThe number of integers in S in which all three digits 60\nare different\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 7
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 8,
+     "page": 193,
+     "type": "quantitative_comparison",
+     "stem": "For a positive integer n, the remainder is 3 when it is divided by 7, and the remainder is R when it is divided by 4.",
+     "quantity_a": "R",
+     "quantity_b": "2",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "For a positive integer n, the remainder is 3 when it is divided by 7, and the remainder is R when it is divided by 4.\nQuantity A Quantity B\nR 2\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 8
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 9,
+     "page": 194,
+     "type": "quantitative_comparison",
+     "stem": "x> -1",
+     "quantity_a": "3 —",
+     "quantity_b": "3",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity b is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "x> -1\nQuantity A Quantity B\n3\n— 3\n< Quantity A is greater.\n< Quantity b is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 9
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Medium",
+     "number": 10,
+     "page": 195,
+     "type": "quantitative_comparison",
+     "stem": "l<x+y",
+     "quantity_a": "x2 +y?",
+     "quantity_b": "1",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "l<x+y\nQuantity A Quantity B\nx2 +y? 1\n© Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "19",
+      "number": 10
+     },
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "group": "20",
+   "group_kind": "section",
+   "difficulty": "Hard",
+   "questions": [
+    {
+     "difficulty": "Hard",
+     "number": 1,
+     "page": 196,
+     "type": "quantitative_comparison",
+     "stem": "Last year and this year, there were both men and women in a certain choir. This year there are x fewer men and x fewer women in the choir than there were last year, where x>0, and there are fewer men than women in the choir.",
+     "quantity_a": "The percent decrease from last year to this year in the number of men in the choir",
+     "quantity_b": "The percent decrease from last year to this year in the number of women in the choir",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Last year and this year, there were both men and women in a certain choir. This year there are x fewer men and x fewer women in the\nchoir than there were last year, where x>0, and there are fewer men than women in the choir.\nQuantity A Quantity B\nThe percent decrease from last year to this year in the The percent decrease from last year to this year in the\nnumber of men in the choir number of women in the choir\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 1
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 2,
+     "page": 197,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The standard deviation of the numbers 45, 64, 83, and 53",
+     "quantity_b": "The standard deviation of the numbers 55, 81,47, and 62",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\nThe standard deviation of the numbers 45, 64, 83, and The standard deviation of the numbers 55, 81,47, and\n53 62\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 2
+     },
+     "answer": "A"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 3,
+     "page": 198,
+     "type": "quantitative_comparison",
+     "stem": "S=-t",
+     "quantity_a": "—s’",
+     "quantity_b": "ts?",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "S=-t\nQuantity A Quantity B\nts?\n—s’\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 3
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 4,
+     "page": 199,
+     "type": "quantitative_comparison",
+     "stem": "The solid shown consists of five cubes, each with a volume of 27, that are joined so that four pairs of faces coincide.",
+     "quantity_a": "The surface area of the solid",
+     "quantity_b": "198",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The solid shown consists of five cubes, each with a volume of 27, that are joined so that four pairs of faces coincide.\nQuantity A Quantity B\nThe surface area of the solid 198\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 4
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 5,
+     "page": 200,
+     "type": "quantitative_comparison",
+     "stem": "For all numbers x, the function h(x) is defined as 1 more than the greatest integer less than or equal to x.",
+     "quantity_a": "h(1.5)",
+     "quantity_b": "h(1.75)",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "For all numbers x, the function h(x) is defined as 1 more than the greatest integer less than or equal to x.\nQuantity A Quantity B\nh(1.5) h(1.75)\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 5
+     },
+     "answer": "C"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 6,
+     "page": 201,
+     "type": "quantitative_comparison",
+     "stem": "APQR is an isosceles triangle.",
+     "quantity_a": "The measure of angle P",
+     "quantity_b": "The measure of angle R",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "APQR is an isosceles triangle.\nQuantity A Quantity B\nThe measure of angle P The measure of angle R\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 6
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 7,
+     "page": 202,
+     "type": "quantitative_comparison",
+     "stem": "Vx2=9",
+     "quantity_a": "2%",
+     "quantity_b": "27",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Vx2=9\nQuantity A Quantity B\n2% 27\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 7
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 8,
+     "page": 203,
+     "type": "quantitative_comparison",
+     "stem": "The average (arithmetic mean) of the six numbers y;,y,,¥3,V4,Ys,and yg is k. The average of the six numbers y; +k,y, +k,ys3 +k,y, +k,y5 + k,and yg + kis m.",
+     "quantity_a": "k",
+     "quantity_b": "m",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "The average (arithmetic mean) of the six numbers y;,y,,¥3,V4,Ys,and yg is k. The average of the six numbers\ny; +k,y, +k,ys3 +k,y, +k,y5 + k,and yg + kis m.\nQuantity A Quantity B\nk m\nO Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 8
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 9,
+     "page": 204,
+     "type": "quantitative_comparison",
+     "stem": "Survey Results of Reasons People Use the Internet to Manage Personal Finances Percent of the o People Surveyed Time Saving 72% Cost Savings 68%0 Greater [ndependence 63% Paperless Statements §38%",
+     "quantity_a": "The percent of the people surveyed who gave \"greater independence\" or \"paperless statements\" or both as reasons",
+     "quantity_b": "80%",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Survey Results of Reasons People Use the\nInternet to Manage Personal Finances\nPercent of the\no People Surveyed\nTime Saving 72%\nCost Savings 68%0\nGreater [ndependence 63%\nPaperless Statements §38%\nQuantity A Quantity B\nThe percent of the people surveyed who gave \"greater 80%\nindependence\" or \"paperless statements\" or both as\nreasons\nO Quantity A is greater.\n© Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 9
+     },
+     "answer": "D"
+    },
+    {
+     "difficulty": "Hard",
+     "number": 10,
+     "page": 205,
+     "type": "quantitative_comparison",
+     "stem": "",
+     "quantity_a": "The area of AACE",
+     "quantity_b": "The area of ABDF",
+     "choices": [
+      "Quantity A is greater.",
+      "Quantity B is greater.",
+      "The two quantities are equal.",
+      "The relationship cannot be determined from the information given."
+     ],
+     "raw_text": "Quantity A Quantity B\nThe area of AACE The area of ABDF\n© Quantity A is greater.\nO Quantity B is greater.\nO The two quantities are equal.\nO The relationship cannot be determined from the information given.\nSelect one answer choice.",
+     "ocr_header": {
+      "group": "20",
+      "number": 10
+     },
+     "answer": "A"
+    }
+   ]
+  }
+ ]
+}

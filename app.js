@@ -36,9 +36,12 @@ function fbError(e) {
   if (c.includes('resource-exhausted')) return 'The free daily database limit is used up. It resets at midnight Pacific time.';
   return (e?.message || 'Something went wrong').replace(/\.?$/, '.');
 }
+const G_LOGO = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.3c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>';
 function gate(title, body, btns = []) {
   $('gate').classList.remove('hide');
-  $('gate').innerHTML = `<div class="dlg"><h1>GRE timed practice</h1><h2>${esc(title)}</h2>${body}<p class="bad" id="gErr" role="alert"></p><div class="row">${btns.map(([t], i) => `<button class="${i ? '' : 'pri'}" data-g="${i}">${esc(t)}</button>`).join('')}</div></div>`;
+  $('gate').innerHTML = `<div class="gw"><div class="gb"><h1 class="brand">${document.querySelector('#nav .brand svg').outerHTML}GRE practice</h1><p>Full GRE mocks on the real clock.</p>
+   <ul><li><b>37 practice tests</b>Verbal and Quant sections with official timing.</li><li><b>240 timed drills</b>Short sets for the question types you miss.</li><li><b>Your own progress</b>Accuracy by question type, on any device you sign in on.</li></ul></div>
+   <div class="gc"><h2>${esc(title)}</h2>${body}<p class="bad" id="gErr" role="alert"></p><div class="row">${btns.map(([t, fn], i) => `<button class="${fn === signIn ? 'gG' : i ? '' : 'pri'}" data-g="${i}">${fn === signIn ? G_LOGO : ''}${esc(t)}</button>`).join('')}</div></div></div>`;
   for (const b of $('gate').querySelectorAll('[data-g]')) b.onclick = () => btns[+b.dataset.g][1](b);
 }
 async function signIn(b) {
@@ -84,7 +87,7 @@ function openAccount() {
     if (Object.keys(old.q).length + Object.keys(old.p).length) { PEND = mergeCorr(old, PEND); if (persistCorr()) localStorage.removeItem(LSP0); }
   }
   $('acct').classList.remove('hide');
-  $('acct').innerHTML = `<span>${esc(ME.email)} · ${isAdmin() ? 'Admin' : 'Student'}</span> <button class="ghost lnk" id="bOut">Sign out</button>`;
+  $('acct').innerHTML = `<span>${esc(ME.email)} · ${isAdmin() ? 'Admin' : 'Student'}</span> <button id="bOut">Sign out</button>`;
   $('bOut').onclick = async () => {
     $('bOut').disabled = true; await flush();
     const n = pendCount(), go = () => FB.signOut();
@@ -184,16 +187,16 @@ async function boot() {
   try {
     const r = await fetch('bank.json');
     const reader = r.body.getReader(); const parts = []; let got = 0;
-    for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); got += value.length; $('pace').textContent = `Loading the question bank… ${(got / 1e6).toFixed(1)} MB`; }
+    for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); got += value.length; $('next').innerHTML = `<h2>Loading the question bank…</h2><p>${(got / 1e6).toFixed(1)} MB</p>`; }
     const blob = new Blob(parts); B = JSON.parse(await blob.text());
-  } catch (e) { $('pace').textContent = 'Could not load the question bank. Reload the page.'; return; }
+  } catch (e) { $('next').innerHTML = '<h2>Could not load the question bank</h2><p>Reload the page.</p>'; return; }
   for (const [id, q] of Object.entries(B.Q)) q.id = id;
   initCorrections();
   $('examDate').value = S.exam || '';
   $('examDate').addEventListener('change', e => { S.exam = e.target.value; S.examAt = Date.now(); save(); renderHome(); pushSettings(); });
   const TABS = [['tabMocks', 'pMocks'], ['tabDrills', 'pDrills'], ['tabStats', 'pStats'], ['tabReview', 'pReview'], ['tabPeople', 'pPeople']];
   $('tabReview').classList.toggle('hide', !isAdmin()); $('tabPeople').classList.toggle('hide', !CFG || !isAdmin());
-  for (const [b, p] of TABS) $(b).addEventListener('click', () => { for (const [x, y] of TABS) { $(x).setAttribute('aria-selected', x === b); $(y).classList.toggle('hide', y !== p); } if (b === 'tabPeople') loadPeople(); });
+  for (const [b, p] of TABS) $(b).addEventListener('click', () => { for (const [x, y] of TABS) { $(x).setAttribute('aria-selected', x === b); $(y).classList.toggle('hide', y !== p); } $('pgT').textContent = $(b).getAttribute('aria-label'); scrollTo(0, 0); if (b === 'tabPeople') loadPeople(); });
   renderHome();
   if (CFG) offerOldProgress();
   syncProgress(); syncFlags();
@@ -215,7 +218,8 @@ function renderHome() {
   const mDone = B.mocks.filter(m => done(m.id)).length, dDone = B.drills.filter(d => done(d.id)).length;
   $('kMocks').textContent = `${mDone}/${B.mocks.length}`; $('kDrills').textContent = `${dDone}/${B.drills.length}`;
   let days = null;
-  if (S.exam) { days = Math.round((parseDate(S.exam) - today()) / 864e5); $('kDays').textContent = days; } else $('kDays').textContent = '–';
+  if (S.exam) days = Math.round((parseDate(S.exam) - today()) / 864e5);
+  $('kDays').textContent = $('kDays2').textContent = days ?? '–';
   const left = B.mocks.length - mDone;
   if (days == null) $('pace').innerHTML = 'Set your exam date to see the pace you need.';
   else if (days <= 0) $('pace').innerHTML = 'Exam day has passed or is today.';
@@ -224,38 +228,42 @@ function renderHome() {
     const perWeek = left / (buffer / 7);
     $('pace').innerHTML = `${left} practice tests left in ${days} days. Finishing them all by 3 days before the exam means <b>${perWeek.toFixed(1)} tests a week</b> (about ${(perWeek * 2.6).toFixed(0)} hours of testing plus the same again for review).`;
   }
-  // resume
-  if (S.cur && S.att[S.cur] && !S.att[S.cur].finished) {
-    const t = testById(S.cur);
-    $('resume').innerHTML = `<div class="note"><b>${esc(t.title)}</b> is still open. <button class="pri" id="btnResume">Resume</button> <button class="ghost" id="btnAbandon">Discard it</button></div>`;
-    $('btnResume').onclick = () => startRun(S.cur, true);
-    $('btnAbandon').onclick = () => confirmBox('Discard this attempt?', 'Your answers in it will be lost.', 'Discard', () => { delete S.att[S.cur]; S.cur = null; save(); renderHome(); });
-  } else $('resume').innerHTML = '';
+  // hero: the open attempt, or the next test to take
+  const open = S.cur && S.att[S.cur] && !S.att[S.cur].finished ? testById(S.cur) : null, nxt = open || B.mocks.find(m => !done(m.id));
+  $('next').innerHTML = `<span class="tag">${open ? 'Still open' : nxt ? 'Next up' : 'All done'}</span><h2>${nxt ? esc(nxt.title) : 'You finished every practice test'}</h2>
+   <p>${nxt ? sizeText(nxt) : 'Retake the ones with the lowest scores.'}</p>
+   <div class="hbar"><span><i style="width:${100 * mDone / B.mocks.length}%"></i></span>${mDone} of ${B.mocks.length} tests</div>
+   ${nxt ? `<div class="row"><button class="cta" id="btnNext">${open ? 'Resume' : 'Start test'}</button>${open ? '<button class="ghost" id="btnAbandon">Discard it</button>' : ''}</div>` : ''}`;
+  if (nxt) $('btnNext').onclick = () => preStart(nxt.id);
+  if (open) $('btnAbandon').onclick = () => confirmBox('Discard this attempt?', 'Your answers in it will be lost.', 'Discard', () => { delete S.att[S.cur]; S.cur = null; save(); renderHome(); });
   // mocks
-  $('pMocks').innerHTML = `<div class="note">Each test is two Verbal and two Quant sections with official timing and no breaks. Quant comes from KMF Base/Hard sections (second section is always the Hard one), Verbal from KMF TC/SE and RC sets. Treat raw scores as practice signals, not as predicted GRE scores. Save the free official ETS POWERPREP tests for your final two weeks.</div>
-   <div class="grid">${B.mocks.map(m => tile(m, true)).join('')}</div>`;
+  $('mockList').innerHTML = `<h2 class="sech">All tests</h2><p class="lead">Each test is two Verbal and two Quant sections with official timing and no breaks. Quant comes from KMF Base/Hard sections (second section is always the Hard one), Verbal from KMF TC/SE and RC sets. Treat raw scores as practice signals, not as predicted GRE scores. Save the free official ETS POWERPREP tests for your final two weeks.</p>
+   <div class="grid">${B.mocks.map(m => tile(m, nxt)).join('')}</div>`;
   // drills
   const bySrc = {};
   for (const d of B.drills) (bySrc[d.src] = bySrc[d.src] || []).push(d);
-  $('pDrills').innerHTML = `<div class="note">Timed sets at test pace (90 s per Verbal question, 105 s per Quant question). The TC/SE 840 book overlaps heavily with the SE 480 and TC books, so you will meet repeats.</div>` +
-    Object.entries(bySrc).map(([src, list]) => `<details class="src"><summary>${esc(B.sources[src].title)} <small>${list.filter(d => done(d.id)).length}/${list.length} done</small></summary><div class="grid">${list.map(d => tile(d, false)).join('')}</div></details>`).join('');
+  $('pDrills').innerHTML = `<p class="lead">Timed sets at test pace (90 s per Verbal question, 105 s per Quant question). The TC/SE 840 book overlaps heavily with the SE 480 and TC books, so you will meet repeats.</p>` +
+    Object.entries(bySrc).map(([src, list]) => `<details class="src"><summary>${esc(B.sources[src].title)} <small>${list.filter(d => done(d.id)).length}/${list.length} done</small></summary><div class="grid">${list.map(d => tile(d, nxt)).join('')}</div></details>`).join('');
   for (const b of document.querySelectorAll('[data-start]')) b.onclick = () => preStart(b.dataset.start);
   for (const b of document.querySelectorAll('[data-res]')) b.onclick = () => showResults(b.dataset.res);
   renderStats();
   renderReviewTab();
 }
-function tile(t, mock) {
-  const a = S.att[t.id];
+function sizeText(t) {
   const nq = t.sections ? t.sections.reduce((x, s) => x + s.q.length, 0) : t.q.length;
   const mins = Math.round((t.sections ? t.sections.reduce((x, s) => x + s.sec, 0) : t.sec) / 60);
-  let st = `${nq} questions · ${mins} min`, sc = '', btns = `<button class="pri" data-start="${t.id}">Start</button>`;
+  return `${nq} questions · ${mins} min`;
+}
+function tile(t, nxt) {
+  const a = S.att[t.id];
+  let st = sizeText(t), sc = '', btns = `<button class="pri" data-start="${t.id}">Start</button>`;
   if (a?.finished) { sc = `<div class="sc">${esc(scoreLine(a))}</div>`; st = 'Done ' + new Date(a.finished).toLocaleDateString(); btns = `<button data-res="${t.id}">Review</button><button class="ghost" data-start="${t.id}">Retake</button>`; }
   else if (a) { st = 'In progress'; btns = `<button class="pri" data-start="${t.id}">Resume</button>`; }
-  return `<div class="tile ${a?.finished ? 'done' : ''}"><h3>${esc(t.title)}</h3><div class="st">${esc(st)}</div>${sc}<div class="row">${btns}</div></div>`;
+  return `<div class="tile ${a?.finished ? 'done' : ''} ${t === nxt ? 'next' : ''}"><h3>${esc(t.title)}</h3><div class="st">${esc(st)}</div>${sc}<div class="row">${btns}</div></div>`;
 }
 function renderStats() {
   const fin = Object.values(S.att).filter(a => a.finished);
-  if (!fin.length) { $('pStats').innerHTML = '<p class="mute">Finish a test or drill to see your accuracy by question type here.</p>'; return; }
+  if (!fin.length) { $('pStats').innerHTML = '<p class="panel">Finish a test or drill to see your accuracy by question type here.</p>'; return; }
   const by = {};
   for (const a of fin) for (const s of a.sections) for (const id of s.q) {
     const q = B.Q[id]; const g = grade(q, s.ans[id]); if (g === null) continue;
@@ -264,10 +272,10 @@ function renderStats() {
   }
   const rows = Object.entries(by).sort((a, b) => a[1].c / a[1].n - b[1].c / b[1].n);
   const mocks = fin.filter(a => isMock(a.id)).sort((a, b) => a.finished - b.finished);
-  $('pStats').innerHTML = `<h2 style="font-size:26px">Weakest question types first</h2>
+  $('pStats').innerHTML = `<div class="panel"><h2>Weakest question types first</h2>
    <div class="bars">${rows.map(([k, v]) => `<div><span>${esc(k)}</span><span class="tr"><i style="width:${(100 * v.c / v.n).toFixed(0)}%"></i></span><span>${(100 * v.c / v.n).toFixed(0)}%</span></div>`).join('')}</div>
-   <div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Right</th><th>Avg time</th></tr></thead><tbody>${rows.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.c}/${v.n}</td><td>${fmt(v.t / v.n)}</td></tr>`).join('')}</tbody></table></div>
-   ${mocks.length ? `<h2 style="font-size:26px;margin-top:20px">Practice test history</h2><div class="scroll"><table class="stack"><thead><tr><th>Test</th><th>Date</th><th>Verbal</th><th>Quant</th></tr></thead><tbody>${mocks.map(a => { const s = attScore(a); return `<tr><td>${esc(testById(a.id).title)}</td><td>${new Date(a.finished).toLocaleDateString()}</td><td>${s.V ? s.V.c + '/' + s.V.n : '–'}</td><td>${s.Q ? s.Q.c + '/' + s.Q.n : '–'}</td></tr>`; }).join('')}</tbody></table></div>` : ''}
+   <div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Right</th><th>Avg time</th></tr></thead><tbody>${rows.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.c}/${v.n}</td><td>${fmt(v.t / v.n)}</td></tr>`).join('')}</tbody></table></div></div>
+   ${mocks.length ? `<div class="panel"><h2>Practice test history</h2><div class="scroll"><table class="stack"><thead><tr><th>Test</th><th>Date</th><th>Verbal</th><th>Quant</th></tr></thead><tbody>${mocks.map(a => { const s = attScore(a); return `<tr><td>${esc(testById(a.id).title)}</td><td>${new Date(a.finished).toLocaleDateString()}</td><td>${s.V ? s.V.c + '/' + s.V.n : '–'}</td><td>${s.Q ? s.Q.c + '/' + s.Q.n : '–'}</td></tr>`; }).join('')}</tbody></table></div></div>` : ''}
    <div class="row" style="margin-top:16px"><button id="btnCopyAll">Copy every missed question as an error log</button> <span id="copyMsg" class="mute"></span></div>`;
   $('btnCopyAll').onclick = () => copyMissed(fin);
 }
@@ -295,7 +303,7 @@ function preStart(id) {
   const list = secs.map((s, i) => `<li>Section ${i + 1}: ${s.m === 'V' ? 'Verbal' : 'Quant'}, ${s.q.length} questions, ${fmt(s.sec)} min</li>`).join('');
   $('ovl').innerHTML = `<div class="ov"><div class="dlg" role="dialog" aria-modal="true"><h2>${esc(t.title)}</h2>
    <ul>${list}</ul>
-   ${mock ? `<label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="optAwa"> Start with the 30 minute Issue essay (paste a prompt from the <a href="https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/issue-pool.html" target="_blank" rel="noopener">official Issue pool</a>)</label>` : ''}
+   ${mock ? `<label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="optAwa"><span>Start with the 30 minute Issue essay (paste a prompt from the <a href="https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/issue-pool.html" target="_blank" rel="noopener">official Issue pool</a>)</span></label>` : ''}
    <p class="mute" style="font-size:14px">Use scratch paper. The timer keeps running if you leave the page.</p>
    ${a?.finished ? '<p><b>Retaking replaces your stored answers for this test.</b> Your old score stays in the history line.</p>' : ''}
    <div class="row"><button id="dNo">Cancel</button><button class="pri" id="dYes">Begin</button></div></div></div>`;
@@ -316,11 +324,12 @@ function preStart(id) {
 function startRun(id, resumed) {
   const a = S.att[id]; S.cur = id; save();
   run = { a, t: testById(id), last: Date.now(), paused: resumed, zoom: false };
-  $('home').classList.add('hide'); $('hero').classList.add('hide'); $('test').classList.remove('hide');
+  showFrame(false); $('test').classList.remove('hide');
   renderQ();
   clearInterval(timerId); timerId = setInterval(tick, 500);
   if (resumed) pauseDlg(true);
 }
+function showFrame(on) { for (const x of ['home', 'top', 'nav']) $(x).classList.toggle('hide', !on); document.body.classList.toggle('testing', !on); if (!on) closeMenu(); }
 function sec() { return run.a.sections[run.a.si]; }
 function tick() {
   if (!run) return;
@@ -341,8 +350,9 @@ function renderQ() {
     ${s.m !== 'W' ? `<button id="bMark" class="${s.mark[s.q[a.qi]] ? 'on' : ''}">Mark</button><button id="bReview">Review</button>` : ''}
     <button id="bPause">Pause</button>
     ${s.m !== 'W' ? `<button id="bBack" ${a.qi === 0 ? 'disabled' : ''}>Back</button>` : ''}
-    <button id="bNext" class="on">${s.m === 'W' || a.qi === s.q.length - 1 ? 'End section' : 'Next'}</button></div>
+    <button id="bNext" class="go">${s.m === 'W' || a.qi === s.q.length - 1 ? 'End section' : 'Next'}</button></div>
     <div class="sub"><span>${s.m === 'W' ? 'Analytical Writing: Issue task' : `${s.m === 'V' ? 'Verbal' : 'Quant'} · Question ${a.qi + 1} of ${s.q.length}`}</span>
+    ${s.m === 'W' ? '' : `<div class="pbar"><i style="width:${100 * (a.qi + 1) / s.q.length}%"></i></div>`}
     <span><button class="ghost" id="bHideT" style="min-height:32px;padding:2px 8px;font-size:13px">${run.hideT ? 'Show time' : 'Hide time'}</button> <span id="timer">${run.hideT ? '' : fmt(s.limit - s.used)}</span></span></div>`;
   let body;
   if (s.m === 'W') {
@@ -563,7 +573,7 @@ function endSection(timeUp) {
 function exitTest() {
   clearInterval(timerId); run = null;
   $('test').classList.add('hide'); $('calc').classList.add('hide'); $('test').innerHTML = '';
-  $('home').classList.remove('hide'); $('hero').classList.remove('hide'); renderHome();
+  showFrame(true); renderHome();
 }
 function prefetch() {
   const s = sec(); if (!s.q.length) return;
@@ -774,7 +784,7 @@ function renderReviewTab() {
   const what = { bad: 'Marked doubtful during conversion, missing a key, or a key that does not fit the choices. Start here.', flag: 'Marked with "Flag a mistake" by you or a student.', wrong: 'A bad conversion can look like a wrong answer.', edit: 'Everything you have corrected.', todo: 'Everything nobody has compared with the page.', all: 'The whole bank, in book order.' };
   el.innerHTML = `<div class="note">Original page on the left, converted question on the right. ${ok.toLocaleString()} of ${all.toLocaleString()} checked. Checking all of them at 30 seconds each takes about ${Math.round((all - ok) / 120)} hours, so clear the likely problems, then fix the rest as you meet them in tests.</div>
    <div class="grid">${Object.entries(FILTERS).map(([k, [name]]) => { const n = reviewList(k).length; return `<div class="tile"><h3>${name}</h3><div class="sc">${n.toLocaleString()}</div><div class="st">${what[k]}</div><div class="row"><button ${k === 'bad' ? 'class="pri"' : ''} data-rev="${k}" ${n ? '' : 'disabled'}>Open</button></div></div>`; }).join('')}</div>
-   <h2 style="font-size:26px;margin-top:24px">Where corrections are saved</h2>
+   <h2 style="margin-top:28px">Where corrections are saved</h2>
    <p><b class="savest"></b></p>
    <p class="mute" style="max-width:75ch">${CFG ? 'Saves go to the shared database and everyone gets them when the app reloads. The original conversion is never overwritten, so any question can be put back. There is no automatic backup, so export a copy now and then.' : 'Logins are off, so saves stay in this browser. Clearing browser data would delete them.'}</p>
    <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="ghost" id="cExp">Export corrections</button><button class="ghost" id="cImp">Import corrections</button><input type="file" id="cFile" accept="application/json,.json" class="hide"></p>`;
@@ -1020,6 +1030,20 @@ function initBackup() {
     } catch (e) { $('syncNote').textContent = 'That file is not a progress export from this app.'; }
   };
 }
+// ---------- account menu and colors ----------
+const COLORS = { indigo: ['Indigo', '#5b3fd1', '#f1ecfd', '#ffc93c'], ocean: ['Ocean', '#1f6fd1', '#e9f2fc', '#ffd54a'], forest: ['Forest', '#1f8a5b', '#eaf6ef', '#ffcf4a'], sunset: ['Sunset', '#d93d25', '#fdf0eb', '#ffc23d'] };
+function closeMenu() { $('pm').classList.add('hide'); $('meB').setAttribute('aria-expanded', 'false'); }
+function initMenu() {
+  $('uiMode').innerHTML = [['light', 'Light'], ['dark', 'Dark'], ['auto', 'Auto']].map(([k, n]) => `<button data-mode="${k}">${n}</button>`).join('');
+  $('uiColor').innerHTML = Object.entries(COLORS).map(([k, [n, ...c]]) => `<button data-color="${k}"><i>${c.map(x => `<b style="background:${x}"></b>`).join('')}</i>${n}</button>`).join('');
+  const mark = () => { for (const b of $('pm').querySelectorAll('[data-mode],[data-color]')) b.setAttribute('aria-pressed', (b.dataset.mode || b.dataset.color) === UI[b.dataset.mode ? 'mode' : 'color']); };
+  for (const b of $('pm').querySelectorAll('[data-mode],[data-color]')) b.onclick = () => { if (b.dataset.mode) UI.mode = b.dataset.mode; else UI.color = b.dataset.color; paintUI(); mark(); try { localStorage.setItem('grePrep.ui', JSON.stringify(UI)); } catch (e) {} };
+  mark();
+  $('meB').onclick = () => $('meB').setAttribute('aria-expanded', !$('pm').classList.toggle('hide'));
+  document.addEventListener('click', e => { if (!e.target.closest('#pm,#meB,#ovl')) closeMenu(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('pm').classList.contains('hide')) { closeMenu(); $('meB').focus(); } });
+}
+initMenu();
 initBackup();
 boot();
 }

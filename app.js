@@ -2,7 +2,8 @@
 // ---------- helpers ----------
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const LS = 'grePrep.v1';
+const LS0 = 'grePrep.v1';   // progress from before logins, or with logins off
+let LS = LS0;              // with logins on, one key per person
 const LET = 'ABCDEFGHI';
 const ROMAN = ['(i)', '(ii)', '(iii)'];
 const QC_TXT = ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal', 'The relationship cannot be determined'];
@@ -15,11 +16,119 @@ let S = loadStore();     // persisted store
 let run = null;          // live test state
 let timerId = null;
 
-function loadStore() {
-  try { const s = JSON.parse(localStorage.getItem(LS)); if (s && s.v === 1) return s; } catch (e) {}
+function loadStore(key = LS) {
+  try { const s = JSON.parse(localStorage.getItem(key)); if (s && s.v === 1) return s; } catch (e) {}
   return { v: 1, exam: '', examAt: 0, att: {}, cur: null };
 }
 function save() { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
+
+// ---------- login ----------
+// Hiding buttons by role is only for looks. firestore.rules decides who can read or write what.
+const CFG = window.FIREBASE_CONFIG || null;
+let FB = null;                                  // the functions in vendor/firebase/firebase.js
+let ME = CFG ? null : { role: 'admin' };        // { uid, email, role }. With logins off everything is unlocked and stays in this browser
+const isAdmin = () => ME?.role === 'admin';
+const offline = e => /unavailable|network-request-failed|failed-precondition/.test(e?.code || '') || e instanceof TypeError || !navigator.onLine;
+function fbError(e) {
+  const c = String(e?.code || '');
+  if (offline(e)) return 'Could not reach the database.';
+  if (c.includes('permission-denied')) return 'The database refused it. Your access may have changed, so reload the page.';
+  if (c.includes('resource-exhausted')) return 'The free daily database limit is used up. It resets at midnight Pacific time.';
+  return (e?.message || 'Something went wrong').replace(/\.?$/, '.');
+}
+function gate(title, body, btns = []) {
+  $('gate').classList.remove('hide');
+  $('gate').innerHTML = `<div class="dlg"><h1>GRE timed practice</h1><h2>${esc(title)}</h2>${body}<p class="bad" id="gErr" role="alert"></p><div class="row">${btns.map(([t], i) => `<button class="${i ? '' : 'pri'}" data-g="${i}">${esc(t)}</button>`).join('')}</div></div>`;
+  for (const b of $('gate').querySelectorAll('[data-g]')) b.onclick = () => btns[+b.dataset.g][1](b);
+}
+async function signIn(b) {
+  b.disabled = true; $('gErr').textContent = '';
+  try { await FB.signIn(); }
+  catch (e) {
+    const c = e.code || '';
+    $('gErr').textContent = /popup-closed|cancelled-popup/.test(c) ? '' : /popup-blocked/.test(c) ? 'Your browser blocked the Google window. Allow popups for this site and try again.'
+      : /unauthorized-domain/.test(c) ? `Add ${location.hostname} under Authentication > Settings > Authorized domains in the Firebase console.`
+      : /operation-not-allowed|configuration-not-found/.test(c) ? 'Google sign-in is not turned on in the Firebase console yet.' : fbError(e);
+  }
+  b.disabled = false;
+}
+// resolves once somebody who is on the list has signed in
+function login() {
+  gate('Checking your login…', '');
+  return new Promise(async done => {
+    try { FB = await import('./vendor/firebase/firebase.js'); FB.init(CFG); }
+    catch (e) { return gate('Login did not load', '<p>Check your connection and try again.</p>', [['Reload', () => location.reload()]]); }
+    const out = ['Use another account', () => FB.signOut()];
+    FB.onUser(async u => {
+      if (ME) { if (u?.uid !== ME.uid) location.reload(); return; }
+      if (!u) return gate('Sign in', '<p>Use the Google account your admin added. Your progress is saved to it.</p><p class="mute">If Google refuses to open inside a chat app, open this page in Chrome or Safari.</p>', [['Sign in with Google', signIn]]);
+      const email = (u.email || '').toLowerCase(), key = 'grePrep.role.' + u.uid;
+      let role = null;
+      gate('Checking your login…', '');
+      try { role = (await FB.member(email))?.role || null; try { role ? localStorage.setItem(key, role) : localStorage.removeItem(key); } catch (e) {} }
+      catch (e) {
+        if (offline(e)) try { role = localStorage.getItem(key); } catch (x) {}
+        if (!role) return gate('Could not check your access', `<p>${esc(/permission-denied/.test(e.code || '') ? 'The database refused the check. The access rules may not be published yet.' : /not-found/.test(e.code || '') ? 'The Firestore database has not been created yet.' : fbError(e))}</p>`, [['Try again', () => location.reload()], out]);
+      }
+      if (FB.current()?.uid !== u.uid) return;
+      if (role !== 'admin' && role !== 'student') return gate('You are not on the list yet', `<p>You are signed in as <b>${esc(email)}</b>. Send that exact address to the admin, then try again once they have added it.</p>`, [['Try again', () => location.reload()], out]);
+      ME = { uid: u.uid, email, role }; $('gate').classList.add('hide'); $('gate').innerHTML = ''; done();
+    });
+  });
+}
+function openAccount() {
+  LS = LS0 + '.' + ME.uid; LSP += '.' + ME.uid;
+  S = loadStore(); PEND = isAdmin() ? readLS(LSP) : emptyCorr();
+  if (isAdmin()) {   // fixes saved here before logins existed
+    const old = readLS(LSP0);
+    if (Object.keys(old.q).length + Object.keys(old.p).length) { PEND = mergeCorr(old, PEND); if (persistCorr()) localStorage.removeItem(LSP0); }
+  }
+  $('acct').classList.remove('hide');
+  $('acct').innerHTML = `<span>${esc(ME.email)} · ${isAdmin() ? 'Admin' : 'Student'}</span> <button class="ghost lnk" id="bOut">Sign out</button>`;
+  $('bOut').onclick = async () => {
+    $('bOut').disabled = true; await flush();
+    const n = pendCount(), go = () => FB.signOut();
+    if (n) { $('bOut').disabled = false; confirmBox('Sign out with unsaved fixes?', `${n} ${n > 1 ? 'fixes have' : 'fix has'} not reached the database. They stay in this browser and are sent the next time you sign in here.`, 'Sign out', go); } else go();
+  };
+}
+// progress made in this browser before logins existed: ask whose it is, once per person
+function offerOldProgress() {
+  const old = loadStore(LS0), n = Object.values(old.att).filter(a => a.finished).length;
+  if (!n && !old.exam || S.askedOld) return;
+  const asked = () => { S.askedOld = 1; save(); };
+  confirmBox('Is this your progress?', `This browser holds progress from before logins: ${n} finished test${n === 1 ? '' : 's'}${old.exam ? ' and an exam date' : ''}. Add it to ${esc(ME.email)}?`, 'Yes, add it', () => { asked(); mergeProgress(old); localStorage.removeItem(LS0); syncProgress(); }, 'Not mine');
+  const no = $('dNo').onclick; $('dNo').onclick = () => { asked(); no(); };
+}
+
+// ---------- people (admins only) ----------
+let PEOPLE = null;
+async function loadPeople() {
+  try { PEOPLE = await FB.members(); renderPeople(); } catch (e) { renderPeople(fbError(e), true); }
+}
+function renderPeople(msg = '', bad) {
+  const el = $('pPeople'), link = location.origin + location.pathname, list = Object.entries(PEOPLE || {}).sort((a, b) => a[1].role.localeCompare(b[1].role) || a[0].localeCompare(b[0]));
+  el.innerHTML = `<div class="note">Only people on this list can sign in. Students take tests and flag mistakes. Admins can also edit questions and change this list. Nobody else sees a person's scores.</div>
+   <form id="pAdd" class="pform"><label>Google account email<input type="email" id="pE" required autocomplete="off"></label><label>Name (optional)<input type="text" id="pN" maxlength="80" autocomplete="off"></label><label>Role<select id="pR"><option value="student">Student</option><option value="admin">Admin</option></select></label><button class="pri">Add</button></form>
+   <p id="pMsg" role="status" class="${bad ? 'bad' : ''}">${esc(msg)}</p>
+   <p>No email is sent. Give them this link: <a href="${esc(link)}">${esc(link)}</a></p>
+   ${PEOPLE ? `<div class="scroll"><table class="stack"><thead><tr><th>Email</th><th>Name</th><th>Role</th><th>Change</th></tr></thead><tbody>${list.map(([e, m], i) => `<tr><td>${esc(e)}</td><td>${esc(m.name || '')}</td><td>${m.role === 'admin' ? 'Admin' : 'Student'}</td><td>${e === ME.email ? 'You' : `<button class="ghost lnk" data-role="${i}">Make ${m.role === 'admin' ? 'student' : 'admin'}</button> <button class="ghost lnk" data-del="${i}">Remove</button>`}</td></tr>`).join('')}</tbody></table></div>` : ''}`;
+  const act = async (fn, ok) => { for (const b of el.querySelectorAll('button')) b.disabled = true; try { await fn(); PEOPLE = await FB.members(); renderPeople(ok); } catch (e) { renderPeople(fbError(e), true); } };
+  $('pAdd').onsubmit = ev => {
+    ev.preventDefault();
+    const e = $('pE').value.trim().toLowerCase(), role = $('pR').value;
+    if (!/^[^@ /]+@[^@ /]+[.][^@ /]+$/.test(e)) { $('pMsg').textContent = 'That is not a full email address.'; $('pMsg').className = 'bad'; return; }
+    if (PEOPLE?.[e]) { $('pMsg').textContent = `${e} is already on the list.`; $('pMsg').className = 'bad'; return; }
+    const m = { role, name: $('pN').value.trim(), addedAt: Date.now() };
+    const go = () => act(() => FB.setMember(e, m), `Added ${e}.`);
+    role === 'admin' ? confirmBox('Add another admin?', `${esc(e)} will be able to edit every question and remove anyone else, you included.`, 'Add admin', go) : go();
+  };
+  for (const b of el.querySelectorAll('[data-role]')) b.onclick = () => {
+    const [e, m] = list[+b.dataset.role], role = m.role === 'admin' ? 'student' : 'admin';
+    const go = () => act(() => FB.setMember(e, { role, name: m.name || '', addedAt: m.addedAt || Date.now() }), `${e} is now ${role === 'admin' ? 'an admin' : 'a student'}.`);
+    role === 'admin' ? confirmBox('Make them an admin?', `${esc(e)} will be able to edit every question and remove anyone else, you included.`, 'Make admin', go) : go();
+  };
+  for (const b of el.querySelectorAll('[data-del]')) b.onclick = () => { const [e] = list[+b.dataset.del]; confirmBox('Remove this person?', `${esc(e)} loses access straight away. Their saved progress is kept and comes back if you add them again.`, 'Remove', () => act(() => FB.removeMember(e), `Removed ${e}.`)); };
+}
 
 // ---------- question helpers ----------
 function testById(id) { return B.mocks.find(m => m.id === id) || B.drills.find(d => d.id === id); }
@@ -71,6 +180,7 @@ function imgStyle(q) {
 
 // ---------- boot ----------
 async function boot() {
+  if (CFG) { await login(); openAccount(); }
   try {
     const r = await fetch('bank.json');
     const reader = r.body.getReader(); const parts = []; let got = 0;
@@ -81,10 +191,12 @@ async function boot() {
   initCorrections();
   $('examDate').value = S.exam || '';
   $('examDate').addEventListener('change', e => { S.exam = e.target.value; S.examAt = Date.now(); save(); renderHome(); pushSettings(); });
-  for (const [b, p] of [['tabMocks', 'pMocks'], ['tabDrills', 'pDrills'], ['tabStats', 'pStats'], ['tabReview', 'pReview']])
-    $(b).addEventListener('click', () => { for (const x of ['tabMocks', 'tabDrills', 'tabStats', 'tabReview']) $(x).setAttribute('aria-selected', x === b); for (const x of ['pMocks', 'pDrills', 'pStats', 'pReview']) $(x).classList.toggle('hide', x !== p); });
+  const TABS = [['tabMocks', 'pMocks'], ['tabDrills', 'pDrills'], ['tabStats', 'pStats'], ['tabReview', 'pReview'], ['tabPeople', 'pPeople']];
+  $('tabReview').classList.toggle('hide', !isAdmin()); $('tabPeople').classList.toggle('hide', !CFG || !isAdmin());
+  for (const [b, p] of TABS) $(b).addEventListener('click', () => { for (const [x, y] of TABS) { $(x).setAttribute('aria-selected', x === b); $(y).classList.toggle('hide', y !== p); } if (b === 'tabPeople') loadPeople(); });
   renderHome();
-  initSync();
+  if (CFG) offerOldProgress();
+  syncProgress(); syncFlags();
   pullCorrections();
 }
 
@@ -221,7 +333,7 @@ function tick() {
   if (Math.floor(now / 5000) !== run.saved) { run.saved = Math.floor(now / 5000); save(); }
   if (left <= 0) { save(); endSection(true); }
 }
-const flagBtn = q => `<button class="ghost lnk" id="bFlag">${eff.q[q.id]?.flag ? 'Flagged, tap to undo' : 'Flag a mistake'}</button>`;
+const flagBtn = q => `<button class="ghost lnk" id="bFlag">${flagged(q.id) ? 'Flagged, tap to undo' : 'Flag a mistake'}</button>`;
 function renderQ() {
   const a = run.a, s = sec(), total = a.sections.length;
   const head = `<div class="tbar"><span class="ttl">${esc(run.t.title)} · Section ${a.si + 1} of ${total}</span>
@@ -311,7 +423,7 @@ async function drawCrop(im) {
 }
 function figHtml(q) {
   if (!q.c.fig) return '';
-  return `<div class="figs">${q.c.fig.map(f => f.crop ? cropHtml(q, f.crop) : f).map(f => { if (typeof f === 'string') return f; const [n, k, ar, w] = f; return `<img class="fig" data-fig="${n}|${esc(k)}" alt="Figure for this question" style="aspect-ratio:1/${ar};width:${w ? Math.round(w * 1.15) + 'px' : '100%'}">`; }).join('')}</div>`;
+  return `<div class="figs">${q.c.fig.map(f => { if (f.crop) return cropHtml(q, f.crop); const [n, k, ar, w] = f; return `<img class="fig" data-fig="${+n}|${esc(k)}" alt="Figure for this question" style="aspect-ratio:1/${+ar};width:${w ? Math.round(w * 1.15) + 'px' : '100%'}">`; }).join('')}</div>`;
 }
 async function loadFigs(root) {
   for (const im of root.querySelectorAll('img[data-crop]')) drawCrop(im).catch(() => {});
@@ -391,7 +503,7 @@ function bindTest() {
   on('bCalc', () => { $('calc').classList.toggle('hide'); renderCalc(); renderQ(); });
   on('bHideT', () => { run.hideT = !run.hideT; renderQ(); });
   on('bZoom', () => { run.zoom = !run.zoom; renderQ(); });
-  on('bFlag', () => { const id = s.q[a.qi]; setFlag(id, !eff.q[id]?.flag); $('bFlag').outerHTML = flagBtn(B.Q[id]); bindTest(); });
+  on('bFlag', () => { const id = s.q[a.qi]; setFlag(id, !flagged(id)); $('bFlag').outerHTML = flagBtn(B.Q[id]); bindTest(); });
   on('bOrig', () => { run.orig = !run.orig; renderQ(); });
   if (s.m === 'W') {
     const t = $('awaT'), p = $('awaP');
@@ -478,7 +590,7 @@ function showResults(id) {
     s.q.forEach((qid, i) => {
       const q = B.Q[qid], g = grade(q, s.ans[qid]);
       html += `<tr><td>${i + 1}${s.mark[qid] ? ' ⚑' : ''}</td><td class="${g ? 'ok' : g === false ? 'bad' : ''}">${g ? 'Right' : g === false ? (s.ans[qid] == null ? 'Blank' : 'Wrong') : 'No key'}</td><td>${esc(typeName(q))}</td><td>${esc(showAns(q, s.ans[qid]))}</td><td>${esc(keyAns(q))}</td><td>${fmt(s.time[qid] || 0)}</td>
-       <td><details data-q="${qid}"><summary>View</summary><div class="xp">${refHtml(q, true)} · <button class="ghost lnk" data-fix="${qid}">Fix this question</button></div>${q.x ? `<div class="xp"><b>Explanation:</b> ${esc(q.x)}</div>` : ''}${q.c ? `<div class="rv">${textQ(q, s.ans[qid], false)}</div><details><summary>Original page</summary><div class="qimg" style="${imgStyle(q)};margin-top:6px"></div></details>` : `<div class="qimg" style="${imgStyle(q)};margin-top:6px"></div>`}</details></td></tr>`;
+       <td><details data-q="${qid}"><summary>View</summary><div class="xp">${refHtml(q, true)} · <button class="ghost lnk" data-fix="${qid}">${isAdmin() ? 'Fix this question' : flagged(qid) ? 'Flagged, tap to undo' : 'Flag a mistake'}</button></div>${q.x ? `<div class="xp"><b>Explanation:</b> ${esc(q.x)}</div>` : ''}${q.c ? `<div class="rv">${textQ(q, s.ans[qid], false)}</div><details><summary>Original page</summary><div class="qimg" style="${imgStyle(q)};margin-top:6px"></div></details>` : `<div class="qimg" style="${imgStyle(q)};margin-top:6px"></div>`}</details></td></tr>`;
     });
     html += `</tbody></table></div>`;
   });
@@ -487,6 +599,7 @@ function showResults(id) {
   $('dClose').onclick = () => { $('ovl').innerHTML = ''; };
   $('bCopy').onclick = () => copyMissed([a]);
   for (const b of document.querySelectorAll('[data-fix]')) b.onclick = () => {
+    if (!isAdmin()) { const f = !flagged(b.dataset.fix); setFlag(b.dataset.fix, f); b.textContent = f ? 'Flagged, tap to undo' : 'Flag a mistake'; return; }
     const y = document.querySelector('.res').scrollTop, open = [...document.querySelectorAll('details[data-q][open]')].map(d => d.dataset.q);
     openReview('', b.dataset.fix, () => { showResults(id); for (const d of document.querySelectorAll('details[data-q]')) if (open.includes(d.dataset.q)) d.open = true; document.querySelector('.res').scrollTop = y; });
   };
@@ -496,10 +609,12 @@ function showResults(id) {
 // ---------- corrections: small patches layered over bank.json ----------
 // Shape: { v: 1, q: { id: { t, k, a, x, c: {field: value | null}, ok, flag } }, p: { anchorId: [paragraphs] } }
 // ok = time it was checked, flag = time it was flagged. null removes a field. bank.json itself is never rewritten.
-const LSC = 'grePrep.corr.v1', LSP = 'grePrep.pend.v1', LST = 'grePrep.ghToken';
+const LSC = 'grePrep.corr.v1', LSP0 = 'grePrep.pend.v1';
+let LSP = LSP0;
 const emptyCorr = () => ({ v: 1, q: {}, p: {} });
 const isCorr = c => c && c.v === 1 && c.q && typeof c.q === 'object' && c.p && typeof c.p === 'object';
 function readLS(k) { try { const c = JSON.parse(localStorage.getItem(k)); if (isCorr(c)) return c; } catch (e) {} return emptyCorr(); }
+try { for (const x of [localStorage, sessionStorage]) x.removeItem('grePrep.ghToken'); } catch (e) {}   // left by the version that saved to GitHub
 let CORR = readLS(LSC);   // last copy seen in the store
 let PEND = readLS(LSP);   // saved here, not yet in the store. A null entry means "back to the original"
 let ORIGQ = {}, ORIGP = [], ANCHOR = [];
@@ -551,97 +666,72 @@ function persistCorr() {
   try { localStorage.setItem(LSP, JSON.stringify(PEND)); localStorage.setItem(LSC, JSON.stringify(CORR)); return true; }
   catch (e) { setSave('This browser refused to store the change. Export your corrections now.', true); return false; }
 }
+// An admin's flag is part of the corrections. A student cannot write those, so theirs go to a list of their own that admins read
+let SFLAG = {};   // admins: question id -> [latest time, how many people]
+const flagged = id => isAdmin() ? !!eff.q[id]?.flag : !!S.flags?.[id];
+const studentFlag = (id, e) => SFLAG[id]?.[0] > (e?.ok || 0) ? SFLAG[id][1] : 0;
 function setFlag(id, on) {
+  if (!isAdmin()) { S.flags = { ...S.flags }; if (on) S.flags[id] = Date.now(); else delete S.flags[id]; S.flagsNew = 1; save(); clearTimeout(flagT); flagT = setTimeout(syncFlags, 2000); return; }
   const e = { ...(eff.q[id] || {}) }; if (on) e.flag = Date.now(); else delete e.flag;
   putPending('q', id, Object.keys(e).length ? e : null); queueFlush(15000);
 }
+let flagT = null;
+async function syncFlags() {
+  if (!CFG) return;
+  try {
+    if (isAdmin()) {
+      SFLAG = {};
+      for (const d of Object.values(await FB.allFlags())) for (const [id, t] of Object.entries(d.q || {})) if (ORIGQ[id] && Number.isFinite(t)) SFLAG[id] = [Math.max(t, SFLAG[id]?.[0] || 0), (SFLAG[id]?.[1] || 0) + 1];
+      if (!run && !R) renderHome();
+    } else if (S.flagsNew) { const sent = JSON.stringify(S.flags); await FB.saveFlags(JSON.parse(sent)); if (JSON.stringify(S.flags) === sent) { S.flagsNew = 0; save(); } }
+    else { S.flags = await FB.myFlags(); save(); }
+  } catch (e) {}   // kept in this browser and sent on the next load
+}
 
 // ---------- corrections store. Swap this object to save somewhere else ----------
-const REPO = 'ShahriarCodes/GRE-resources', BRANCH = 'corrections', CFILE = 'corrections.json';
-const TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=GRE+question+fixes&description=Lets+the+GRE+practice+app+save+question+corrections&expires_in=90&contents=write';
-const HISTORY_URL = `https://github.com/${REPO}/commits/${BRANCH}/${CFILE}`;
+const CFILE = 'corrections.json';
 const store = {
-  token() { try { return sessionStorage.getItem(LST) || localStorage.getItem(LST) || ''; } catch (e) { return ''; } },
-  setToken(t, keep) { try { sessionStorage.removeItem(LST); localStorage.removeItem(LST); if (t) (keep ? localStorage : sessionStorage).setItem(LST, t); } catch (e) {} },
-  ready() { return !!this.token(); },
-  async api(path, opt = {}, token = this.token()) {
-    const r = await fetch(`https://api.github.com/repos/${REPO}/${path}`, { cache: 'no-store', ...opt, headers: { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', Authorization: 'Bearer ' + token } });
-    if (!r.ok) { const e = new Error('GitHub answered ' + r.status); e.status = r.status; throw e; }
-    return r.json();
-  },
-  async makeBranch(token) {
-    try { await this.api('git/ref/heads/' + BRANCH, {}, token); return; } catch (e) { if (e.status !== 404) throw e; }
-    const main = await this.api('git/ref/heads/main', {}, token);
-    try { await this.api('git/refs', { method: 'POST', body: JSON.stringify({ ref: 'refs/heads/' + BRANCH, sha: main.object.sha }) }, token); }
-    catch (e) { if (e.status !== 422) throw e; }
-  },
-  async connect(token, keep) {
-    // An unattached blob is the cheapest way to prove the token can write
-    await this.api('git/blobs', { method: 'POST', body: JSON.stringify({ content: 'ok', encoding: 'utf-8' }) }, token);
-    await this.makeBranch(token);
-    this.setToken(token, keep);
-  },
-  async read() {
-    let f; try { f = await this.api(`contents/${CFILE}?ref=${BRANCH}`); } catch (e) { if (e.status === 404) return { data: emptyCorr(), sha: undefined }; throw e; }
-    const b64 = f.content || (await this.api('git/blobs/' + f.sha)).content;   // files over 1 MB come without content
-    const data = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, '')), c => c.charCodeAt(0))));
-    if (!isCorr(data)) throw new Error(CFILE + ' on GitHub is not in the expected format');
-    return { data, sha: f.sha };
-  },
+  ready: () => !!CFG,
   async load() {
-    if (this.ready()) return (await this.read()).data;
-    const r = await fetch(`https://raw.githubusercontent.com/${REPO}/${BRANCH}/${CFILE}`);
-    if (r.status === 404) return emptyCorr();
-    if (!r.ok) throw new Error('GitHub answered ' + r.status);
-    const d = await r.json(); if (!isCorr(d)) throw new Error('bad file'); return d;
+    const out = emptyCorr();
+    for (const d of Object.values(await FB.corrections())) for (const k of ['q', 'p']) for (const [id, v] of Object.entries(d[k] || {})) if (ORIGQ[id]) try { out[k][id] = JSON.parse(v); } catch (e) {}
+    return out;
   },
-  async commit(pend, message) {
-    for (let i = 0; ; i++) {
-      const { data, sha } = await this.read(), next = mergeCorr(data, pend);
-      const bytes = new TextEncoder().encode(JSON.stringify(next, null, 1)); let bin = '';
-      for (let j = 0; j < bytes.length; j += 8192) bin += String.fromCharCode(...bytes.subarray(j, j + 8192));
-      try { await this.api('contents/' + CFILE, { method: 'PUT', body: JSON.stringify({ message, content: btoa(bin), branch: BRANCH, sha }) }); return next; }
-      catch (e) { if (i >= 3) throw e; if (e.status === 404) await this.makeBranch(); else if (e.status !== 409 && e.status !== 422) throw e; }
-    }
+  async commit(pend) {
+    const books = {};
+    for (const k of ['q', 'p']) for (const [id, e] of Object.entries(pend[k])) ((books[ORIGQ[id].s] ||= {})[k] ||= {})[id] = e;
+    await FB.saveCorrections(books);
+    return mergeCorr(CORR, pend);
   }
 };
-function ghError(e) {
-  if (e.status === 401) return 'GitHub rejected the token. It is wrong, expired or revoked.';
-  if (e.status === 403) return 'The token cannot write to the repo. Give it Contents: Read and write.';
-  if (e.status === 404) return `The token cannot see ${REPO}. Pick that repo under "Only select repositories".`;
-  if (e.status) return e.message + '.';
-  return e instanceof TypeError ? 'Could not reach GitHub.' : e.message + '.';
-}
 function setSave(m, bad) { saveMsg = m || ''; saveBad = !!bad; for (const el of document.querySelectorAll('.savest')) paintSave(el); }
 function paintSave(el) {
   const n = pendCount(); let t = saveMsg;
-  if (!t) t = n ? (store.ready() ? `${n} waiting to go to GitHub` : `${n} saved in this browser only`) : store.ready() ? 'All saved to GitHub' : 'No unsaved corrections';
+  if (!t) t = n ? (store.ready() ? `${n} waiting to be saved` : `${n} saved in this browser only`) : store.ready() ? 'All saved' : 'No unsaved corrections';
   el.textContent = t; el.classList.toggle('bad', saveBad);
 }
 function queueFlush(ms) { setSave(''); if (!store.ready()) return; clearTimeout(flushT); flushT = setTimeout(flush, ms); }
 async function flush() {
   clearTimeout(flushT);
   if (flushing || !store.ready() || !pendCount()) return;
-  flushing = true; setSave('Saving to GitHub…');
+  flushing = true; setSave('Saving…');
   const snap = JSON.stringify(PEND), sent = JSON.parse(snap);
-  const fixes = [...new Set([...Object.entries(sent.q).filter(([, e]) => e == null || hasEdits(e)).map(([id]) => id), ...Object.keys(sent.p)])];
-  const rest = pendCount() - fixes.length;
-  const msg = [fixes.length ? 'Correct ' + fixes.slice(0, 5).join(', ') + (fixes.length > 5 ? ` and ${fixes.length - 5} more` : '') : '', rest ? `${fixes.length ? 'mark' : 'Mark'} ${rest} question${rest > 1 ? 's' : ''} checked or flagged` : ''].filter(Boolean).join(', ');
   try {
-    CORR = await store.commit(sent, msg);
+    CORR = await store.commit(sent);
     // keep anything that changed while the save was in flight
     for (const k of ['q', 'p']) for (const id in sent[k]) if (JSON.stringify(PEND[k][id]) === JSON.stringify(sent[k][id])) delete PEND[k][id];
     persistCorr(); applyCorr(); setSave('');
-  } catch (e) { setSave(`Not on GitHub yet. ${ghError(e)} Your changes are safe in this browser.`, true); }
+  } catch (e) { setSave(`Not saved to the database yet. ${fbError(e)} Your changes are safe in this browser.`, true); flushT = setTimeout(flush, 60000); }
   flushing = false;
   if (pendCount() && !saveBad) queueFlush(3000);
 }
 async function pullCorrections() {
+  if (!CFG) return;
   try { CORR = await store.load(); persistCorr(); applyCorr(); if (!run && !R) renderHome(); setSave(''); }
-  catch (e) { if (store.ready()) setSave(ghError(e), true); }
+  catch (e) { setSave(fbError(e), true); }
   flush();
 }
-window.addEventListener('online', () => flush());
+window.addEventListener('online', () => { if (CFG && ME && B) { flush(); syncProgress(); } });
 
 // ---------- review mode ----------
 let R = null;   // { list, pos, filter, src, find, draft, dirty, crop, zoom }
@@ -667,7 +757,7 @@ function problems(q) {
 }
 const FILTERS = {
   bad: ['Likely problems', (q, e) => !e?.ok && (q.c?.flag || problems(q).length > 0)],
-  flag: ['Flagged by you', (q, e) => !!e?.flag],
+  flag: ['Flagged', (q, e) => !!e?.flag || studentFlag(q.id, e) > 0],
   wrong: ['You got wrong', (q, e, w) => w.has(q.id) && !e?.ok],
   edit: ['Edited', (q, e) => hasEdits(e) || !!eff.p[ANCHOR[q.c?.passage]]],
   todo: ['Not checked yet', (q, e) => !e?.ok],
@@ -679,45 +769,23 @@ function reviewList(filter, src, find) {
   return Object.values(B.Q).filter(q => (!src || q.s === src) && f(q, eff.q[q.id], w) && (!find || q.id.toLowerCase() === find || (find.length > 2 && JSON.stringify(q.c || '').toLowerCase().includes(find)))).map(q => q.id);
 }
 function renderReviewTab() {
-  const el = $('pReview'); if (!el) return;
+  const el = $('pReview'); if (!el || !isAdmin()) return;
   const all = Object.keys(B.Q).length, ok = Object.values(eff.q).filter(e => e.ok).length;
-  const what = { bad: 'Marked doubtful during conversion, missing a key, or a key that does not fit the choices. Start here.', flag: 'Marked with "Flag a mistake" during a test.', wrong: 'A bad conversion can look like a wrong answer.', edit: 'Everything you have corrected.', todo: 'Everything nobody has compared with the page.', all: 'The whole bank, in book order.' };
+  const what = { bad: 'Marked doubtful during conversion, missing a key, or a key that does not fit the choices. Start here.', flag: 'Marked with "Flag a mistake" by you or a student.', wrong: 'A bad conversion can look like a wrong answer.', edit: 'Everything you have corrected.', todo: 'Everything nobody has compared with the page.', all: 'The whole bank, in book order.' };
   el.innerHTML = `<div class="note">Original page on the left, converted question on the right. ${ok.toLocaleString()} of ${all.toLocaleString()} checked. Checking all of them at 30 seconds each takes about ${Math.round((all - ok) / 120)} hours, so clear the likely problems, then fix the rest as you meet them in tests.</div>
    <div class="grid">${Object.entries(FILTERS).map(([k, [name]]) => { const n = reviewList(k).length; return `<div class="tile"><h3>${name}</h3><div class="sc">${n.toLocaleString()}</div><div class="st">${what[k]}</div><div class="row"><button ${k === 'bad' ? 'class="pri"' : ''} data-rev="${k}" ${n ? '' : 'disabled'}>Open</button></div></div>`; }).join('')}</div>
    <h2 style="font-size:26px;margin-top:24px">Where corrections are saved</h2>
    <p><b class="savest"></b></p>
-   <p class="mute" style="max-width:75ch">${store.ready() ? `Each save becomes a commit on the <a href="${HISTORY_URL}" target="_blank" rel="noopener">${BRANCH} branch</a>, so every version can be recovered. Other devices pick changes up when the app reloads.` : 'Saves stay in this browser until you connect GitHub. Clearing browser data would delete them.'}</p>
-   <p style="display:flex;gap:8px;flex-wrap:wrap"><button id="cGh" ${store.ready() ? '' : 'class="pri"'}>${store.ready() ? 'GitHub connection' : 'Connect GitHub'}</button><button class="ghost" id="cExp">Export corrections</button><button class="ghost" id="cImp">Import corrections</button><input type="file" id="cFile" accept="application/json,.json" class="hide"></p>`;
+   <p class="mute" style="max-width:75ch">${CFG ? 'Saves go to the shared database and everyone gets them when the app reloads. The original conversion is never overwritten, so any question can be put back. There is no automatic backup, so export a copy now and then.' : 'Logins are off, so saves stay in this browser. Clearing browser data would delete them.'}</p>
+   <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="ghost" id="cExp">Export corrections</button><button class="ghost" id="cImp">Import corrections</button><input type="file" id="cFile" accept="application/json,.json" class="hide"></p>`;
   for (const b of el.querySelectorAll('[data-rev]')) b.onclick = () => openReview(b.dataset.rev);
   for (const s of el.querySelectorAll('.savest')) paintSave(s);
-  $('cGh').onclick = connectDlg;
   $('cExp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(eff, null, 1)], { type: 'application/json' })); a.download = CFILE; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
   $('cImp').onclick = () => $('cFile').click();
   $('cFile').onchange = async () => {
     const f = $('cFile').files[0]; if (!f) return;
-    try { const d = JSON.parse(await f.text()); if (!isCorr(d)) throw 0; PEND = { v: 1, q: { ...PEND.q, ...d.q }, p: { ...PEND.p, ...d.p } }; persistCorr(); applyCorr(); renderHome(); queueFlush(500); }
+    try { const d = JSON.parse(await f.text()); if (!isCorr(d)) throw 0; for (const k of ['q', 'p']) for (const id in d[k]) if (!ORIGQ[id]) delete d[k][id]; PEND = { v: 1, q: { ...PEND.q, ...d.q }, p: { ...PEND.p, ...d.p } }; persistCorr(); applyCorr(); renderHome(); queueFlush(500); }
     catch (e) { setSave('That file is not a corrections export from this app.', true); }
-  };
-}
-function connectDlg() {
-  const on = store.ready();
-  $('revov').innerHTML = `<div class="ov"><div class="dlg" role="dialog" aria-modal="true"><h2>${on ? 'GitHub is connected' : 'Connect GitHub'}</h2>
-   ${on ? '<p>Corrections are committed to your repo as you save them.</p>' : `<ol><li><a href="${esc(TOKEN_URL)}" target="_blank" rel="noopener">Open the token page on GitHub</a>. Name, 90 day expiry and permission are filled in.</li><li>Under Repository access choose <b>Only select repositories</b> and pick <b>${REPO}</b>. Check that the only permission added is Contents: Read and write.</li><li>Generate it, copy it and paste it here.</li></ol>
-   <label for="ghT"><b>Token</b></label><input type="password" id="ghT" autocomplete="off" spellcheck="false" placeholder="github_pat_…" style="width:100%;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg)">
-   <label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="ghK" checked> Remember it on this device</label>`}
-   <p class="note" style="font-size:14px">The token sits unencrypted in this browser. Anyone using this browser profile, a browser extension that can read this page, or any other site you publish under ${esc(location.hostname || 'this address')} can read it. With it they can change files in this one repo, including the live app, and nothing else on your account. Do not connect on a shared computer. You can revoke it any time in your <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener">GitHub token settings</a>.</p>
-   <p class="bad" id="ghE" role="alert"></p>
-   <div class="row"><button id="dNo">Close</button>${on ? '<button class="pri" id="dOff">Forget the token here</button>' : '<button class="pri" id="dYes">Connect</button>'}</div></div></div>`;
-  const close = () => { $('revov').innerHTML = ''; if (R) drawReview(); else renderHome(); };
-  $('dNo').onclick = close;
-  if (on) { $('dOff').onclick = () => { store.setToken(''); setSave(''); close(); }; return; }
-  $('ghT').focus();
-  $('dYes').onclick = async () => {
-    const t = $('ghT').value.trim(), keep = $('ghK').checked, b = $('dYes'); if (!t) { $('ghE').textContent = 'Paste the token first.'; return; }
-    if (!/^github_pat_/.test(t)) { $('ghE').textContent = 'That is not a fine-grained token (they start with github_pat_). A classic token opens every repo you own, so the app will not take one.'; return; }
-    b.disabled = true; b.textContent = 'Checking…'; $('ghE').textContent = '';
-    try { await store.connect(t, keep); close(); await pullCorrections(); }
-    catch (e) { if ($('ghE')) { $('ghE').textContent = ghError(e); b.disabled = false; b.textContent = 'Connect'; } }
   };
 }
 function openReview(filter, id, back) {
@@ -743,7 +811,8 @@ function drawReview() {
   const pr = problems(q), notes = [];
   if (pr.length) notes.push('<b>Problem:</b> ' + esc(pr.join('; ')));
   if (q.c?.flag) notes.push('<b>Conversion note:</b> ' + esc(q.c.flag));
-  if (e?.flag) notes.push('<b>You flagged this one.</b>');
+  if (e?.flag) notes.push('<b>Flagged by an admin.</b>');
+  const sf = studentFlag(id, e); if (sf) notes.push(`<b>Flagged by ${sf} ${sf > 1 ? 'people' : 'person'}.</b> "Looks right" or a saved fix clears it.`);
   const st = e?.ok ? `Checked ${new Date(e.ok).toLocaleDateString()}` : 'Not checked';
   const edited = hasEdits(e) || !!eff.p[ANCHOR[q.c?.passage]];
   $('rev').innerHTML = head + `<div class="tbody rcols"><section class="rleft" aria-label="Original page"><div class="rhead"><h3>Original page</h3><button class="ghost lnk" id="rZoom">${R.zoom ? 'Fit to width' : 'Enlarge'}</button></div>
@@ -911,35 +980,29 @@ function calcKey(k) {
   else if (k === '=') { num(); try { C.d = show(calcEval(C.expr)); } catch (e) { C.d = 'Error'; } C.expr = []; C.fresh = true; C.after = false; }
 }
 
-// ---------- cross-device sync (optional) ----------
-let DB = null, COL = null;
-async function initSync() {
-  try {
-    if (!window.claude?.use) { $('syncNote').textContent = 'Progress is saved in this browser only. Use Export and Import to move it between devices.'; return; }
-    const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]);
-    if (!db || !user) { $('syncNote').textContent = 'Progress is saved in this browser only. Use Export and Import to move it between devices.'; return; }
-    const uid = await user.id(); if (!uid) return;
-    DB = db; COL = 'data/users/' + uid;
-    const snap = await db.collection(COL).get();
-    let changed = false;
-    for (const d of snap.docs) {
-      const v = d.data(); if (!v) continue;
-      if (d.id === 'settings') { if (v.examAt > (S.examAt || 0)) { S.exam = v.exam; S.examAt = v.examAt; $('examDate').value = S.exam; changed = true; } continue; }
-      if (!v.id || !v.finished) continue;
-      const mine = S.att[v.id];
-      if (!mine || (mine.finished && mine.finished < v.finished) || (!mine.finished && mine.started < v.finished)) { S.att[v.id] = JSON.parse(JSON.stringify(v)); changed = true; }
-    }
-    const remote = new Map(snap.docs.map(d => [d.id, d.data()?.finished || 0]));
-    for (const a of Object.values(S.att)) if (a.finished && (remote.get('a_' + a.id) || 0) < a.finished) await pushAttempt(a);
-    if ((S.examAt || 0) && !remote.has('settings')) await pushSettings();
-    if (changed) { save(); if (!run) renderHome(); }
-    $('syncNote').textContent = 'Finished tests sync to your Claude account, so phone and laptop show the same progress.';
-  } catch (e) { $('syncNote').textContent = 'Progress is saved in this browser only (sync unavailable).'; }
+// ---------- progress sync ----------
+function mergeProgress(v) {
+  let changed = false;
+  for (const [id, a] of Object.entries(v.att || {})) { const m = S.att[id]; if (testById(id) && run?.a.id !== id && (!m || (a.finished || a.started || 0) > (m.finished || m.started || 0))) { S.att[id] = a; changed = true; } }
+  if ((v.examAt || 0) > (S.examAt || 0) || (v.exam && !S.exam)) { S.exam = v.exam; S.examAt = v.examAt || Date.now(); $('examDate').value = S.exam || ''; changed = true; }
+  if (changed) { save(); if (!run) renderHome(); }
 }
-async function pushAttempt(a) { if (!DB) return; try { await DB.doc(COL + '/a_' + a.id).set(JSON.parse(JSON.stringify(a))); } catch (e) {} }
-async function pushSettings() { if (!DB) return; try { await DB.doc(COL + '/settings').set({ exam: S.exam, examAt: S.examAt }); } catch (e) {} }
+async function syncProgress() {
+  if (!CFG) { $('syncNote').textContent = 'Progress is saved in this browser only. Use Export and Import to move it between devices.'; return; }
+  try {
+    const [remote, set] = await Promise.all([FB.attempts(), FB.settings()]), att = {};
+    for (const [id, d] of Object.entries(remote)) try { att[id] = JSON.parse(d.data); } catch (e) {}
+    mergeProgress({ att, exam: set?.exam, examAt: set?.examAt });
+    for (const a of Object.values(S.att)) if (a.finished && (remote[a.id]?.finished || 0) < a.finished) await FB.saveAttempt(a);
+    if ((S.examAt || 0) > (set?.examAt || 0)) await FB.saveSettings({ exam: S.exam || '', examAt: S.examAt });
+    $('syncNote').textContent = 'Finished tests are saved to your account and show on any device you sign in on. A test in progress stays on this device until you finish it.';
+  } catch (e) { syncFailed(e); }
+}
+function syncFailed(e) { $('syncNote').textContent = `Not saved to your account yet. ${fbError(e)} It is safe in this browser and is sent the next time the app loads.`; }
+async function pushAttempt(a) { if (!CFG) return; try { await FB.saveAttempt(a); } catch (e) { syncFailed(e); } }
+async function pushSettings() { if (!CFG) return; try { await FB.saveSettings({ exam: S.exam, examAt: S.examAt }); } catch (e) { syncFailed(e); } }
 
-// ---------- progress backup (for browsers without Claude sync) ----------
+// ---------- progress backup ----------
 function initBackup() {
   const exp = $('expBtn'), imp = $('impBtn'), f = $('impFile'); if (!exp) return;
   exp.onclick = () => {
@@ -953,9 +1016,7 @@ function initBackup() {
     const file = f.files[0]; f.value = ''; if (!file) return;
     try {
       const v = JSON.parse(await file.text()); if (!v || v.v !== 1 || !v.att) throw 0;
-      for (const [id, a] of Object.entries(v.att)) { const m = S.att[id]; if (!m || (a.finished || a.started || 0) > (m.finished || m.started || 0)) S.att[id] = a; }
-      if ((v.examAt || 0) > (S.examAt || 0)) { S.exam = v.exam; S.examAt = v.examAt; $('examDate').value = S.exam || ''; }
-      save(); if (!run) renderHome(); $('syncNote').textContent = 'Progress imported.';
+      mergeProgress(v); await syncProgress(); $('syncNote').textContent = 'Progress imported.';
     } catch (e) { $('syncNote').textContent = 'That file is not a progress export from this app.'; }
   };
 }

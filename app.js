@@ -44,6 +44,7 @@ function grade(q, v) {
 function showAns(q, v) {
   if (v == null || v === '') return '–';
   if (q.t === 'tc') return Array.isArray(v) ? v.map(x => x || '?').join(', ') : '–';
+  if (Array.isArray(v)) return v.filter(Boolean).join(', ');   // answered before the question type was corrected
   if (q.t === 'mc' || q.t === 'se') return v.split('').join(', ');
   if (q.t === 'sent') return 'sentence ' + v;
   return v;
@@ -77,12 +78,14 @@ async function boot() {
     const blob = new Blob(parts); B = JSON.parse(await blob.text());
   } catch (e) { $('pace').textContent = 'Could not load the question bank. Reload the page.'; return; }
   for (const [id, q] of Object.entries(B.Q)) q.id = id;
+  initCorrections();
   $('examDate').value = S.exam || '';
   $('examDate').addEventListener('change', e => { S.exam = e.target.value; S.examAt = Date.now(); save(); renderHome(); pushSettings(); });
-  for (const [b, p] of [['tabMocks', 'pMocks'], ['tabDrills', 'pDrills'], ['tabStats', 'pStats']])
-    $(b).addEventListener('click', () => { for (const x of ['tabMocks', 'tabDrills', 'tabStats']) $(x).setAttribute('aria-selected', x === b); for (const x of ['pMocks', 'pDrills', 'pStats']) $(x).classList.toggle('hide', x !== p); });
+  for (const [b, p] of [['tabMocks', 'pMocks'], ['tabDrills', 'pDrills'], ['tabStats', 'pStats'], ['tabReview', 'pReview']])
+    $(b).addEventListener('click', () => { for (const x of ['tabMocks', 'tabDrills', 'tabStats', 'tabReview']) $(x).setAttribute('aria-selected', x === b); for (const x of ['pMocks', 'pDrills', 'pStats', 'pReview']) $(x).classList.toggle('hide', x !== p); });
   renderHome();
   initSync();
+  pullCorrections();
 }
 
 // ---------- home ----------
@@ -127,6 +130,7 @@ function renderHome() {
   for (const b of document.querySelectorAll('[data-start]')) b.onclick = () => preStart(b.dataset.start);
   for (const b of document.querySelectorAll('[data-res]')) b.onclick = () => showResults(b.dataset.res);
   renderStats();
+  renderReviewTab();
 }
 function tile(t, mock) {
   const a = S.att[t.id];
@@ -164,10 +168,10 @@ function copyMissed(atts) {
 }
 
 // ---------- dialogs ----------
-function confirmBox(title, body, ok, fn, cancel = 'Cancel') {
-  $('ovl').innerHTML = `<div class="ov"><div class="dlg" role="dialog" aria-modal="true"><h2>${esc(title)}</h2><p>${body}</p><div class="row"><button id="dNo">${esc(cancel)}</button><button class="pri" id="dYes">${esc(ok)}</button></div></div></div>`;
-  $('dNo').onclick = () => { $('ovl').innerHTML = ''; };
-  $('dYes').onclick = () => { $('ovl').innerHTML = ''; fn(); };
+function confirmBox(title, body, ok, fn, cancel = 'Cancel', host = 'ovl') {
+  $(host).innerHTML = `<div class="ov"><div class="dlg" role="dialog" aria-modal="true"><h2>${esc(title)}</h2><p>${body}</p><div class="row"><button id="dNo">${esc(cancel)}</button><button class="pri" id="dYes">${esc(ok)}</button></div></div></div>`;
+  $('dNo').onclick = () => { $(host).innerHTML = ''; };
+  $('dYes').onclick = () => { $(host).innerHTML = ''; fn(); };
   $('dYes').focus();
 }
 function preStart(id) {
@@ -217,6 +221,7 @@ function tick() {
   if (Math.floor(now / 5000) !== run.saved) { run.saved = Math.floor(now / 5000); save(); }
   if (left <= 0) { save(); endSection(true); }
 }
+const flagBtn = q => `<button class="ghost lnk" id="bFlag">${eff.q[q.id]?.flag ? 'Flagged, tap to undo' : 'Flag a mistake'}</button>`;
 function renderQ() {
   const a = run.a, s = sec(), total = a.sections.length;
   const head = `<div class="tbar"><span class="ttl">${esc(run.t.title)} · Section ${a.si + 1} of ${total}</span>
@@ -236,12 +241,12 @@ function renderQ() {
     const q = B.Q[s.q[a.qi]];
     if (q.c && !run.orig) {
       body = `<div class="tbody ${run.paused ? 'paused' : ''}" id="tbody">${textQ(q, s.ans[q.id], true)}
-       <div class="ref tref">Source: ${refHtml(q, false)} · <button class="ghost lnk" id="bOrig">View original page</button></div></div>`;
+       <div class="ref tref">Source: ${refHtml(q, false)} · <button class="ghost lnk" id="bOrig">View original page</button> ${flagBtn(q)}</div></div>`;
     } else {
       body = `<div class="tbody ${run.paused ? 'paused' : ''}"><div class="qa"><div><div class="qwrap"><div class="qimg ${run.zoom ? 'zoom' : ''}" id="qimg" role="img" aria-label="Question ${a.qi + 1}" style="${imgStyle(q)}"></div></div>
        <div style="margin:6px 0 0;text-align:right"><span class="mute rot" style="font-size:13px">Turn your phone sideways for bigger text. </span>${q.c ? '<button class="ghost" id="bOrig" style="min-height:36px;padding:4px 10px;font-size:14px">Back to text view</button> ' : ''}<button class="ghost" id="bZoom" style="min-height:36px;padding:4px 10px;font-size:14px">${run.zoom ? 'Fit to width' : 'Enlarge'}</button></div></div>
        <div class="side">${answerPanel(q, s.ans[q.id])}
-       <div class="ref">Source: ${refHtml(q, false)}</div></div></div></div>`;
+       <div class="ref">Source: ${refHtml(q, false)} ${flagBtn(q)}</div></div></div></div>`;
     }
   }
   const keep = $('pass')?.scrollTop;
@@ -290,11 +295,26 @@ function typeset(el) {
   try { window.renderMathInElement(el, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], ignoredClasses: ['nomath'], throwOnError: false }); } catch (e) {}
 }
 const FIGS = {};
+// a figure can also be a box on the original page, as fractions of its width and height
+function cropHtml(q, r) {
+  const [x0, y0, x1, y1] = r.map(Number);
+  return `<img class="fig" data-crop="${q.i[0]}|${q.i[1]}|${q.i[2]}|${[x0, y0, x1, y1].join(',')}" alt="Figure for this question" style="aspect-ratio:${x1 - x0}/${(y1 - y0) * q.i[2]};width:${Math.round((x1 - x0) * 960)}px">`;
+}
+const SPR = {};
+async function drawCrop(im) {
+  const [si, y, ar, r] = im.dataset.crop.split('|'), [x0, y0, x1, y1] = r.split(',').map(Number);
+  const s = await (SPR[si] ||= new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = 'img/' + B.sprites[si]; }));
+  const W = s.naturalWidth, h = ar * W, top = y / 100 * (s.naturalHeight - h), c = document.createElement('canvas');
+  c.width = Math.round((x1 - x0) * W); c.height = Math.round((y1 - y0) * h);
+  c.getContext('2d').drawImage(s, x0 * W, top + y0 * h, c.width, c.height, 0, 0, c.width, c.height);
+  im.src = c.toDataURL('image/png');
+}
 function figHtml(q) {
   if (!q.c.fig) return '';
-  return `<div class="figs">${q.c.fig.map(([f, k, ar, w]) => `<img class="fig" data-fig="${f}|${esc(k)}" alt="Figure for this question" style="aspect-ratio:1/${ar};width:${w ? Math.round(w * 1.15) + 'px' : '100%'}">`).join('')}</div>`;
+  return `<div class="figs">${q.c.fig.map(f => f.crop ? cropHtml(q, f.crop) : f).map(f => { if (typeof f === 'string') return f; const [n, k, ar, w] = f; return `<img class="fig" data-fig="${n}|${esc(k)}" alt="Figure for this question" style="aspect-ratio:1/${ar};width:${w ? Math.round(w * 1.15) + 'px' : '100%'}">`; }).join('')}</div>`;
 }
 async function loadFigs(root) {
+  for (const im of root.querySelectorAll('img[data-crop]')) drawCrop(im).catch(() => {});
   for (const im of root.querySelectorAll('img[data-fig]')) {
     const [f, k] = im.dataset.fig.split('|');
     try { FIGS[f] = FIGS[f] || fetch('figs/f' + f + '.json').then(r => r.json()); const d = await FIGS[f]; if (d[k]) im.src = d[k]; } catch (e) {}
@@ -306,8 +326,8 @@ function choiceRows(list, sel, multi) {
 function textQ(q, v, live) {
   const c = q.c;
   const hint = t => `<div class="qhint">${t}</div>`;
-  if (c.passage != null) {
-    const P = B.passages[c.passage]; let left;
+  if (c.passage != null || c.passText) {
+    const P = c.passText || B.passages[c.passage]; let left;
     if (q.t === 'sent' && c.sents) {
       let n = 0;
       left = c.sents.map(p => `<p>${p.map(sn => { n++; return `<span class="sn ${String(v) === String(n) ? 'sel' : ''}" data-sent="${n}" ${live ? 'tabindex="0" role="button"' : ''}>${esc(sn.replace(/\*\*/g, ''))}</span>`; }).join(' ')}</p>`).join('');
@@ -371,6 +391,7 @@ function bindTest() {
   on('bCalc', () => { $('calc').classList.toggle('hide'); renderCalc(); renderQ(); });
   on('bHideT', () => { run.hideT = !run.hideT; renderQ(); });
   on('bZoom', () => { run.zoom = !run.zoom; renderQ(); });
+  on('bFlag', () => { const id = s.q[a.qi]; setFlag(id, !eff.q[id]?.flag); $('bFlag').outerHTML = flagBtn(B.Q[id]); bindTest(); });
   on('bOrig', () => { run.orig = !run.orig; renderQ(); });
   if (s.m === 'W') {
     const t = $('awaT'), p = $('awaP');
@@ -457,7 +478,7 @@ function showResults(id) {
     s.q.forEach((qid, i) => {
       const q = B.Q[qid], g = grade(q, s.ans[qid]);
       html += `<tr><td>${i + 1}${s.mark[qid] ? ' ⚑' : ''}</td><td class="${g ? 'ok' : g === false ? 'bad' : ''}">${g ? 'Right' : g === false ? (s.ans[qid] == null ? 'Blank' : 'Wrong') : 'No key'}</td><td>${esc(typeName(q))}</td><td>${esc(showAns(q, s.ans[qid]))}</td><td>${esc(keyAns(q))}</td><td>${fmt(s.time[qid] || 0)}</td>
-       <td><details data-q="${qid}"><summary>View</summary><div class="xp">${refHtml(q, true)}</div>${q.x ? `<div class="xp"><b>Explanation:</b> ${esc(q.x)}</div>` : ''}${q.c ? `<div class="rv">${textQ(q, s.ans[qid], false)}</div><details><summary>Original page</summary><div class="qimg" style="${imgStyle(q)};margin-top:6px"></div></details>` : `<div class="qimg" style="${imgStyle(q)};margin-top:6px"></div>`}</details></td></tr>`;
+       <td><details data-q="${qid}"><summary>View</summary><div class="xp">${refHtml(q, true)} · <button class="ghost lnk" data-fix="${qid}">Fix this question</button></div>${q.x ? `<div class="xp"><b>Explanation:</b> ${esc(q.x)}</div>` : ''}${q.c ? `<div class="rv">${textQ(q, s.ans[qid], false)}</div><details><summary>Original page</summary><div class="qimg" style="${imgStyle(q)};margin-top:6px"></div></details>` : `<div class="qimg" style="${imgStyle(q)};margin-top:6px"></div>`}</details></td></tr>`;
     });
     html += `</tbody></table></div>`;
   });
@@ -465,8 +486,387 @@ function showResults(id) {
   $('ovl').innerHTML = html;
   $('dClose').onclick = () => { $('ovl').innerHTML = ''; };
   $('bCopy').onclick = () => copyMissed([a]);
+  for (const b of document.querySelectorAll('[data-fix]')) b.onclick = () => {
+    const y = document.querySelector('.res').scrollTop, open = [...document.querySelectorAll('details[data-q][open]')].map(d => d.dataset.q);
+    openReview('', b.dataset.fix, () => { showResults(id); for (const d of document.querySelectorAll('details[data-q]')) if (open.includes(d.dataset.q)) d.open = true; document.querySelector('.res').scrollTop = y; });
+  };
   for (const d of document.querySelectorAll('details[data-q]')) d.addEventListener('toggle', () => { if (d.open && !d.dataset.done) { d.dataset.done = 1; typeset(d); loadFigs(d); } });
 }
+
+// ---------- corrections: small patches layered over bank.json ----------
+// Shape: { v: 1, q: { id: { t, k, a, x, c: {field: value | null}, ok, flag } }, p: { anchorId: [paragraphs] } }
+// ok = time it was checked, flag = time it was flagged. null removes a field. bank.json itself is never rewritten.
+const LSC = 'grePrep.corr.v1', LSP = 'grePrep.pend.v1', LST = 'grePrep.ghToken';
+const emptyCorr = () => ({ v: 1, q: {}, p: {} });
+const isCorr = c => c && c.v === 1 && c.q && typeof c.q === 'object' && c.p && typeof c.p === 'object';
+function readLS(k) { try { const c = JSON.parse(localStorage.getItem(k)); if (isCorr(c)) return c; } catch (e) {} return emptyCorr(); }
+let CORR = readLS(LSC);   // last copy seen in the store
+let PEND = readLS(LSP);   // saved here, not yet in the store. A null entry means "back to the original"
+let ORIGQ = {}, ORIGP = [], ANCHOR = [];
+let saveMsg = '', saveBad = false, flushT = null, flushing = false;
+
+function mergeCorr(base, pend) {
+  const out = { v: 1, q: { ...base.q }, p: { ...base.p } };
+  for (const k of ['q', 'p']) for (const [id, e] of Object.entries(pend[k])) if (e == null) delete out[k][id]; else out[k][id] = e;
+  return out;
+}
+const EFF = () => mergeCorr(CORR, PEND);
+let eff = emptyCorr();
+const pendCount = () => new Set([...Object.keys(PEND.q), ...Object.keys(PEND.p)]).size;
+const splitSents = p => p.replace(/\*\*/g, '').trim().split(/(?:(?<=[.!?])|(?<=[.!?]["”’)]))\s+(?=["“‘(]?[A-Z0-9])/).filter(Boolean);
+const hasEdits = e => !!e && ['t', 'k', 'a', 'x', 'c'].some(k => k in e);
+
+function initCorrections() {
+  ORIGQ = { ...B.Q }; ORIGP = B.passages.slice();
+  for (const id in ORIGQ) { const p = ORIGQ[id].c?.passage; if (p != null && !ANCHOR[p]) ANCHOR[p] = id; }
+  applyCorr();
+}
+function applyCorr() {
+  eff = EFF(); B.Q = { ...ORIGQ }; B.passages = ORIGP.slice();
+  const touched = new Set();
+  for (const [anchor, paras] of Object.entries(eff.p)) { const i = ORIGQ[anchor]?.c?.passage; if (i != null && Array.isArray(paras)) { B.passages[i] = paras; touched.add(i); } }
+  for (const [id, e] of Object.entries(eff.q)) if (ORIGQ[id] && hasEdits(e)) B.Q[id] = patched(ORIGQ[id], e);
+  for (const [id, q] of Object.entries(B.Q)) if (q.t === 'sent' && q.c?.passage != null && (touched.has(q.c.passage) || !q.c.sents)) B.Q[id] = { ...q, c: { ...q.c, sents: B.passages[q.c.passage].map(splitSents) } };
+}
+function patched(base, e) {
+  const q = structuredClone(base);
+  if ('t' in e) q.t = e.t;
+  if ('a' in e) q.a = e.a;
+  for (const k of ['k', 'x']) if (k in e) { if (e[k] == null) delete q[k]; else q[k] = e[k]; }
+  if (e.c) { q.c = q.c || {}; for (const [k, v] of Object.entries(e.c)) if (v == null) delete q.c[k]; else q.c[k] = v; }
+  return q;
+}
+function diffQ(base, n) {
+  const e = {}, same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null), c = {};
+  for (const k of ['t', 'k', 'a', 'x']) if (!same(base[k], n[k])) e[k] = n[k] ?? null;
+  for (const k of new Set([...Object.keys(base.c || {}), ...Object.keys(n.c)])) if (!['passage', 'sents', 'passText'].includes(k) && !same(base.c?.[k], n.c[k])) c[k] = n.c[k] ?? null;
+  if (Object.keys(c).length) e.c = c;
+  return e;
+}
+function putPending(kind, id, entry) {
+  PEND[kind][id] = entry;
+  persistCorr(); applyCorr();
+}
+function persistCorr() {
+  try { localStorage.setItem(LSP, JSON.stringify(PEND)); localStorage.setItem(LSC, JSON.stringify(CORR)); return true; }
+  catch (e) { setSave('This browser refused to store the change. Export your corrections now.', true); return false; }
+}
+function setFlag(id, on) {
+  const e = { ...(eff.q[id] || {}) }; if (on) e.flag = Date.now(); else delete e.flag;
+  putPending('q', id, Object.keys(e).length ? e : null); queueFlush(15000);
+}
+
+// ---------- corrections store. Swap this object to save somewhere else ----------
+const REPO = 'ShahriarCodes/GRE-resources', BRANCH = 'corrections', CFILE = 'corrections.json';
+const TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=GRE+question+fixes&description=Lets+the+GRE+practice+app+save+question+corrections&expires_in=90&contents=write';
+const HISTORY_URL = `https://github.com/${REPO}/commits/${BRANCH}/${CFILE}`;
+const store = {
+  token() { try { return sessionStorage.getItem(LST) || localStorage.getItem(LST) || ''; } catch (e) { return ''; } },
+  setToken(t, keep) { try { sessionStorage.removeItem(LST); localStorage.removeItem(LST); if (t) (keep ? localStorage : sessionStorage).setItem(LST, t); } catch (e) {} },
+  ready() { return !!this.token(); },
+  async api(path, opt = {}, token = this.token()) {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/${path}`, { cache: 'no-store', ...opt, headers: { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', Authorization: 'Bearer ' + token } });
+    if (!r.ok) { const e = new Error('GitHub answered ' + r.status); e.status = r.status; throw e; }
+    return r.json();
+  },
+  async makeBranch(token) {
+    try { await this.api('git/ref/heads/' + BRANCH, {}, token); return; } catch (e) { if (e.status !== 404) throw e; }
+    const main = await this.api('git/ref/heads/main', {}, token);
+    try { await this.api('git/refs', { method: 'POST', body: JSON.stringify({ ref: 'refs/heads/' + BRANCH, sha: main.object.sha }) }, token); }
+    catch (e) { if (e.status !== 422) throw e; }
+  },
+  async connect(token, keep) {
+    // An unattached blob is the cheapest way to prove the token can write
+    await this.api('git/blobs', { method: 'POST', body: JSON.stringify({ content: 'ok', encoding: 'utf-8' }) }, token);
+    await this.makeBranch(token);
+    this.setToken(token, keep);
+  },
+  async read() {
+    let f; try { f = await this.api(`contents/${CFILE}?ref=${BRANCH}`); } catch (e) { if (e.status === 404) return { data: emptyCorr(), sha: undefined }; throw e; }
+    const b64 = f.content || (await this.api('git/blobs/' + f.sha)).content;   // files over 1 MB come without content
+    const data = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, '')), c => c.charCodeAt(0))));
+    if (!isCorr(data)) throw new Error(CFILE + ' on GitHub is not in the expected format');
+    return { data, sha: f.sha };
+  },
+  async load() {
+    if (this.ready()) return (await this.read()).data;
+    const r = await fetch(`https://raw.githubusercontent.com/${REPO}/${BRANCH}/${CFILE}`);
+    if (r.status === 404) return emptyCorr();
+    if (!r.ok) throw new Error('GitHub answered ' + r.status);
+    const d = await r.json(); if (!isCorr(d)) throw new Error('bad file'); return d;
+  },
+  async commit(pend, message) {
+    for (let i = 0; ; i++) {
+      const { data, sha } = await this.read(), next = mergeCorr(data, pend);
+      const bytes = new TextEncoder().encode(JSON.stringify(next, null, 1)); let bin = '';
+      for (let j = 0; j < bytes.length; j += 8192) bin += String.fromCharCode(...bytes.subarray(j, j + 8192));
+      try { await this.api('contents/' + CFILE, { method: 'PUT', body: JSON.stringify({ message, content: btoa(bin), branch: BRANCH, sha }) }); return next; }
+      catch (e) { if (i >= 3) throw e; if (e.status === 404) await this.makeBranch(); else if (e.status !== 409 && e.status !== 422) throw e; }
+    }
+  }
+};
+function ghError(e) {
+  if (e.status === 401) return 'GitHub rejected the token. It is wrong, expired or revoked.';
+  if (e.status === 403) return 'The token cannot write to the repo. Give it Contents: Read and write.';
+  if (e.status === 404) return `The token cannot see ${REPO}. Pick that repo under "Only select repositories".`;
+  if (e.status) return e.message + '.';
+  return e instanceof TypeError ? 'Could not reach GitHub.' : e.message + '.';
+}
+function setSave(m, bad) { saveMsg = m || ''; saveBad = !!bad; for (const el of document.querySelectorAll('.savest')) paintSave(el); }
+function paintSave(el) {
+  const n = pendCount(); let t = saveMsg;
+  if (!t) t = n ? (store.ready() ? `${n} waiting to go to GitHub` : `${n} saved in this browser only`) : store.ready() ? 'All saved to GitHub' : 'No unsaved corrections';
+  el.textContent = t; el.classList.toggle('bad', saveBad);
+}
+function queueFlush(ms) { setSave(''); if (!store.ready()) return; clearTimeout(flushT); flushT = setTimeout(flush, ms); }
+async function flush() {
+  clearTimeout(flushT);
+  if (flushing || !store.ready() || !pendCount()) return;
+  flushing = true; setSave('Saving to GitHub…');
+  const snap = JSON.stringify(PEND), sent = JSON.parse(snap);
+  const fixes = [...new Set([...Object.entries(sent.q).filter(([, e]) => e == null || hasEdits(e)).map(([id]) => id), ...Object.keys(sent.p)])];
+  const rest = pendCount() - fixes.length;
+  const msg = [fixes.length ? 'Correct ' + fixes.slice(0, 5).join(', ') + (fixes.length > 5 ? ` and ${fixes.length - 5} more` : '') : '', rest ? `${fixes.length ? 'mark' : 'Mark'} ${rest} question${rest > 1 ? 's' : ''} checked or flagged` : ''].filter(Boolean).join(', ');
+  try {
+    CORR = await store.commit(sent, msg);
+    // keep anything that changed while the save was in flight
+    for (const k of ['q', 'p']) for (const id in sent[k]) if (JSON.stringify(PEND[k][id]) === JSON.stringify(sent[k][id])) delete PEND[k][id];
+    persistCorr(); applyCorr(); setSave('');
+  } catch (e) { setSave(`Not on GitHub yet. ${ghError(e)} Your changes are safe in this browser.`, true); }
+  flushing = false;
+  if (pendCount() && !saveBad) queueFlush(3000);
+}
+async function pullCorrections() {
+  try { CORR = await store.load(); persistCorr(); applyCorr(); if (!run && !R) renderHome(); setSave(''); }
+  catch (e) { if (store.ready()) setSave(ghError(e), true); }
+  flush();
+}
+window.addEventListener('online', () => flush());
+
+// ---------- review mode ----------
+let R = null;   // { list, pos, filter, src, find, draft, dirty, crop, zoom }
+const SPLIT = s => s.split('\n').map(x => x.trim()).filter(Boolean);
+const isRC = q => q.s === 'RS' || q.s === 'RL';
+function problems(q) {
+  const c = q.c, out = [], a = q.a, n = c?.choices?.length || 0;
+  if (!c) return ['not converted'];
+  if (a == null) out.push('no answer key');
+  if (['sc', 'mc', 'se'].includes(q.t)) {
+    if (n < 2) out.push('needs at least two choices');
+    if (a != null && ![...a].every(x => LET.indexOf(x) >= 0 && LET.indexOf(x) < n)) out.push('the answer key does not match the choices');
+    else if (a != null && new Set(a).size !== a.length) out.push('the answer key repeats a letter');
+    if (a != null && q.t === 'sc' && a.length !== 1) out.push('a single choice question needs exactly one answer letter');
+    if (a != null && q.t === 'se' && a.length !== 2) out.push('sentence equivalence needs exactly two answer letters');
+  }
+  if (q.t === 'qc') { if (a != null && !/^[A-D]$/.test(a)) out.push('the answer must be A, B, C or D'); if (!c.qa || !c.qb) out.push('a quantity is empty'); }
+  if (q.t === 'tc') { const bl = c.blanks || []; if (!bl.length || bl.length > 3 || bl.some(b => b.length !== 3)) out.push('each blank needs three entries'); if (a != null && !(a.length === bl.length && /^[ABC]+$/.test(a))) out.push('the answer needs one letter (A to C) per blank'); }
+  if (q.t === 'ne' && a != null && !isFinite(num(a))) out.push('the answer must be a number or a fraction like 3/4');
+  if (q.t === 'sent') { const k = (c.sents || []).flat().length; if (a != null && !(+a >= 1 && +a <= k && Number.isInteger(+a))) out.push(`the answer must be a sentence number from 1 to ${k}`); }
+  for (const s of [c.stem, c.prompt, c.qa, c.qb, c.table, ...(c.choices || [])]) if (s && (s.replace(/\\[\s\S]/g, '').match(/\$/g) || []).length % 2) { out.push('a $ sign is not closed (write \\$ for a dollar amount)'); break; }
+  return out;
+}
+const FILTERS = {
+  bad: ['Likely problems', (q, e) => !e?.ok && (q.c?.flag || problems(q).length > 0)],
+  flag: ['Flagged by you', (q, e) => !!e?.flag],
+  wrong: ['You got wrong', (q, e, w) => w.has(q.id) && !e?.ok],
+  edit: ['Edited', (q, e) => hasEdits(e) || !!eff.p[ANCHOR[q.c?.passage]]],
+  todo: ['Not checked yet', (q, e) => !e?.ok],
+  all: ['All questions', () => true]
+};
+function wrongIds() { const w = new Set(); for (const a of Object.values(S.att)) if (a.finished) for (const s of a.sections) for (const id of s.q) if (B.Q[id] && s.ans[id] != null && grade(B.Q[id], s.ans[id]) === false) w.add(id); return w; }
+function reviewList(filter, src, find) {
+  const w = wrongIds(), f = FILTERS[filter][1]; find = (find || '').trim().toLowerCase();
+  return Object.values(B.Q).filter(q => (!src || q.s === src) && f(q, eff.q[q.id], w) && (!find || q.id.toLowerCase() === find || (find.length > 2 && JSON.stringify(q.c || '').toLowerCase().includes(find)))).map(q => q.id);
+}
+function renderReviewTab() {
+  const el = $('pReview'); if (!el) return;
+  const all = Object.keys(B.Q).length, ok = Object.values(eff.q).filter(e => e.ok).length;
+  const what = { bad: 'Marked doubtful during conversion, missing a key, or a key that does not fit the choices. Start here.', flag: 'Marked with "Flag a mistake" during a test.', wrong: 'A bad conversion can look like a wrong answer.', edit: 'Everything you have corrected.', todo: 'Everything nobody has compared with the page.', all: 'The whole bank, in book order.' };
+  el.innerHTML = `<div class="note">Original page on the left, converted question on the right. ${ok.toLocaleString()} of ${all.toLocaleString()} checked. Checking all of them at 30 seconds each takes about ${Math.round((all - ok) / 120)} hours, so clear the likely problems, then fix the rest as you meet them in tests.</div>
+   <div class="grid">${Object.entries(FILTERS).map(([k, [name]]) => { const n = reviewList(k).length; return `<div class="tile"><h3>${name}</h3><div class="sc">${n.toLocaleString()}</div><div class="st">${what[k]}</div><div class="row"><button ${k === 'bad' ? 'class="pri"' : ''} data-rev="${k}" ${n ? '' : 'disabled'}>Open</button></div></div>`; }).join('')}</div>
+   <h2 style="font-size:26px;margin-top:24px">Where corrections are saved</h2>
+   <p><b class="savest"></b></p>
+   <p class="mute" style="max-width:75ch">${store.ready() ? `Each save becomes a commit on the <a href="${HISTORY_URL}" target="_blank" rel="noopener">${BRANCH} branch</a>, so every version can be recovered. Other devices pick changes up when the app reloads.` : 'Saves stay in this browser until you connect GitHub. Clearing browser data would delete them.'}</p>
+   <p style="display:flex;gap:8px;flex-wrap:wrap"><button id="cGh" ${store.ready() ? '' : 'class="pri"'}>${store.ready() ? 'GitHub connection' : 'Connect GitHub'}</button><button class="ghost" id="cExp">Export corrections</button><button class="ghost" id="cImp">Import corrections</button><input type="file" id="cFile" accept="application/json,.json" class="hide"></p>`;
+  for (const b of el.querySelectorAll('[data-rev]')) b.onclick = () => openReview(b.dataset.rev);
+  for (const s of el.querySelectorAll('.savest')) paintSave(s);
+  $('cGh').onclick = connectDlg;
+  $('cExp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(eff, null, 1)], { type: 'application/json' })); a.download = CFILE; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
+  $('cImp').onclick = () => $('cFile').click();
+  $('cFile').onchange = async () => {
+    const f = $('cFile').files[0]; if (!f) return;
+    try { const d = JSON.parse(await f.text()); if (!isCorr(d)) throw 0; PEND = { v: 1, q: { ...PEND.q, ...d.q }, p: { ...PEND.p, ...d.p } }; persistCorr(); applyCorr(); renderHome(); queueFlush(500); }
+    catch (e) { setSave('That file is not a corrections export from this app.', true); }
+  };
+}
+function connectDlg() {
+  const on = store.ready();
+  $('revov').innerHTML = `<div class="ov"><div class="dlg" role="dialog" aria-modal="true"><h2>${on ? 'GitHub is connected' : 'Connect GitHub'}</h2>
+   ${on ? '<p>Corrections are committed to your repo as you save them.</p>' : `<ol><li><a href="${esc(TOKEN_URL)}" target="_blank" rel="noopener">Open the token page on GitHub</a>. Name, 90 day expiry and permission are filled in.</li><li>Under Repository access choose <b>Only select repositories</b> and pick <b>${REPO}</b>. Check that the only permission added is Contents: Read and write.</li><li>Generate it, copy it and paste it here.</li></ol>
+   <label for="ghT"><b>Token</b></label><input type="password" id="ghT" autocomplete="off" spellcheck="false" placeholder="github_pat_…" style="width:100%;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg)">
+   <label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="ghK" checked> Remember it on this device</label>`}
+   <p class="note" style="font-size:14px">The token sits unencrypted in this browser. Anyone using this browser profile, a browser extension that can read this page, or any other site you publish under ${esc(location.hostname || 'this address')} can read it. With it they can change files in this one repo, including the live app, and nothing else on your account. Do not connect on a shared computer. You can revoke it any time in your <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener">GitHub token settings</a>.</p>
+   <p class="bad" id="ghE" role="alert"></p>
+   <div class="row"><button id="dNo">Close</button>${on ? '<button class="pri" id="dOff">Forget the token here</button>' : '<button class="pri" id="dYes">Connect</button>'}</div></div></div>`;
+  const close = () => { $('revov').innerHTML = ''; if (R) drawReview(); else renderHome(); };
+  $('dNo').onclick = close;
+  if (on) { $('dOff').onclick = () => { store.setToken(''); setSave(''); close(); }; return; }
+  $('ghT').focus();
+  $('dYes').onclick = async () => {
+    const t = $('ghT').value.trim(), keep = $('ghK').checked, b = $('dYes'); if (!t) { $('ghE').textContent = 'Paste the token first.'; return; }
+    if (!/^github_pat_/.test(t)) { $('ghE').textContent = 'That is not a fine-grained token (they start with github_pat_). A classic token opens every repo you own, so the app will not take one.'; return; }
+    b.disabled = true; b.textContent = 'Checking…'; $('ghE').textContent = '';
+    try { await store.connect(t, keep); close(); await pullCorrections(); }
+    catch (e) { if ($('ghE')) { $('ghE').textContent = ghError(e); b.disabled = false; b.textContent = 'Connect'; } }
+  };
+}
+function openReview(filter, id, back) {
+  R = { filter, src: '', find: '', pos: 0, back };
+  R.list = id ? [id] : reviewList(filter);
+  $('rev').classList.remove('hide'); drawReview();
+}
+function closeReview() { leaveEdit(() => { const back = R.back; R = null; $('rev').classList.add('hide'); $('rev').innerHTML = ''; renderHome(); back?.(); }); }
+function leaveEdit(fn) {
+  if (!R?.dirty) { if (R) R.draft = null; return fn(); }
+  confirmBox('Discard your edits?', 'This question has changes you have not saved.', 'Discard', () => { R.draft = null; R.dirty = false; fn(); }, 'Keep editing', 'revov');
+}
+function step(d) { leaveEdit(() => { const n = R.pos + d; if (n >= 0 && n < R.list.length) R.pos = n; drawReview(); }); }
+function keyVal(q) { return q.a == null ? null : q.t === 'tc' ? q.a.split('') : ['mc', 'se'].includes(q.t) ? [...q.a].sort().join('') : q.a; }
+function drawReview() {
+  const id = R.list[R.pos], q = B.Q[id], e = eff.q[id];
+  const head = `<div class="tbar"><span class="ttl">Review ${q ? `· ${R.pos + 1} of ${R.list.length.toLocaleString()}` : ''}</span>
+    <button id="rPrev" ${R.pos ? '' : 'disabled'}>Back</button><button id="rNext" ${R.pos < R.list.length - 1 ? '' : 'disabled'}>Next</button><button id="rClose">Close</button></div>
+   <div class="sub rfil"><select id="rF" aria-label="Which questions">${Object.entries(FILTERS).map(([k, [n]]) => `<option value="${k}" ${k === R.filter ? 'selected' : ''}>${n}</option>`).join('')}${R.filter ? '' : '<option value="" selected>This question</option>'}</select>
+    <select id="rS" aria-label="Book"><option value="">Every book</option>${Object.entries(B.sources).map(([k, s]) => `<option value="${k}" ${k === R.src ? 'selected' : ''}>${esc(s.title)}</option>`).join('')}</select>
+    <input type="search" id="rQ" placeholder="Search text or id" aria-label="Search text or id" value="${esc(R.find)}"><span class="savest" role="status"></span></div>`;
+  if (!q) { $('rev').innerHTML = head + '<div class="tbody"><p class="mute">Nothing matches.</p></div>'; bindReviewHead(); return; }
+  const pr = problems(q), notes = [];
+  if (pr.length) notes.push('<b>Problem:</b> ' + esc(pr.join('; ')));
+  if (q.c?.flag) notes.push('<b>Conversion note:</b> ' + esc(q.c.flag));
+  if (e?.flag) notes.push('<b>You flagged this one.</b>');
+  const st = e?.ok ? `Checked ${new Date(e.ok).toLocaleDateString()}` : 'Not checked';
+  const edited = hasEdits(e) || !!eff.p[ANCHOR[q.c?.passage]];
+  $('rev').innerHTML = head + `<div class="tbody rcols"><section class="rleft" aria-label="Original page"><div class="rhead"><h3>Original page</h3><button class="ghost lnk" id="rZoom">${R.zoom ? 'Fit to width' : 'Enlarge'}</button></div>
+     <div class="qwrap"><div class="qimg ${R.zoom ? 'zoom' : ''} ${R.crop ? 'crop' : ''}" id="rImg" role="img" aria-label="Original page" style="${imgStyle(q)}"><i id="rBox" class="hide"></i></div></div><div class="ref">${esc(id)} · ${refHtml(q, true)}</div></section>
+    <section class="rright" aria-label="Converted question"><div class="rhead"><h3>Converted</h3><span class="mute">${typeName(q)} · ${st}${edited ? ' · edited' : ''}</span></div>
+     <div class="ract rtop">${R.draft ? '<button class="pri" id="rSave">Save</button><button id="rCancel">Cancel</button>' : `<button class="pri" id="rOk">Looks right</button><button id="rEdit">Edit</button>${e?.flag ? '<button class="ghost" id="rUnflag">Remove flag</button>' : ''}${edited ? '<button class="ghost" id="rReset">Undo all edits</button>' : ''}`}<span class="bad" id="rErr" role="alert"></span></div>
+     ${notes.length && !R.draft ? `<div class="note" style="margin:0 0 12px">${notes.join('<br>')}</div>` : ''}
+     <div class="rv" id="rPrevw"></div><div id="rForm"></div></section></div>`;
+  bindReviewHead();
+  $('rZoom').onclick = () => { R.zoom = !R.zoom; $('rImg').classList.toggle('zoom', R.zoom); $('rZoom').textContent = R.zoom ? 'Fit to width' : 'Enlarge'; };
+  if (R.draft) { drawForm(); $('rSave').onclick = saveDraft; $('rCancel').onclick = () => leaveEdit(drawReview); bindCrop(); }
+  else {
+    $('rOk').onclick = markOk; $('rEdit').onclick = startEdit;
+    if ($('rUnflag')) $('rUnflag').onclick = () => { setFlag(id, false); drawReview(); };
+    if ($('rReset')) $('rReset').onclick = () => confirmBox('Go back to the original conversion?', eff.p[ANCHOR[q.c?.passage]] ? 'This also undoes the edits to the passage, which its other questions share.' : 'Every edit to this question is removed.', 'Undo edits', () => {
+      if (hasEdits(e)) putPending('q', id, null);
+      const an = ANCHOR[q.c?.passage]; if (eff.p[an]) putPending('p', an, null);
+      queueFlush(1500); drawReview();
+    }, 'Cancel', 'revov');
+  }
+  drawPreview(q);
+}
+function drawPreview(q) {
+  const el = $('rPrevw');
+  el.innerHTML = q.c ? textQ(q, keyVal(q), false) + `<div class="xp"><b>Key:</b> ${esc(keyAns(q))}${q.x ? `<br><b>Explanation:</b> ${esc(q.x)}` : ''}</div>` : '<p class="mute">Not converted. Press Edit to type it in.</p>';
+  for (const i of el.querySelectorAll('input')) i.disabled = true;
+  typeset(el); loadFigs(el);
+}
+function bindReviewHead() {
+  for (const s of $('rev').querySelectorAll('.savest')) paintSave(s);
+  $('rPrev').onclick = () => step(-1); $('rNext').onclick = () => step(1); $('rClose').onclick = closeReview;
+  const refilter = () => leaveEdit(() => { R.filter = $('rF').value || 'all'; R.src = $('rS').value; R.find = $('rQ').value; R.list = reviewList(R.filter, R.src, R.find); R.pos = 0; drawReview(); });
+  $('rF').onchange = refilter; $('rS').onchange = refilter; $('rQ').onchange = () => { if (!$('rF').value || $('rQ').value.trim()) $('rF').value = 'all'; refilter(); };
+}
+function markOk() {
+  const id = R.list[R.pos], e = { ...(eff.q[id] || {}), ok: Date.now() }; delete e.flag;
+  putPending('q', id, e); queueFlush(15000);
+  if (R.pos < R.list.length - 1) R.pos++;
+  drawReview();
+}
+function startEdit() {
+  const q = structuredClone(B.Q[R.list[R.pos]]); q.c = q.c || {};
+  if (q.c.passage != null) q.c.passText = B.passages[q.c.passage];
+  R.draft = q; R.dirty = false; R.crop = false; drawReview();
+}
+function drawForm() {
+  const q = R.draft, c = q.c, rc = isRC(q);
+  const area = (id, label, v, rows, tip) => `<label for="${id}"><b>${label}</b>${tip ? ` <span class="mute">${tip}</span>` : ''}</label><textarea id="${id}" rows="${rows}">${esc(v)}</textarea>`;
+  const line = (id, label, v, tip) => `<label for="${id}"><b>${label}</b>${tip ? ` <span class="mute">${tip}</span>` : ''}</label><input type="text" id="${id}" value="${esc(v)}" autocomplete="off">`;
+  const types = rc ? ['sc', 'mc', 'sent'] : ['sc', 'mc', 'se', 'tc', 'qc', 'ne'];
+  let h = `<p class="mute">Math goes between dollar signs, like $\\frac{x}{3}$. Write \\$ for a dollar amount, **bold** for bold and a blank line for a new paragraph. The preview above updates as you type.</p>
+   <label for="fT"><b>Type</b></label><select id="fT">${types.map(t => `<option value="${t}" ${t === q.t ? 'selected' : ''}>${TYPE[t]}</option>`).join('')}</select>`;
+  if (rc) h += area('fPass', 'Passage', (c.passText || []).join('\n\n'), 10, 'shared with the other questions on it. **marks** highlighted words') + area('fInstr', 'Instruction box', c.instr || '', 2) + area('fPrompt', 'Question', c.prompt || '', 3);
+  else h += area('fStem', q.t === 'qc' ? 'Text above the quantities' : 'Question', c.stem || '', 5) + (q.t === 'qc' ? area('fQa', 'Quantity A', c.qa || '', 2) + area('fQb', 'Quantity B', c.qb || '', 2) : '');
+  if (['sc', 'mc', 'se'].includes(q.t)) h += area('fCh', 'Choices', (c.choices || []).join('\n'), Math.max(4, (c.choices || []).length + 1), 'one per line, no letters');
+  if (q.t === 'tc') h += [0, 1, 2].map(b => area('fB' + b, 'Blank ' + ROMAN[b], (c.blanks?.[b] || []).join('\n'), 3, b === 2 ? 'three lines, or empty if there are two blanks' : 'three lines')).join('');
+  if (q.t === 'ne') h += `<label for="fNk"><b>Answer box</b></label><select id="fNk"><option value="single">One box</option><option value="fraction" ${c.ne?.kind === 'fraction' ? 'selected' : ''}>Fraction</option></select>` + line('fNb', 'Text before the box', c.ne?.before || '') + line('fNa', 'Text after the box', c.ne?.after || '');
+  h += line('fA', 'Answer key', q.a ?? '', { sc: 'one letter, A is the first choice', mc: 'letters, like ACD', se: 'two letters, like BE', tc: 'one letter per blank, like ACB', qc: 'A, B, C or D', ne: 'a number, or a fraction like 3/4', sent: 'sentence number, counted from the start of the passage' }[q.t]);
+  h += area('fX', 'Explanation', q.x || '', 3);
+  if (!rc) h += area('fTab', 'Table', c.table || '', c.table ? 6 : 2, 'one row per line, like | a | b |, with |---|---| under the header') + `<b>Figures</b><div class="ract">${(c.fig || []).map((f, i) => `<button type="button" data-rmfig="${i}">Remove figure ${i + 1}</button>`).join('')}<button type="button" id="fCrop" class="${R.crop ? 'pri' : ''}">${R.crop ? 'Drag a box on the original page' : 'Crop a figure from the page'}</button></div>
+   ${c.fig?.length ? `<label for="fFp"><b>Figure position</b></label><select id="fFp">${['above', 'below', 'left'].map(p => `<option ${p === (c.figpos || 'above') ? 'selected' : ''}>${p}</option>`).join('')}</select>` : ''}`;
+  $('rForm').innerHTML = h;
+  const changed = () => { readForm(); R.dirty = true; $('rErr').textContent = ''; drawPreview(R.draft); };
+  let t = null;
+  for (const el of $('rForm').querySelectorAll('input,textarea')) el.addEventListener('input', () => { R.dirty = true; clearTimeout(t); t = setTimeout(() => { if (R?.draft && el.isConnected) changed(); }, 250); });
+  for (const el of $('rForm').querySelectorAll('select')) el.onchange = () => { changed(); if (el.id === 'fT') drawForm(); };
+  for (const b of $('rForm').querySelectorAll('[data-rmfig]')) b.onclick = () => { readForm(); R.draft.c.fig.splice(+b.dataset.rmfig, 1); if (!R.draft.c.fig.length) { delete R.draft.c.fig; delete R.draft.c.figpos; } R.dirty = true; drawForm(); drawPreview(R.draft); };
+  if ($('fCrop')) $('fCrop').onclick = () => { readForm(); R.crop = !R.crop; $('rImg').classList.toggle('crop', R.crop); drawForm(); };
+}
+function readForm() {
+  const q = R.draft, c = q.c, v = id => $(id)?.value.trim();
+  const opt = (k, x) => { if (x) c[k] = x; else delete c[k]; };
+  // read the fields that are on screen, then drop what the chosen type does not use
+  if ($('fPass')) { c.passText = v('fPass').split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean); opt('instr', v('fInstr')); c.prompt = v('fPrompt'); }
+  if ($('fStem')) c.stem = v('fStem');
+  if ($('fQa')) { c.qa = v('fQa'); c.qb = v('fQb'); }
+  if ($('fCh')) c.choices = SPLIT(v('fCh'));
+  if ($('fB0')) c.blanks = [0, 1, 2].map(b => SPLIT(v('fB' + b))).filter(b => b.length);
+  if ($('fNk')) { c.ne = { kind: $('fNk').value }; if (v('fNb')) c.ne.before = v('fNb'); if (v('fNa')) c.ne.after = v('fNa'); }
+  if ($('fTab')) opt('table', v('fTab'));
+  if ($('fFp') && ($('fFp').value !== 'above' || c.figpos)) c.figpos = $('fFp').value;
+  const t = q.t = $('fT').value, a = v('fA');
+  q.a = !a ? null : t === 'ne' ? a : t === 'sent' ? a : a.toUpperCase().replace(/[^A-Z]/g, '') || a;
+  if (v('fX')) q.x = v('fX'); else delete q.x;
+  if (t !== 'qc') { delete c.qa; delete c.qb; } else { c.qa ??= ''; c.qb ??= ''; }
+  if (!['sc', 'mc', 'se'].includes(t)) delete c.choices; else c.choices ??= [];
+  if (t !== 'tc') delete c.blanks; else c.blanks ??= [];
+  if (t !== 'ne') delete c.ne; else c.ne ??= { kind: 'single' };
+  if (t !== 'sent') delete c.sents; else c.sents = (c.passText || []).map(splitSents);
+  const k = t === 'qc' ? 4 : t === 'tc' ? c.blanks.length : c.choices?.length;
+  if (k == null) delete q.k; else q.k = k;
+  if (ORIGQ[q.id].t === t && (t === 'ne' || t === 'sent') && ORIGQ[q.id].k != null) q.k = ORIGQ[q.id].k;
+}
+function saveDraft() {
+  readForm();
+  const q = R.draft, id = q.id, pr = problems(q).filter(p => p !== 'no answer key');
+  if (isRC(q) && !q.c.passText.length) pr.push('the passage is empty');
+  if (pr.length) { $('rErr').textContent = 'Not saved: ' + pr.join('; ') + '.'; return; }
+  const an = ANCHOR[q.c.passage];
+  if (an && JSON.stringify(q.c.passText) !== JSON.stringify(B.passages[q.c.passage])) putPending('p', an, JSON.stringify(q.c.passText) === JSON.stringify(ORIGP[q.c.passage]) ? null : q.c.passText);
+  putPending('q', id, { ...diffQ(ORIGQ[id], q), ok: Date.now() });
+  R.draft = null; R.dirty = false; R.crop = false; queueFlush(1500); drawReview();
+}
+function bindCrop() {
+  const im = $('rImg'), box = $('rBox'); let s = null;
+  const at = e => { const r = im.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height].map(v => Math.min(1, Math.max(0, v))); };
+  const rect = e => { const [x, y] = at(e); return [Math.min(s[0], x), Math.min(s[1], y), Math.max(s[0], x), Math.max(s[1], y)]; };
+  im.onpointerdown = e => { if (!R.crop) return; e.preventDefault(); s = at(e); im.setPointerCapture(e.pointerId); };
+  im.onpointermove = e => { if (!s) return; const [a, b, c, d] = rect(e); box.classList.remove('hide'); box.style.cssText = `left:${a * 100}%;top:${b * 100}%;width:${(c - a) * 100}%;height:${(d - b) * 100}%`; };
+  im.onpointercancel = () => { s = null; box.classList.add('hide'); };
+  im.onpointerup = e => {
+    if (!s) return; const r = rect(e).map(v => +v.toFixed(4)); s = null; box.classList.add('hide');
+    if (r[2] - r[0] < .02 || r[3] - r[1] < .02) return;
+    readForm(); const c = R.draft.c; c.fig = [...(c.fig || []), { crop: r }]; c.figpos ??= 'above';
+    R.crop = false; R.dirty = true; im.classList.remove('crop'); drawForm(); drawPreview(R.draft);
+  };
+}
+document.addEventListener('keydown', e => {
+  if (!R || $('revov').innerHTML || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1);
+  else if (!R.draft && e.key === 'e' && $('rEdit')) { e.preventDefault(); startEdit(); } else if (!R.draft && e.key === 'c' && $('rOk')) markOk();
+});
+window.addEventListener('beforeunload', e => { if (R?.dirty) e.preventDefault(); });
 
 // ---------- calculator ----------
 const C = { d: '0', mem: 0, expr: [], fresh: true };

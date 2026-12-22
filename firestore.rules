@@ -1,0 +1,60 @@
+rules_version = '2';
+
+// Paste this whole file into Firebase console > Firestore Database > Rules, then Publish.
+//
+// The first admin is made by hand in the console: collection "members", document ID = your
+// Google email in lowercase, field role = "admin". Nobody can make themselves admin from the app.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function email() { return request.auth.token.email.lower(); }
+    function signedIn() { return request.auth != null && request.auth.token.email_verified == true; }
+    function role() { return get(/databases/$(database)/documents/members/$(email())).data.role; }
+    function isMember() { return signedIn() && role() in ['admin', 'student']; }
+    function isAdmin() { return signedIn() && role() == 'admin'; }
+
+    // Who may use the app. Admins cannot change their own entry, so the last admin cannot lock themselves out.
+    match /members/{who} {
+      allow get: if signedIn() && (who == email() || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && who != email()
+        && who == who.lower() && who.matches('[^@ /]+@[^@ /]+[.][^@ /]+')
+        && request.resource.data.keys().hasOnly(['role', 'name', 'addedAt'])
+        && request.resource.data.role in ['admin', 'student']
+        && request.resource.data.name is string && request.resource.data.name.size() <= 80
+        && request.resource.data.addedAt is number;
+      allow delete: if isAdmin() && who != email();
+    }
+
+    // Question fixes, one document per book. Everyone on the list reads them, only admins write.
+    match /corrections/{book} {
+      allow read: if isMember();
+      allow write: if isAdmin();
+    }
+
+    // Mistakes a student has flagged, one document per person.
+    match /flags/{uid} {
+      allow get: if isMember() && (request.auth.uid == uid || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isMember() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['q'])
+        && request.resource.data.q is map && request.resource.data.q.size() <= 4000;
+    }
+
+    // Test progress. Private to each person, admins included.
+    match /users/{uid} {
+      allow get: if isMember() && request.auth.uid == uid;
+      allow create, update: if isMember() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['exam', 'examAt'])
+        && request.resource.data.exam is string && request.resource.data.exam.size() <= 10
+        && request.resource.data.examAt is number;
+
+      match /attempts/{test} {
+        allow read: if isMember() && request.auth.uid == uid;
+        allow create, update: if isMember() && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['finished', 'data'])
+          && request.resource.data.finished is number
+          && request.resource.data.data is string && request.resource.data.data.size() <= 300000;
+      }
+    }
+  }
+}

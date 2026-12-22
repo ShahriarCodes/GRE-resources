@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GRE timed practice</title>
 <meta name="claude:search" content="A timed GRE practice test app. Take full-length mock tests in the shorter GRE format (two Verbal and two Quant sections) or short timed drills, with a section timer, mark and review screen, on-screen calculator, and a results page with answer keys and the source of every question. Works like a computer-based exam simulator and study tracker.">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -127,6 +127,25 @@ table.dt{width:auto;margin:6px auto 14px;font:15px Inter,sans-serif}table.dt th,
 .lnk{min-height:32px;padding:2px 8px;font-size:13px;text-decoration:underline}
 .rv{border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:6px}.rv .rc{height:auto}.rv .opt{pointer-events:none}
 .katex{font-size:1.05em}
+/* review mode */
+#rev{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bg);z-index:30}
+#revov .ov{z-index:40}
+.rfil{justify-content:flex-start}.rfil select,.rfil input,#rForm select,#rForm input{border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 10px;min-height:40px;font-size:16px}
+.rfil select{max-width:100%}.rfil .savest{margin-left:auto}
+.rcols{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-content:start}
+.rhead{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;min-height:40px;margin-bottom:6px}
+.ract{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+#rev .qwrap{overflow:visible}#rev .qwrap:has(.zoom){overflow-x:auto}#rImg{position:relative}#rImg.crop{cursor:crosshair;touch-action:none;outline:3px solid var(--org)}
+#rBox{position:absolute;border:2px solid var(--org);background:rgb(255 122 26/.2);pointer-events:none}
+#rev .rv{margin:0}#rev .rc,#rev .split{grid-template-columns:minmax(0,1fr);height:auto}#rev .rc .pass{border-right:0;padding-right:0;border-bottom:2px solid var(--line)}
+#rForm{display:grid;gap:6px;margin-top:16px}#rForm label{margin-top:8px}#rForm textarea{min-height:0;resize:vertical}#rForm select{justify-self:start}
+@media(min-width:900px){.rcols{grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;align-content:stretch;grid-template-rows:minmax(0,1fr)}.rleft,.rright{overflow:auto;padding-right:6px}.rtop{position:sticky;top:0;background:var(--bg);padding-block:6px;z-index:2}}
+/* login and people */
+#gate{position:fixed;inset:0;z-index:50;background:var(--sky);display:flex;align-items:center;justify-content:center;padding:16px}
+#gate h1{font-size:32px;margin-bottom:14px}
+.acct{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-bottom:8px}
+.pform{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}.pform label{display:grid;gap:4px;font-size:14px;flex:1 1 200px}
+.pform input,.pform select{font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 10px;min-height:44px;width:100%}
 /* overlay */
 .ov{position:fixed;inset:0;background:rgb(0 0 0/.45);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
 .dlg{background:var(--bg);border-radius:12px;max-width:720px;width:100%;max-height:90vh;overflow:auto;padding:18px}
@@ -172,23 +191,32 @@ textarea{width:100%;min-height:50vh;font:16px/1.5 Inter,sans-serif;padding:10px;
  </div>
 </header>
 <main class="home wrap" id="home">
+ <div id="acct" class="acct hide"></div>
  <div class="tabs" role="tablist">
   <button role="tab" id="tabMocks" aria-selected="true">Practice tests</button>
   <button role="tab" id="tabDrills" aria-selected="false">Timed drills</button>
   <button role="tab" id="tabStats" aria-selected="false">Progress</button>
+  <button role="tab" id="tabReview" aria-selected="false">Check questions</button>
+  <button role="tab" id="tabPeople" aria-selected="false" class="hide">People</button>
  </div>
  <div id="resume"></div>
  <section id="pMocks"></section>
  <section id="pDrills" class="hide"></section>
  <section id="pStats" class="hide"></section>
+ <section id="pReview" class="hide"></section>
+ <section id="pPeople" class="hide"></section>
  <p class="mute" id="syncNote" style="font-size:14px"></p>
  <p style="display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0"><button type="button" class="ghost" id="expBtn">Export progress</button><button type="button" class="ghost" id="impBtn">Import progress</button><input type="file" id="impFile" accept="application/json,.json" class="hide"></p>
 </main>
 <div id="test" class="hide"></div>
 <div id="calc" class="hide"></div>
 <div id="ovl"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<div id="rev" class="hide"></div>
+<div id="revov"></div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/auto-render.min.js"></script>
+<div id="gate" class="hide"></div>
+<script src="firebase-config.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -771,17 +771,19 @@ const FILTERS = {
   wrong: ['You got wrong', (q, e, w) => w.has(q.id) && !e?.ok],
   edit: ['Edited', (q, e) => hasEdits(e) || !!eff.p[ANCHOR[q.c?.passage]]],
   todo: ['Not checked yet', (q, e) => !e?.ok],
+  ok: ['Checked', (q, e) => !!e?.ok],
   all: ['All questions', () => true]
 };
 function wrongIds() { const w = new Set(); for (const a of Object.values(S.att)) if (a.finished) for (const s of a.sections) for (const id of s.q) if (B.Q[id] && s.ans[id] != null && grade(B.Q[id], s.ans[id]) === false) w.add(id); return w; }
 function reviewList(filter, src, find) {
   const w = wrongIds(), f = FILTERS[filter][1]; find = (find || '').trim().toLowerCase();
-  return Object.values(B.Q).filter(q => (!src || q.s === src) && f(q, eff.q[q.id], w) && (!find || q.id.toLowerCase() === find || (find.length > 2 && JSON.stringify(q.c || '').toLowerCase().includes(find)))).map(q => q.id);
+  return Object.values(B.Q).filter(q => (!src || q.s === src) && f(q, eff.q[q.id], w) && (!find || q.id.toLowerCase() === find || (find.length > 2 && JSON.stringify(q.c || '').toLowerCase().includes(find))))
+    .map(q => q.id).sort((a, b) => filter === 'ok' ? eff.q[b].ok - eff.q[a].ok : 0);   // latest check first, so a slip is easy to find
 }
 function renderReviewTab() {
   const el = $('pReview'); if (!el || !isAdmin()) return;
   const all = Object.keys(B.Q).length, ok = Object.values(eff.q).filter(e => e.ok).length;
-  const what = { bad: 'Marked doubtful during conversion, missing a key, or a key that does not fit the choices. Start here.', flag: 'Marked with "Flag a mistake" by you or a student.', wrong: 'A bad conversion can look like a wrong answer.', edit: 'Everything you have corrected.', todo: 'Everything nobody has compared with the page.', all: 'The whole bank, in book order.' };
+  const what = { bad: 'Marked doubtful during conversion, missing a key, or a key that does not fit the choices. Start here.', flag: 'Marked with "Flag a mistake" by you or a student.', wrong: 'A bad conversion can look like a wrong answer.', edit: 'Everything you have corrected.', todo: 'Everything nobody has compared with the page.', ok: 'You pressed "Looks right" or saved a fix. Latest first.', all: 'The whole bank, in book order.' };
   el.innerHTML = `<div class="note">Original page on the left, converted question on the right. ${ok.toLocaleString()} of ${all.toLocaleString()} checked. Checking all of them at 30 seconds each takes about ${Math.round((all - ok) / 120)} hours, so clear the likely problems, then fix the rest as you meet them in tests.</div>
    <div class="grid">${Object.entries(FILTERS).map(([k, [name]]) => { const n = reviewList(k).length; return `<div class="tile"><h3>${name}</h3><div class="sc">${n.toLocaleString()}</div><div class="st">${what[k]}</div><div class="row"><button ${k === 'bad' ? 'class="pri"' : ''} data-rev="${k}" ${n ? '' : 'disabled'}>Open</button></div></div>`; }).join('')}</div>
    <h2 style="margin-top:28px">Where corrections are saved</h2>
@@ -828,14 +830,15 @@ function drawReview() {
   $('rev').innerHTML = head + `<div class="tbody rcols"><section class="rleft" aria-label="Original page"><div class="rhead"><h3>Original page</h3><button class="ghost lnk" id="rZoom">${R.zoom ? 'Fit to width' : 'Enlarge'}</button></div>
      <div class="qwrap"><div class="qimg ${R.zoom ? 'zoom' : ''} ${R.crop ? 'crop' : ''}" id="rImg" role="img" aria-label="Original page" style="${imgStyle(q)}"><i id="rBox" class="hide"></i></div></div><div class="ref">${esc(id)} · ${refHtml(q, true)}</div></section>
     <section class="rright" aria-label="Converted question"><div class="rhead"><h3>Converted</h3><span class="mute">${typeName(q)} · ${st}${edited ? ' · edited' : ''}</span></div>
-     <div class="ract rtop">${R.draft ? '<button class="pri" id="rSave">Save</button><button id="rCancel">Cancel</button>' : `<button class="pri" id="rOk">Looks right</button><button id="rEdit">Edit</button>${e?.flag ? '<button class="ghost" id="rUnflag">Remove flag</button>' : ''}${edited ? '<button class="ghost" id="rReset">Undo all edits</button>' : ''}`}<span class="bad" id="rErr" role="alert"></span></div>
+     <div class="ract rtop">${R.draft ? '<button class="pri" id="rSave">Save</button><button id="rCancel">Cancel</button>' : `${e?.ok && !e.flag && !sf ? '' : '<button class="pri" id="rOk">Looks right</button>'}<button id="rEdit">Edit</button>${e?.ok ? '<button class="ghost" id="rUnok">Mark as not checked</button>' : ''}${e?.flag ? '<button class="ghost" id="rUnflag">Remove flag</button>' : ''}${edited ? '<button class="ghost" id="rReset">Undo all edits</button>' : ''}`}<span class="bad" id="rErr" role="alert"></span></div>
      ${notes.length && !R.draft ? `<div class="note" style="margin:0 0 12px">${notes.join('<br>')}</div>` : ''}
      <div class="rv" id="rPrevw"></div><div id="rForm"></div></section></div>`;
   bindReviewHead();
   $('rZoom').onclick = () => { R.zoom = !R.zoom; $('rImg').classList.toggle('zoom', R.zoom); $('rZoom').textContent = R.zoom ? 'Fit to width' : 'Enlarge'; };
   if (R.draft) { drawForm(); $('rSave').onclick = saveDraft; $('rCancel').onclick = () => leaveEdit(drawReview); bindCrop(); }
   else {
-    $('rOk').onclick = markOk; $('rEdit').onclick = startEdit;
+    if ($('rOk')) $('rOk').onclick = markOk; $('rEdit').onclick = startEdit;
+    if ($('rUnok')) $('rUnok').onclick = () => { const n = { ...e }; delete n.ok; putPending('q', id, Object.keys(n).length ? n : null); queueFlush(1500); drawReview(); };
     if ($('rUnflag')) $('rUnflag').onclick = () => { setFlag(id, false); drawReview(); };
     if ($('rReset')) $('rReset').onclick = () => confirmBox('Go back to the original conversion?', eff.p[ANCHOR[q.c?.passage]] ? 'This also undoes the edits to the passage, which its other questions share.' : 'Every edit to this question is removed.', 'Undo edits', () => {
       if (hasEdits(e)) putPending('q', id, null);

@@ -9,7 +9,7 @@ Live site: https://shahriarcodes.github.io/GRE-resources/
 - 37 full mock tests (33 Verbal + Quant, 4 Quant only) and 240 timed drill sets
 - 3,722 questions from the KMF (Kaomanfen) question sets, rendered as text with KaTeX math, with the original page image one click away
 - Section timer, mark and review screen, on-screen calculator, results with answer keys and explanations
-- **Check questions** tab: original page on the left, converted question on the right, with an editor for text, answer keys, explanations and figures
+- **Check questions** tab: original page on the left, converted question on the right, with an editor for text, answer keys, explanations and figures. Questions marked "Looks right" move to their own **Checked** card
 - Four color themes (Indigo, Ocean, Forest, Sunset) in light or dark, under the account button. The look matches [Wordhoard](https://github.com/ShahriarCodes/wordhoard); its colors are the variables at the top of the styles in `index.html`
 - Raw scores only. There is no adaptivity and no scaled score.
 

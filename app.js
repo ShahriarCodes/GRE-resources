@@ -1039,8 +1039,17 @@ function closeMenu() { $('pm').classList.add('hide'); $('meB').setAttribute('ari
 function initMenu() {
   $('uiMode').innerHTML = [['light', 'Light'], ['dark', 'Dark'], ['auto', 'Auto']].map(([k, n]) => `<button data-mode="${k}">${n}</button>`).join('');
   $('uiColor').innerHTML = Object.entries(COLORS).map(([k, [n, ...c]]) => `<button data-color="${k}"><i>${c.map(x => `<b style="background:${x}"></b>`).join('')}</i>${n}</button>`).join('');
+  const saveUI = () => { try { localStorage.setItem('grePrep.ui', JSON.stringify(UI)); } catch (e) {} };
+  // side pane: the hamburger shrinks it to icons, which then need their names as tooltips
+  window.markNav = () => {
+    const open = document.documentElement.dataset.nav === 'open', b = $('navB');
+    b.setAttribute('aria-expanded', open); b.title = open ? 'Collapse menu' : 'Expand menu'; b.setAttribute('aria-label', b.title);
+    for (const t of document.querySelectorAll('.tabs button')) t.title = open ? '' : t.getAttribute('aria-label');
+  };
+  $('navB').onclick = () => { UI.nav = document.documentElement.dataset.nav === 'open' ? 'mini' : 'open'; paintNav(); saveUI(); };
+  markNav();
   const mark = () => { for (const b of $('pm').querySelectorAll('[data-mode],[data-color]')) b.setAttribute('aria-pressed', (b.dataset.mode || b.dataset.color) === UI[b.dataset.mode ? 'mode' : 'color']); };
-  for (const b of $('pm').querySelectorAll('[data-mode],[data-color]')) b.onclick = () => { if (b.dataset.mode) UI.mode = b.dataset.mode; else UI.color = b.dataset.color; paintUI(); mark(); try { localStorage.setItem('grePrep.ui', JSON.stringify(UI)); } catch (e) {} };
+  for (const b of $('pm').querySelectorAll('[data-mode],[data-color]')) b.onclick = () => { if (b.dataset.mode) UI.mode = b.dataset.mode; else UI.color = b.dataset.color; paintUI(); mark(); saveUI(); };
   mark();
   $('meB').onclick = () => $('meB').setAttribute('aria-expanded', !$('pm').classList.toggle('hide'));
   document.addEventListener('click', e => { if (!e.target.closest('#pm,#meB,#ovl')) closeMenu(); });

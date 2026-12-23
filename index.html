@@ -15,12 +15,16 @@
 {
   let u = {}; try { u = JSON.parse(localStorage.getItem('grePrep.ui')) || {}; if (!u.color) u.color = JSON.parse(localStorage.getItem('greprep-ui'))?.t; } catch (e) {}
   const dark = matchMedia('(prefers-color-scheme: dark)');
-  window.UI = { mode: ['light', 'dark'].includes(u.mode) ? u.mode : 'auto', color: ['ocean', 'forest', 'sunset'].includes(u.color) ? u.color : 'indigo' };
+  window.UI = { mode: ['light', 'dark'].includes(u.mode) ? u.mode : 'auto', color: ['ocean', 'forest', 'sunset'].includes(u.color) ? u.color : 'indigo', nav: ['open', 'mini'].includes(u.nav) ? u.nav : undefined };
   window.paintUI = () => {
     const r = document.documentElement; r.dataset.color = UI.color; r.dataset.theme = UI.mode === 'auto' ? (dark.matches ? 'dark' : 'light') : UI.mode;
     document.querySelector('meta[name=theme-color]').content = getComputedStyle(r).getPropertyValue('--bg').trim();
   };
   dark.addEventListener('change', () => paintUI());
+  // side pane: the saved choice wins. With none, it starts open on a computer and collapsed on a tablet
+  const wide = matchMedia('(min-width:920px)');
+  window.paintNav = () => { document.documentElement.dataset.nav = UI.nav || (wide.matches ? 'open' : 'mini'); window.markNav?.(); };
+  wide.addEventListener('change', () => paintNav());
 }
 </script>
 <style>
@@ -60,7 +64,7 @@ a{color:var(--lk)}
 .hide{display:none!important}
 small,.mute{color:var(--mute)}
 .ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-/* frame: sidebar on a computer, bottom bar on a phone */
+/* frame: collapsible side pane on a computer or tablet, bottom bar on a phone */
 #top{position:sticky;top:0;z-index:4;display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:10px max(16px,3vw);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px)}
 .brand{display:flex;align-items:center;gap:8px;font-size:23px;font-weight:800;letter-spacing:-.5px;white-space:nowrap}
 .brand svg{width:30px;height:30px;flex:none}
@@ -81,20 +85,26 @@ small,.mute{color:var(--mute)}
 .sw button[aria-pressed=true]{border-color:var(--p);box-shadow:0 0 0 3px color-mix(in srgb,var(--p) 25%,transparent)}
 .sw i{display:flex;height:24px;border-radius:8px;overflow:hidden}.sw i b{flex:1}
 #nav{position:fixed;left:0;right:0;bottom:0;z-index:4;background:var(--card);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
-#nav>.brand{display:none}
+#nav .nh{display:none}
 .tabs{display:flex;justify-content:center}
 .tabs button{flex:0 1 130px;border:0;background:none;box-shadow:none;border-radius:0;padding:8px 2px 10px;min-height:62px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:13px;color:var(--mute);transform:none}
 .tabs button[aria-selected=true]{color:var(--lk)}
 .tabs .lg{display:none}
 main.home{padding-block:12px 110px}
 #pgT{font-size:clamp(30px,5vw,42px);margin:10px 0 18px}
-@media(min-width:920px){
- body:not(.testing){padding-left:232px}
- #top .brand{display:none}
- #nav{top:0;right:auto;width:232px;background:var(--side);border:0;color:#fff;padding:18px 14px}
- #nav>.brand{display:flex;padding:0 10px 20px}
+@media(min-width:920px),(min-width:700px) and (min-height:500px){
+ :root{--nw:232px}:root[data-nav=mini]{--nw:80px}
+ body:not(.testing){padding-left:var(--nw);transition:padding-left .18s}
+ :root[data-nav=open] #top .brand{display:none}
+ #nav{top:0;right:auto;width:var(--nw);background:var(--side);border:0;color:#fff;padding:12px 14px;overflow:hidden auto;scrollbar-width:none;transition:width .18s}
+ #nav .nh{display:flex;align-items:center;gap:4px;margin-bottom:14px;overflow:hidden}
+ #nav .brand{font-size:18px;gap:6px}#nav .brand svg{width:24px;height:24px}
+ :root[data-nav=mini] #nav .brand{visibility:hidden}
+ #navB{flex:none;width:52px;height:48px;padding:0;display:grid;place-items:center;border:0;background:none;box-shadow:none;color:#fff;transform:none}
+ #navB:hover{background:rgb(255 255 255/.14)}
+ #navB:focus-visible,.tabs button:focus-visible{outline-color:#fff;outline-offset:-3px}
  .tabs{flex-direction:column;justify-content:flex-start;gap:6px}
- .tabs button{flex:none;flex-direction:row;gap:14px;font-size:16px;padding:10px 14px;border-radius:14px;min-height:54px;color:rgb(255 255 255/.76)}
+ .tabs button{flex:none;flex-direction:row;gap:14px;font-size:16px;padding:10px 14px;border-radius:14px;min-height:54px;color:rgb(255 255 255/.76);white-space:nowrap;overflow:hidden}
  .tabs button:hover{color:#fff}
  .tabs button[aria-selected=true]{background:rgb(255 255 255/.14);color:#fff}
  .tabs .lg{display:inline}.tabs .smt{display:none}
@@ -285,7 +295,7 @@ textarea{width:100%;min-height:50vh;font:16px/1.5 Lexend,system-ui,sans-serif;co
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:2px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}.bars div{grid-template-columns:minmax(0,9em) minmax(0,1fr) 3em}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<script>paintUI()</script>
+<script>paintUI();paintNav()</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -302,7 +312,7 @@ textarea{width:100%;min-height:50vh;font:16px/1.5 Lexend,system-ui,sans-serif;co
  <h2>Color theme</h2><div class="sw" id="uiColor" role="group" aria-label="Color theme"></div>
 </div>
 <nav id="nav">
- <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26C10 14 18 6 28 4c-2 9-8 17-18 20z" fill="#9fb4ff"/><path d="M6 26l9-10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>GRE practice</div>
+ <div class="nh"><button type="button" id="navB" aria-controls="nav" aria-expanded="true" aria-label="Collapse menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26C10 14 18 6 28 4c-2 9-8 17-18 20z" fill="#9fb4ff"/><path d="M6 26l9-10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>GRE practice</div></div>
  <div class="tabs" role="tablist" aria-label="Sections">
   <button role="tab" id="tabMocks" aria-selected="true" aria-label="Practice tests"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span class="lg">Practice tests</span><span class="smt">Tests</span></button>
   <button role="tab" id="tabDrills" aria-selected="false" aria-label="Timed drills"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><span class="lg">Timed drills</span><span class="smt">Drills</span></button>
